@@ -228,3 +228,53 @@ def tup(amp=.5):
 
 def langkah(amp=.18):
     t = t_(.12); return noise_band(.12, 12, 81) * env_exp(len(t), 35) * amp
+
+
+def braam(amp=.5, d=2.2):
+    """Bunyi 'BRAAM' trailer Hollywood: kord rendah kasar."""
+    t = t_(d); y = np.zeros(len(t))
+    for f in (55, 82.4, 110, 164.8):
+        ph = 2 * np.pi * f * t; y += (np.sign(np.sin(ph)) * .35 + np.sin(ph)) * .25
+    return np.tanh(y * 1.5) * env_exp(len(t), 1.2) * np.minimum(1, t / .02) * amp
+
+
+def tembak(amp=.45):
+    t = t_(.22); return (noise_band(.22, 2, 91) * .8 + np.sin(2 * np.pi * 120 * t) * .6) * env_exp(len(t), 28) * amp
+
+
+def letupan(amp=.6):
+    d = 1.6; t = t_(d); y = noise_band(d, 30, 93) * 2.5 + np.sin(2 * np.pi * 45 * t) * .8
+    return np.tanh(y) * env_exp(len(t), 2.6) * np.minimum(1, t / .01) * amp
+
+
+def loceng(amp=.4):
+    t = t_(1.6); y = sum(np.sin(2 * np.pi * f * t) * a for f, a in ((880, 1), (2210, .5), (3560, .25)))
+    return y * env_exp(len(t), 3) * amp
+
+
+def fanfare(amp=.3):
+    out = np.zeros(int(2.6 * SR))
+    for i, (n, d) in enumerate(((60, .18), (64, .18), (67, .18), (72, .9))):
+        t = t_(d + .3); f = midi(n); y = sum(np.sin(2 * np.pi * f * k * t) / k for k in range(1, 7)) * np.minimum(1, t / .02) * np.minimum(1, (d + .3 - t) / .25)
+        j = int(i * .2 * SR); out[j:j + len(y)] += y[: len(out) - j] * amp * .5
+    return out
+
+
+def stinger_berita(amp=.35):
+    out = np.zeros(int(1.4 * SR))
+    for i, n in enumerate((76, 72, 79, 84)):
+        y = pluck(n, .5, amp) + pluck(n - 12, .5, amp * .6); j = int(i * .12 * SR); out[j:j + len(y)] += y[: len(out) - j]
+    out[int(.48 * SR):int(.48 * SR) + int(1.2 * SR) - int(.48 * SR)] += hit(amp)[: int(1.2 * SR) - int(.48 * SR)] * .6
+    return out
+
+
+def dram(d, bpm=128, amp=.35):
+    out = np.zeros(int(d * SR)); beat = 60 / bpm; tk = t_(.18); kick = np.sin(2 * np.pi * 60 * tk * (1 - .5 * tk)) * env_exp(len(tk), 22)
+    sn = noise_band(.15, 2, 95) * env_exp(int(.15 * SR), 30); hh = noise_band(.05, 1, 97) * env_exp(int(.05 * SR), 80) * .4
+    i = 0
+    while i * beat < d - .2:
+        j = int(i * beat * SR); out[j:j + len(kick)] += kick[: len(out) - j] * amp
+        if i % 2: out[j:j + len(sn)] += sn[: len(out) - j] * amp * .7
+        jj = int((i + .5) * beat * SR); out[jj:jj + len(hh)] += hh[: max(0, len(out) - jj)] * amp
+        i += 1
+    return out

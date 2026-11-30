@@ -108,6 +108,13 @@ const PRESET = {
   "TOK-KAMPUNG": { skin: "old", hair: "short", hairCol: "#DDDDDD", eye: "#3A2A1E", moustache: "#EEEEEE", hat: "songkok", top: { t: "baju", c: "#8D6E63" }, bot: { t: "pants", c: "#4E342E" }, shoe: "#3E2723" },
   "MAKCIK-KAMPUNG": { skin: "tan", female: true, tudung: "#5D8AA8", eye: "#3A2A1E", lips: "#A0505A", top: { t: "kurung", c: "#C5E1A5" }, bot: { t: "skirt", c: "#7CB342" }, shoe: "#555555" },
   JAMIL: { skin: "tan", hair: "side", hairCol: "#1C1714", eye: "#3A2A1E", eyeK: 1.1, top: { t: "tee", c: "#2E8B57" }, bot: { t: "pants", c: "#6D4C41" }, shoe: "#3E2723" },
+  ANCHOR: { skin: "light", female: true, tudung: "#1F3A6B", eye: "#4A2E1F", eyeK: 1.1, lips: "#C2475F", top: { t: "blazer", c: "#C62828", inner: "#FFFFFF" }, bot: { t: "skirt", c: "#2B2B38" }, shoe: "#111111" },
+  ANCHOR2: { skin: "tan", hair: "side", hairCol: "#1C1714", eye: "#3A2A1E", top: { t: "suit", c: "#1E2A4A", tie: "#C62828" }, bot: { t: "pants", c: "#1E2A4A" }, shoe: "#111111" },
+  "CIKGU-KLANG": { skin: "tan", hair: "short", hairCol: "#1C1714", eye: "#3A2A1E", moustache: "#1C1714", top: { t: "shirt", c: "#F5F5F5" }, bot: { t: "pants", c: "#4A4A55" }, shoe: "#111111", wide: true },
+  PENGULAS: { skin: "light", hair: "buzz", hairCol: "#2A2420", eye: "#3A2A1E", top: { t: "suit", c: "#F2C230", tie: "#111111" }, bot: { t: "pants", c: "#2B2B38" }, shoe: "#111111" },
+  "ABANG-MILO": { skin: "tan", hair: "short", hairCol: "#1C1714", eye: "#3A2A1E", moustache: "#1C1714", top: { t: "singlet", c: "#FAFAFA" }, bot: { t: "pants", c: "#3E7D5A" }, shoe: "#6B4A2E", wide: true },
+  WARTAWAN: { skin: "tan", hair: "side", hairCol: "#1C1714", eye: "#3A2A1E", top: { t: "shirt", c: "#4F8FD6" }, bot: { t: "pants", c: "#2F2F3A" }, shoe: "#2B2B2B", lanyard: "#C62828" },
+  "KETUA-SAMSENG": { skin: "tan", hair: "buzz", hairCol: "#111111", eye: "#2A1D14", beard: "#1A1414", top: { t: "jacket", c: "#1B1B1F", inner: "#C62828" }, bot: { t: "pants", c: "#16161A" }, shoe: "#F4F4F2", wide: true },
   "CIKGU-ROS": { skin: "light", female: true, tudung: "#1B1716", eye: "#3A2A1E", lips: "#9E4A4A", glasses: "half",
     top: { t: "kurung", c: "#55575E" }, bot: { t: "skirt", c: "#3C3E44" }, shoe: "#111111", lanyard: "#D93A3A" },
 };
@@ -698,3 +705,13 @@ function pocong(ctx, x, y, h, o = {}) {
   if (f.glowTies) { ctx.save(); ctx.globalAlpha = .5 + .4 * Math.sin(t * 8); for (const yy of [top + h * .34, -h * .14]) glow(ctx, 0, yy, w * 1.3, "255,230,120", .6); ctx.restore(); }
   ctx.restore();
 }
+
+// ---------- Klang: prop & kesan trailer ----------
+function waterGun(ctx, x, y, s, col = "#FF5FA2", rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  rr(ctx, -20, -40, 200, 60, 26, col, 6); rr(ctx, 150, -26, 70, 26, 10, "#7EC8F2", 5); rr(ctx, 10, 10, 50, 90, 16, col, 6); ell(ctx, 70, -70, 46, 40, "#FFD23F", 6); line(ctx, 60, 20, 80, 50, 8, INK); ctx.restore(); }
+function helmet(ctx, x, y, s) { ctx.beginPath(); ctx.ellipse(x, y, 150 * s, 120 * s, 0, Math.PI, TAU); ctx.closePath(); ctx.fillStyle = "#556B2F"; ctx.fill(); ctx.lineWidth = 7 * s; ctx.strokeStyle = INK; ctx.stroke(); rr(ctx, x - 170 * s, y - 10 * s, 340 * s, 30 * s, 12 * s, "#4A5E28", 6 * s); }
+function boom(ctx, x, y, r, k) { if (k <= 0 || k >= 1) return; const rr_ = r * easeOut(k); ctx.save(); ctx.globalAlpha = 1 - k * .6;
+  for (let i = 0; i < 12; i++) { const a = i / 12 * TAU; ell(ctx, x + Math.cos(a) * rr_ * .6, y + Math.sin(a) * rr_ * .45, rr_ * .45, rr_ * .4, i % 2 ? "#FF8A3D" : "#FFD23F", 5); }
+  ell(ctx, x, y, rr_ * .55, rr_ * .45, "#FFF1B8"); ctx.restore(); bigText(ctx, "BOOM!", x, y, 110 * (.7 + .5 * easeOut(k)), "#FFD23F", 1, -.1, "#7A1E00"); }
+function flare(ctx, x, y, s = 1) { ctx.save(); ctx.globalCompositeOperation = "screen"; glow(ctx, x, y, 260 * s, "255,220,180", .8); for (let i = 1; i < 5; i++) { const g = ctx.createRadialGradient(x + i * 90 * s, y + i * 70 * s, 0, x + i * 90 * s, y + i * 70 * s, 40 * s * i); g.addColorStop(0, "rgba(120,220,255,.25)"); g.addColorStop(1, "rgba(120,220,255,0)"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); } line(ctx, x - 500 * s, y, x + 500 * s, y, 6 * s, "rgba(255,230,200,.7)"); ctx.restore(); }
+function teal(ctx, a = .22) { grade(ctx, "#1AA3A3", a, "soft-light"); grade(ctx, "#FF8A3D", a * .7, "overlay"); }

@@ -24,7 +24,13 @@ const stroke = (px: number): React.CSSProperties => ({ WebkitTextStroke: `${px}p
 const TAG: Record<string, { bg: string; fg: string; label: string }> = {
   JAMIL: { bg: "#2E8B57", fg: "#FFFFFF", label: "😨 JAMIL" },
   POCONG: { bg: "#F2EFE6", fg: "#2B1E1A", label: "👻 POCONG" },
+  CIKGU: { bg: "#F5F5F5", fg: "#1E2A4A", label: "👨‍🏫 CIKGU" },
+  PENGULAS: { bg: "#F2C230", fg: "#111111", label: "📣 PENGULAS" },
+  LELAKI: { bg: "#556B2F", fg: "#FFFFFF", label: "🪖 ABANG MILO" },
+  WARTAWAN: { bg: "#4F8FD6", fg: "#FFFFFF", label: "🎤 WARTAWAN" },
+  KETUA: { bg: "#1B1B1F", fg: "#FFD23F", label: "😎 KETUA SAMSENG" },
 };
+const QUOTE = (w?: string) => !!w && w !== "N" && !w.startsWith("ANCHOR");
 
 const Sarikata: React.FC<{ subs: Sub[]; T: number; fps: number }> = ({ subs, T, fps }) => {
   const idx = subs.findIndex((k, i) => !k.sembunyi && T >= k.mula - 0.04 && T < Math.min(subs[i + 1] ? subs[i + 1].mula - 0.02 : 1e9, k.tamat + 0.35));
@@ -39,16 +45,16 @@ const Sarikata: React.FC<{ subs: Sub[]; T: number; fps: number }> = ({ subs, T, 
       transform: `scale(${interpolate(pop, [0, 1], [0.85, 1])})`, opacity: pop }}>
       {tag && <div style={{ background: tag.bg, color: tag.fg, fontFamily: FONT, fontWeight: 900, fontSize: 38, padding: "8px 26px", borderRadius: 999, border: "5px solid #000" }}>{tag.label}</div>}
       <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, lineHeight: 1.18, textAlign: "center", color: "#fff", ...stroke(14) }}>
-        {k.watak && k.watak !== "N" ? "“" : ""}
+        {QUOTE(k.watak) ? "“" : ""}
         {words.map((w, i) => {
           const said = T >= w.mula, now = T >= w.mula && T < w.tamat;
           return (
-            <span key={i} style={{ color: said ? hi : "#FFFFFF", display: "inline-block", transform: `scale(${now ? 1.12 : 1})`, margin: "0 9px" }}>
+            <span key={i} style={{ color: said ? hi : "#FFFFFF", display: "inline-block", transform: `translateY(${now ? -6 : 0}px)`, margin: "0 12px" }}>
               {w.w.replace(/[“”]/g, "")}
             </span>
           );
         })}
-        {k.watak && k.watak !== "N" ? "”" : ""}
+        {QUOTE(k.watak) ? "”" : ""}
       </div>
     </div>
   );
@@ -79,6 +85,61 @@ const Kad: React.FC<{ T: number; t0: number; fps: number; children: React.ReactN
   if (T < t0) return null;
   return <div style={{ position: "absolute", top, left: 0, width: 1080, display: "flex", justifyContent: "center", transform: `scale(${s})` }}>{children}</div>;
 };
+
+// ---------- Grafik tindanan generik (adegan.json → "overlay") ----------
+type Ov = { jenis: string; mula: number; tamat: number; [k: string]: any };
+const sp = (T: number, t0: number, fps: number, damping = 12) => spring({ frame: Math.round((T - t0) * fps), fps, config: { damping, stiffness: 170 } });
+const Berita: React.FC<{ o: Ov; T: number; fps: number }> = ({ o, T, fps }) => {
+  const a = sp(T, o.mula, fps), b = sp(T, o.mula + 0.35, fps), out = interpolate(T, [o.tamat - 0.3, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const tick = ((T - o.mula) * 260) % 2200;
+  return (
+    <div style={{ opacity: out }}>
+      <div style={{ position: "absolute", top: 165, left: 40, display: "flex", gap: 12, alignItems: "center", transform: `translateX(${(1 - a) * -700}px)` }}>
+        <div style={{ background: "#D50000", color: "#fff", fontFamily: FONT, fontWeight: 900, fontSize: 54, padding: "10px 26px", border: "6px solid #000", transform: "skewX(-8deg)" }}>{o.kepala}</div>
+        <div style={{ background: "#fff", color: "#D50000", fontFamily: FONT, fontWeight: 900, fontSize: 40, padding: "12px 18px", border: "6px solid #000", opacity: 0.6 + 0.4 * Math.abs(Math.sin(T * 4)) }}>● LIVE</div>
+      </div>
+      <div style={{ position: "absolute", top: 930, left: 0, width: 1080, transform: `translateX(${(1 - b) * 1100}px)` }}>
+        <div style={{ margin: "0 40px", background: "linear-gradient(90deg,#FFFFFF,#E3ECF8)", border: "6px solid #000", padding: "12px 24px", fontFamily: FONT, fontWeight: 900, fontSize: 46, color: "#0D2A5C" }}>
+          <span style={{ background: "#0D2A5C", color: "#FFD23F", padding: "2px 14px", marginRight: 14 }}>JNM 24</span>{o.tajuk}
+        </div>
+        <div style={{ margin: "0 40px", background: "#FFD23F", borderLeft: "6px solid #000", borderRight: "6px solid #000", borderBottom: "6px solid #000", overflow: "hidden", height: 58 }}>
+          <div style={{ whiteSpace: "nowrap", fontFamily: FONT, fontWeight: 800, fontSize: 36, lineHeight: "58px", color: "#111", transform: `translateX(${1000 - tick}px)` }}>{(o.ticker || "").repeat(3)}</div>
+        </div>
+      </div>
+    </div>
+  );
+};
+const Overlays: React.FC<{ list: Ov[]; T: number; fps: number }> = ({ list, T, fps }) => (
+  <>
+    {list.filter((o) => T >= o.mula && T < o.tamat).map((o, i) => {
+      if (o.jenis === "letterbox") { const k = Math.min(sp(T, o.mula, fps, 20), interpolate(T, [o.tamat - 0.25, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })); return <React.Fragment key={i}><div style={{ position: "absolute", top: 0, left: 0, width: 1080, height: 150 * k, background: "#000" }} /><div style={{ position: "absolute", bottom: 0, left: 0, width: 1080, height: 150 * k, background: "#000" }} /></React.Fragment>; }
+      if (o.jenis === "berita") return <Berita key={i} o={o} T={T} fps={fps} />;
+      if (o.jenis === "tajuk") return (
+        <div key={i} style={{ position: "absolute", top: 230, left: 40, width: 1000, display: "flex", flexDirection: "column", alignItems: "center", gap: 4 }}>
+          {o.baris.map((t: string, j: number) => { const k = sp(T, o.mula + j * 0.55, fps, 9); return <div key={j} style={{ fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: j === 0 ? 96 : j === 1 ? 84 : 112, color: ["#FFFFFF", "#FFD23F", "#FF4D8D"][j], transform: `scale(${k}) rotate(${(j % 2 ? 2 : -2) * (1 - k)}deg)`, textAlign: "center", ...stroke(16) }}>{t}</div>; })}
+        </div>);
+      if (o.jenis === "nota") return <div key={i} style={{ position: "absolute", top: 172, right: 40, background: "rgba(0,0,0,.55)", color: "#fff", fontFamily: FONT, fontWeight: 800, fontSize: 30, padding: "6px 16px", borderRadius: 12 }}>{o.teks}</div>;
+      if (o.jenis === "babak") { const k = sp(T, o.mula, fps, 14), out = interpolate(T, [o.tamat - 0.3, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        return (<div key={i} style={{ position: "absolute", top: 700, left: 0, width: 1080, display: "flex", flexDirection: "column", alignItems: "center", opacity: out, transform: `translateX(${(1 - k) * -1080}px)` }}>
+          <div style={{ background: "#FFD23F", color: "#000", fontFamily: FONT, fontWeight: 900, fontSize: 46, padding: "6px 30px", border: "6px solid #000" }}>{o.teks}</div>
+          <div style={{ marginTop: 10, background: "#000", color: "#fff", fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: 70, padding: "10px 34px", transform: "skewX(-8deg)" }}>{o.sub}</div>
+        </div>); }
+      if (o.jenis === "live") { const k = sp(T, o.mula, fps);
+        return (<div key={i} style={{ position: "absolute", top: 165, left: 40, display: "flex", gap: 12, transform: `translateX(${(1 - k) * -700}px)` }}>
+          <div style={{ background: "#D50000", color: "#fff", fontFamily: FONT, fontWeight: 900, fontSize: 40, padding: "10px 18px", border: "6px solid #000", opacity: 0.6 + 0.4 * Math.abs(Math.sin(T * 4)) }}>● LIVE</div>
+          <div style={{ background: "#fff", color: "#111", fontFamily: FONT, fontWeight: 900, fontSize: 32, padding: "14px 18px", border: "6px solid #000" }}>{o.teks}</div>
+        </div>); }
+      if (o.jenis === "beep") { const k = sp(T, o.mula, fps, 8); return <div key={i} style={{ position: "absolute", top: 380, left: 0, width: 1080, textAlign: "center", fontFamily: FONT, fontWeight: 900, fontSize: 120, color: "#FF2D55", transform: `scale(${k}) rotate(-8deg)`, ...stroke(18) }}>*BEEP!* 🤐</div>; }
+      if (o.jenis === "akhir") return (
+        <div key={i} style={{ position: "absolute", top: 330, left: 40, width: 1000, display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
+          {o.baris.map((t: string, j: number) => { const k = sp(T, o.mula + j * 0.25, fps, 10); return <div key={j} style={{ fontFamily: FONT, fontWeight: 900, fontSize: j === 0 ? 150 : 70, color: j === 0 ? "#FFFFFF" : j === 1 ? "#FFD23F" : "#FF4D8D", transform: `scale(${k})`, textAlign: "center", ...stroke(j === 0 ? 22 : 14) }}>{t}</div>; })}
+          <div style={{ marginTop: 40, fontFamily: FONT, fontWeight: 700, fontSize: 30, color: "#ddd", textAlign: "center", opacity: sp(T, o.mula + 1, fps) }}>{o.nota}</div>
+          <div style={{ marginTop: 20, background: "#FF2D55", color: "#fff", fontFamily: FONT, fontWeight: 900, fontSize: 54, padding: "16px 40px", borderRadius: 999, border: "6px solid #000", transform: `scale(${sp(T, o.mula + 1.2, fps, 9)})` }}>🔔 FOLLOW JANIMATION</div>
+        </div>);
+      return null;
+    })}
+  </>
+);
 
 export const Episod: React.FC<{ ep: string }> = ({ ep }) => {
   const frame = useCurrentFrame();
@@ -117,13 +178,14 @@ export const Episod: React.FC<{ ep: string }> = ({ ep }) => {
       <canvas ref={canvas} width={1080} height={1920} style={{ width: 1080, height: 1920 }} />
       {data && (
         <>
-          <HookTitle sub={subs.find((s) => s.sembunyi)} T={T} fps={fps} />
-          {cta && T >= cta.mula && T < cta.tamat && (
+          {data.overlay && <Overlays list={data.overlay} T={T} fps={fps} />}
+          {!data.overlay && <HookTitle sub={subs.find((s) => s.sembunyi)} T={T} fps={fps} />}
+          {!data.overlay && cta && T >= cta.mula && T < cta.tamat && (
             <Kad T={T} t0={cta.mula + 0.6} fps={fps} top={260}>
               <div style={{ background: "#FF2D55", color: "#fff", fontFamily: FONT, fontWeight: 900, fontSize: 64, padding: "22px 48px", borderRadius: 999, border: "7px solid #000" }}>🔔 FOLLOW JANIMATION</div>
             </Kad>
           )}
-          {last && T >= last.mula && (
+          {!data.overlay && last && T >= last.mula && (
             <div style={{ position: "absolute", top: 260, left: 60, width: 960, display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
               {[["KALAU NAMPAK POCONG,", 74, "#FFFFFF"], ["JANGAN LARI…", 104, "#FFD23F"], ["MUNGKIN DIA CUMA", 74, "#FFFFFF"], ["NAK MINTA TOLONG! 😂", 92, "#FF4D5E"]].map(([t, sz, c], i) => {
                 const s = spring({ frame: Math.round((T - last.mula - i * 0.18) * fps), fps, config: { damping: 11 } });

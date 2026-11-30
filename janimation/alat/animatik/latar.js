@@ -294,3 +294,34 @@ function kampungDay(ctx, t) {
   palm(ctx, 980, 1250, 620); palm(ctx, -60, 1250, 560); kampungHouse(ctx, 60, 1250, 1.05);
   ground(ctx, 1250, "#B79B6A"); road(ctx, 1420, 220, "#C9AE84", false);
 }
+
+// ---------- Klang (gaya poster aksi) ----------
+function gtaSky(ctx, t) { skyGrad(ctx, [[0, "#2B1055"], [.45, "#D5419A"], [.75, "#FF8A3D"], [1, "#FFD46B"]], -300, 1400); ell(ctx, 540, 1080, 260, 260, "#FFE9A8"); glow(ctx, 540, 1080, 700, "255,180,120", .45);
+  for (let i = 0; i < 6; i++) line(ctx, 260, 1000 + i * 40, 820, 1000 + i * 40, 12, "#D5419A"); }
+function skylineDark(ctx, base, col = "#2A1240") { const r = rng(21); ctx.fillStyle = col; for (let x = -200; x < W + 200; x += 80) { const h = 140 + r() * 380; ctx.fillRect(x, base - h, 74, h + 20); } }
+function klangSign(ctx, x, y, s) { const L = "KLANG"; for (let i = 0; i < 5; i++) { const lx = x + (i - 2) * 140 * s; line(ctx, lx, y + 60 * s, lx, y + 160 * s, 6 * s, "#3A2A4A"); ctx.save(); ctx.translate(lx, y); ctx.rotate((i - 2) * .02); ctx.font = `900 ${150 * s}px Inter`; ctx.textAlign = "center"; ctx.lineWidth = 12 * s; ctx.strokeStyle = INK; ctx.strokeText(L[i], 0, 50 * s); ctx.fillStyle = "#FFFFFF"; ctx.fillText(L[i], 0, 50 * s); ctx.restore(); } }
+function klangAerial(ctx, t) { gtaSky(ctx, t); skylineDark(ctx, 1500); ell(ctx, 540, 1420, 900, 260, "#3B1A55"); klangSign(ctx, 540, 1200, 1); for (const x of [-170, 1250]) palm(ctx, x, 1700, 620); ground(ctx, 1500, "#1E0F33"); }
+function malaysiaMap(ctx, x, y, s, col = "#2E8B57", t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  poly(ctx, [[-260, -300], [-200, -330], [-150, -280], [-120, -150], [-80, -60], [-60, 40], [-30, 120], [10, 180], [0, 220], [-60, 200], [-110, 120], [-170, 0], [-220, -120], [-270, -230]], col, 8);
+  poly(ctx, [[80, 40], [160, 0], [260, -40], [340, -120], [420, -170], [460, -120], [430, -40], [380, 20], [300, 80], [200, 110], [110, 100]], col, 8);
+  const kx = -150, ky = 20, p = 1 + .2 * Math.sin(t * 6); glow(ctx, kx, ky, 90 * p, "255,210,60", .7); star(ctx, kx, ky, 46 * p, "#FFD23F", 6); ctx.restore(); }
+function newsStudio(ctx, t, night = 0) { skyGrad(ctx, night ? [[0, "#0A1030"], [1, "#1E2A5A"]] : [[0, "#0D2A5C"], [1, "#2D6CC0"]]);
+  rr(ctx, 60, 220, 960, 700, 20, night ? "#122046" : "#173E7A", 8); for (let i = 0; i < 12; i++) line(ctx, 60 + i * 80, 220, 60 + i * 80, 920, 2, "rgba(255,255,255,.08)");
+  malaysiaMap(ctx, 600, 560, .95, night ? "#3E5FA8" : "#3FAE6E", t); for (let i = 0; i < 3; i++) glow(ctx, 200 + i * 340, 200, 220, night ? "120,140,255" : "120,200,255", .25);
+  ground(ctx, 1150, night ? "#0B1430" : "#0F2650"); }
+function newsDesk(ctx, y, night = 0) { ctx.beginPath(); ctx.moveTo(-60, y); ctx.quadraticCurveTo(540, y - 80, 1140, y); ctx.lineTo(1140, 1920); ctx.lineTo(-60, 1920); ctx.closePath();
+  const g = ctx.createLinearGradient(0, y, 0, y + 300); g.addColorStop(0, night ? "#2A3A70" : "#E6EEF8"); g.addColorStop(1, night ? "#121A38" : "#9DB6D6"); ctx.fillStyle = g; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+  line(ctx, -60, y + 60, 1140, y + 20, 14, "#C62828"); }
+function warStreet(ctx, t) { skyGrad(ctx, [[0, "#3B1E54"], [.6, "#FF6B3D"], [1, "#FFB35C"]], -300, 1300); shophouses(ctx, -140, 1300, 5, 1, 13, true); ground(ctx, 1300, "#4A3A3A"); road(ctx, 1450, 400, "#3A3A44", true);
+  for (let i = 0; i < 5; i++) puff(ctx, 100 + i * 230, 1120 - Math.sin(t + i) * 30, 120, "#5A4A5A", .55); }
+function kedaiRuncit(ctx, t) { skyGrad(ctx, [[0, "#FFF4D6"], [1, "#FFE0A8"]]);
+  for (let r = 0; r < 5; r++) { rr(ctx, -40, 300 + r * 230, 1160, 26, 6, "#8C6440", 5); for (let c = 0; c < 11; c++) { const cols = r === 3 || r === 4 ? ["#FFD23F", "#F5B041"] : ["#E74C3C", "#3498DB", "#27AE60", "#8E44AD", "#F39C12"]; rr(ctx, -20 + c * 105, 300 + r * 230 - 150, 90, 145, 10, cols[(c + r) % cols.length], 4); if (r >= 3) { ctx.fillStyle = "#C62828"; ctx.fillRect(-12 + c * 105, 300 + r * 230 - 120, 74, 20); } } }
+  ground(ctx, 1450, "#D9C7A8"); }
+function govBuilding(ctx, t) { skyGrad(ctx, [[0, "#1A2A6C"], [.6, "#B21F5A"], [1, "#FDBB2D"]], -300, 1300);
+  rr(ctx, 120, 420, 840, 880, 0, "#E8E6F0", 8); for (let i = 0; i < 6; i++) rr(ctx, 160 + i * 140, 560, 60, 740, 6, "#C9C4D6", 5); rr(ctx, 80, 360, 920, 80, 10, "#D9D4E6", 8);
+  rr(ctx, 260, 440, 560, 90, 12, "#1E2A4A", 6); ctx.fillStyle = "#FFD23F"; ctx.font = "900 42px Inter"; ctx.textAlign = "center"; ctx.fillText("BANGUNAN KERAJAAN KLANG", 540, 500); ctx.textAlign = "left";
+  ground(ctx, 1300, "#6E6A7A"); for (const x of [-110, 1190]) palm(ctx, x, 1320, 560); }
+function gangMap(ctx, t, k) { skyGrad(ctx, [[0, "#101830"], [1, "#22305A"]]);
+  const R = [["GANG BUKIT", "#E53935", [[120, 300], [560, 260], [600, 700], [160, 760]]], ["GANG RANTAU", "#1E88E5", [[560, 260], [980, 320], [940, 820], [600, 700]]], ["GANG PANDAMARAN", "#43A047", [[160, 760], [600, 700], [940, 820], [880, 1250], [200, 1200]]]];
+  R.forEach(([n, c, pts], i) => { const a = clamp(k * 3 - i); ctx.save(); ctx.globalAlpha = .25 + .55 * a; poly(ctx, pts, c, 8); ctx.restore(); if (a > 0) { const cx = pts.reduce((s, p) => s + p[0], 0) / pts.length, cy = pts.reduce((s, p) => s + p[1], 0) / pts.length; bigText(ctx, n, cx, cy + 120, 46, "#FFFFFF", easeBack(a), 0, "#000"); } });
+  ctx.save(); ctx.setLineDash([18, 14]); ctx.lineWidth = 6; ctx.strokeStyle = "rgba(255,255,255,.5)"; ctx.strokeRect(100, 240, 900, 1040); ctx.restore(); }

@@ -1,0 +1,1916 @@
+{
+ "episod": {
+  "kod": "EP008",
+  "tajuk": "POV: Klang Jadi Ibu Negara Malaysia 💀",
+  "format": "B — Apa Jadi Kalau? (parodi berita)",
+  "audio": "suara/narasi_beep.wav",
+  "audio_campuran": "suara/campuran.wav",
+  "audio_asal": "suara/narasi_asal.mp3",
+  "durasi_audio": 87.5,
+  "enjin": "remotion"
+ },
+ "sari_kata": [
+  {
+   "mula": 0.0,
+   "tamat": 2.795,
+   "teks": "POV: KLANG JADI IBU NEGARA MALAYSIA!",
+   "watak": "ANCHOR",
+   "kata": [
+    {
+     "w": "POV:",
+     "mula": 0.0,
+     "tamat": 0.233
+    },
+    {
+     "w": "KLANG",
+     "mula": 0.233,
+     "tamat": 0.466
+    },
+    {
+     "w": "JADI",
+     "mula": 0.466,
+     "tamat": 0.932
+    },
+    {
+     "w": "IBU",
+     "mula": 0.932,
+     "tamat": 1.397
+    },
+    {
+     "w": "NEGARA",
+     "mula": 1.397,
+     "tamat": 2.096
+    },
+    {
+     "w": "MALAYSIA!",
+     "mula": 2.096,
+     "tamat": 2.795
+    }
+   ],
+   "sembunyi": true
+  },
+  {
+   "mula": 3.095,
+   "tamat": 6.61,
+   "teks": "BREAKING NEWS! KLANG RASMI MENJADI IBU NEGARA MALAYSIA!",
+   "watak": "ANCHOR",
+   "kata": [
+    {
+     "w": "BREAKING",
+     "mula": 3.095,
+     "tamat": 3.509
+    },
+    {
+     "w": "NEWS!",
+     "mula": 3.509,
+     "tamat": 3.715
+    },
+    {
+     "w": "KLANG",
+     "mula": 3.715,
+     "tamat": 3.922
+    },
+    {
+     "w": "RASMI",
+     "mula": 3.922,
+     "tamat": 4.336
+    },
+    {
+     "w": "MENJADI",
+     "mula": 4.336,
+     "tamat": 4.956
+    },
+    {
+     "w": "IBU",
+     "mula": 4.956,
+     "tamat": 5.369
+    },
+    {
+     "w": "NEGARA",
+     "mula": 5.369,
+     "tamat": 5.99
+    },
+    {
+     "w": "MALAYSIA!",
+     "mula": 5.99,
+     "tamat": 6.61
+    }
+   ]
+  },
+  {
+   "mula": 6.91,
+   "tamat": 11.037,
+   "teks": "Mulai hari ini, semua rakyat wajib belajar seni mempertahankan diri!",
+   "watak": "ANCHOR",
+   "kata": [
+    {
+     "w": "Mulai",
+     "mula": 6.91,
+     "tamat": 7.254
+    },
+    {
+     "w": "hari",
+     "mula": 7.254,
+     "tamat": 7.598
+    },
+    {
+     "w": "ini,",
+     "mula": 7.598,
+     "tamat": 7.942
+    },
+    {
+     "w": "semua",
+     "mula": 7.942,
+     "tamat": 8.286
+    },
+    {
+     "w": "rakyat",
+     "mula": 8.286,
+     "tamat": 8.63
+    },
+    {
+     "w": "wajib",
+     "mula": 8.63,
+     "tamat": 8.974
+    },
+    {
+     "w": "belajar",
+     "mula": 8.974,
+     "tamat": 9.489
+    },
+    {
+     "w": "seni",
+     "mula": 9.489,
+     "tamat": 9.833
+    },
+    {
+     "w": "mempertahankan",
+     "mula": 9.833,
+     "tamat": 10.693
+    },
+    {
+     "w": "diri!",
+     "mula": 10.693,
+     "tamat": 11.037
+    }
+   ]
+  },
+  {
+   "mula": 11.337,
+   "tamat": 14.859,
+   "teks": "Pagi-pagi lagi, budak sekolah datang ke kelas dengan gaya samseng.",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Pagi-pagi",
+     "mula": 11.337,
+     "tamat": 11.977
+    },
+    {
+     "w": "lagi,",
+     "mula": 11.977,
+     "tamat": 12.298
+    },
+    {
+     "w": "budak",
+     "mula": 12.298,
+     "tamat": 12.618
+    },
+    {
+     "w": "sekolah",
+     "mula": 12.618,
+     "tamat": 13.098
+    },
+    {
+     "w": "datang",
+     "mula": 13.098,
+     "tamat": 13.418
+    },
+    {
+     "w": "ke",
+     "mula": 13.418,
+     "tamat": 13.578
+    },
+    {
+     "w": "kelas",
+     "mula": 13.578,
+     "tamat": 13.898
+    },
+    {
+     "w": "dengan",
+     "mula": 13.898,
+     "tamat": 14.219
+    },
+    {
+     "w": "gaya",
+     "mula": 14.219,
+     "tamat": 14.539
+    },
+    {
+     "w": "samseng.",
+     "mula": 14.539,
+     "tamat": 14.859
+    }
+   ]
+  },
+  {
+   "mula": 15.159,
+   "tamat": 20.134,
+   "teks": "Ada yang bawa beg sekolah, ada yang bawa pembaris panjang dan ada yang bawa pistol air!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Ada",
+     "mula": 15.159,
+     "tamat": 15.514
+    },
+    {
+     "w": "yang",
+     "mula": 15.514,
+     "tamat": 15.692
+    },
+    {
+     "w": "bawa",
+     "mula": 15.692,
+     "tamat": 16.047
+    },
+    {
+     "w": "beg",
+     "mula": 16.047,
+     "tamat": 16.225
+    },
+    {
+     "w": "sekolah,",
+     "mula": 16.225,
+     "tamat": 16.758
+    },
+    {
+     "w": "ada",
+     "mula": 16.758,
+     "tamat": 17.113
+    },
+    {
+     "w": "yang",
+     "mula": 17.113,
+     "tamat": 17.291
+    },
+    {
+     "w": "bawa",
+     "mula": 17.291,
+     "tamat": 17.647
+    },
+    {
+     "w": "pembaris",
+     "mula": 17.647,
+     "tamat": 18.18
+    },
+    {
+     "w": "panjang",
+     "mula": 18.18,
+     "tamat": 18.535
+    },
+    {
+     "w": "dan",
+     "mula": 18.535,
+     "tamat": 18.713
+    },
+    {
+     "w": "ada",
+     "mula": 18.713,
+     "tamat": 19.068
+    },
+    {
+     "w": "yang",
+     "mula": 19.068,
+     "tamat": 19.246
+    },
+    {
+     "w": "bawa",
+     "mula": 19.246,
+     "tamat": 19.601
+    },
+    {
+     "w": "pistol",
+     "mula": 19.601,
+     "tamat": 19.956
+    },
+    {
+     "w": "air!",
+     "mula": 19.956,
+     "tamat": 20.134
+    }
+   ]
+  },
+  {
+   "mula": 20.434,
+   "tamat": 24.347,
+   "teks": "“Hari ini kita belajar mata pelajaran Bergaduh 101.”",
+   "watak": "CIKGU",
+   "kata": [
+    {
+     "w": "Hari",
+     "mula": 20.434,
+     "tamat": 20.846
+    },
+    {
+     "w": "ini",
+     "mula": 20.846,
+     "tamat": 21.258
+    },
+    {
+     "w": "kita",
+     "mula": 21.258,
+     "tamat": 21.67
+    },
+    {
+     "w": "belajar",
+     "mula": 21.67,
+     "tamat": 22.288
+    },
+    {
+     "w": "mata",
+     "mula": 22.288,
+     "tamat": 22.699
+    },
+    {
+     "w": "pelajaran",
+     "mula": 22.699,
+     "tamat": 23.523
+    },
+    {
+     "w": "Bergaduh",
+     "mula": 23.523,
+     "tamat": 24.141
+    },
+    {
+     "w": "101.",
+     "mula": 24.141,
+     "tamat": 24.347
+    }
+   ]
+  },
+  {
+   "mula": 24.647,
+   "tamat": 26.884,
+   "teks": "“Siapa tak lulus, kena masuk kelas tambahan!”",
+   "watak": "CIKGU",
+   "kata": [
+    {
+     "w": "Siapa",
+     "mula": 24.647,
+     "tamat": 24.967
+    },
+    {
+     "w": "tak",
+     "mula": 24.967,
+     "tamat": 25.126
+    },
+    {
+     "w": "lulus,",
+     "mula": 25.126,
+     "tamat": 25.446
+    },
+    {
+     "w": "kena",
+     "mula": 25.446,
+     "tamat": 25.765
+    },
+    {
+     "w": "masuk",
+     "mula": 25.765,
+     "tamat": 26.085
+    },
+    {
+     "w": "kelas",
+     "mula": 26.085,
+     "tamat": 26.405
+    },
+    {
+     "w": "tambahan!",
+     "mula": 26.405,
+     "tamat": 26.884
+    }
+   ]
+  },
+  {
+   "mula": 27.184,
+   "tamat": 34.282,
+   "teks": "Habis sekolah, diumumkan perlawanan persahabatan antara SMK Bukit Tinggi Klang menentang SMK Rantau Panjang Klang!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Habis",
+     "mula": 27.184,
+     "tamat": 27.59
+    },
+    {
+     "w": "sekolah,",
+     "mula": 27.59,
+     "tamat": 28.198
+    },
+    {
+     "w": "diumumkan",
+     "mula": 28.198,
+     "tamat": 28.806
+    },
+    {
+     "w": "perlawanan",
+     "mula": 28.806,
+     "tamat": 29.618
+    },
+    {
+     "w": "persahabatan",
+     "mula": 29.618,
+     "tamat": 30.632
+    },
+    {
+     "w": "antara",
+     "mula": 30.632,
+     "tamat": 31.24
+    },
+    {
+     "w": "SMK",
+     "mula": 31.24,
+     "tamat": 31.443
+    },
+    {
+     "w": "Bukit",
+     "mula": 31.443,
+     "tamat": 31.848
+    },
+    {
+     "w": "Tinggi",
+     "mula": 31.848,
+     "tamat": 32.254
+    },
+    {
+     "w": "Klang",
+     "mula": 32.254,
+     "tamat": 32.457
+    },
+    {
+     "w": "menentang",
+     "mula": 32.457,
+     "tamat": 33.065
+    },
+    {
+     "w": "SMK",
+     "mula": 33.065,
+     "tamat": 33.268
+    },
+    {
+     "w": "Rantau",
+     "mula": 33.268,
+     "tamat": 33.674
+    },
+    {
+     "w": "Panjang",
+     "mula": 33.674,
+     "tamat": 34.079
+    },
+    {
+     "w": "Klang!",
+     "mula": 34.079,
+     "tamat": 34.282
+    }
+   ]
+  },
+  {
+   "mula": 34.582,
+   "tamat": 37.75,
+   "teks": "“PERLAWANAN PALING DINANTI-NANTIKAN! SIAPA RAJA KLANG?!”",
+   "watak": "PENGULAS",
+   "kata": [
+    {
+     "w": "PERLAWANAN",
+     "mula": 34.582,
+     "tamat": 35.327
+    },
+    {
+     "w": "PALING",
+     "mula": 35.327,
+     "tamat": 35.7
+    },
+    {
+     "w": "DINANTI-NANTIKAN!",
+     "mula": 35.7,
+     "tamat": 36.818
+    },
+    {
+     "w": "SIAPA",
+     "mula": 36.818,
+     "tamat": 37.191
+    },
+    {
+     "w": "RAJA",
+     "mula": 37.191,
+     "tamat": 37.564
+    },
+    {
+     "w": "KLANG?!",
+     "mula": 37.564,
+     "tamat": 37.75
+    }
+   ]
+  },
+  {
+   "mula": 38.05,
+   "tamat": 42.328,
+   "teks": "Di Klang, nak keluar beli barang pun kena buat persediaan macam nak masuk medan perang!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Di",
+     "mula": 38.05,
+     "tamat": 38.221
+    },
+    {
+     "w": "Klang,",
+     "mula": 38.221,
+     "tamat": 38.392
+    },
+    {
+     "w": "nak",
+     "mula": 38.392,
+     "tamat": 38.563
+    },
+    {
+     "w": "keluar",
+     "mula": 38.563,
+     "tamat": 38.906
+    },
+    {
+     "w": "beli",
+     "mula": 38.906,
+     "tamat": 39.248
+    },
+    {
+     "w": "barang",
+     "mula": 39.248,
+     "tamat": 39.59
+    },
+    {
+     "w": "pun",
+     "mula": 39.59,
+     "tamat": 39.761
+    },
+    {
+     "w": "kena",
+     "mula": 39.761,
+     "tamat": 40.103
+    },
+    {
+     "w": "buat",
+     "mula": 40.103,
+     "tamat": 40.275
+    },
+    {
+     "w": "persediaan",
+     "mula": 40.275,
+     "tamat": 40.788
+    },
+    {
+     "w": "macam",
+     "mula": 40.788,
+     "tamat": 41.13
+    },
+    {
+     "w": "nak",
+     "mula": 41.13,
+     "tamat": 41.301
+    },
+    {
+     "w": "masuk",
+     "mula": 41.301,
+     "tamat": 41.644
+    },
+    {
+     "w": "medan",
+     "mula": 41.644,
+     "tamat": 41.986
+    },
+    {
+     "w": "perang!",
+     "mula": 41.986,
+     "tamat": 42.328
+    }
+   ]
+  },
+  {
+   "mula": 42.628,
+   "tamat": 48.0,
+   "teks": "Seorang lelaki memakai helmet, jaket tebal dan membawa pistol air sebelum keluar membeli Milo.",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Seorang",
+     "mula": 42.628,
+     "tamat": 42.975
+    },
+    {
+     "w": "lelaki",
+     "mula": 42.975,
+     "tamat": 43.494
+    },
+    {
+     "w": "memakai",
+     "mula": 43.494,
+     "tamat": 44.014
+    },
+    {
+     "w": "helmet,",
+     "mula": 44.014,
+     "tamat": 44.361
+    },
+    {
+     "w": "jaket",
+     "mula": 44.361,
+     "tamat": 44.707
+    },
+    {
+     "w": "tebal",
+     "mula": 44.707,
+     "tamat": 45.054
+    },
+    {
+     "w": "dan",
+     "mula": 45.054,
+     "tamat": 45.227
+    },
+    {
+     "w": "membawa",
+     "mula": 45.227,
+     "tamat": 45.747
+    },
+    {
+     "w": "pistol",
+     "mula": 45.747,
+     "tamat": 46.094
+    },
+    {
+     "w": "air",
+     "mula": 46.094,
+     "tamat": 46.267
+    },
+    {
+     "w": "sebelum",
+     "mula": 46.267,
+     "tamat": 46.787
+    },
+    {
+     "w": "keluar",
+     "mula": 46.787,
+     "tamat": 47.134
+    },
+    {
+     "w": "membeli",
+     "mula": 47.134,
+     "tamat": 47.653
+    },
+    {
+     "w": "Milo.",
+     "mula": 47.653,
+     "tamat": 48.0
+    }
+   ]
+  },
+  {
+   "mula": 48.3,
+   "tamat": 50.811,
+   "teks": "Tiba-tiba kedengaran bunyi tembakan dan letupan!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Tiba-tiba",
+     "mula": 48.3,
+     "tamat": 48.891
+    },
+    {
+     "w": "kedengaran",
+     "mula": 48.891,
+     "tamat": 49.482
+    },
+    {
+     "w": "bunyi",
+     "mula": 49.482,
+     "tamat": 49.777
+    },
+    {
+     "w": "tembakan",
+     "mula": 49.777,
+     "tamat": 50.22
+    },
+    {
+     "w": "dan",
+     "mula": 50.22,
+     "tamat": 50.368
+    },
+    {
+     "w": "letupan!",
+     "mula": 50.368,
+     "tamat": 50.811
+    }
+   ]
+  },
+  {
+   "mula": 51.111,
+   "tamat": 54.602,
+   "teks": "“AKU KELUAR BELI MILO JE! KENAPA RASA MACAM NAK MASUK MEDAN PERANG?!”",
+   "watak": "LELAKI",
+   "kata": [
+    {
+     "w": "AKU",
+     "mula": 51.111,
+     "tamat": 51.415
+    },
+    {
+     "w": "KELUAR",
+     "mula": 51.415,
+     "tamat": 51.718
+    },
+    {
+     "w": "BELI",
+     "mula": 51.718,
+     "tamat": 52.022
+    },
+    {
+     "w": "MILO",
+     "mula": 52.022,
+     "tamat": 52.325
+    },
+    {
+     "w": "JE!",
+     "mula": 52.325,
+     "tamat": 52.477
+    },
+    {
+     "w": "KENAPA",
+     "mula": 52.477,
+     "tamat": 52.932
+    },
+    {
+     "w": "RASA",
+     "mula": 52.932,
+     "tamat": 53.236
+    },
+    {
+     "w": "MACAM",
+     "mula": 53.236,
+     "tamat": 53.54
+    },
+    {
+     "w": "NAK",
+     "mula": 53.54,
+     "tamat": 53.691
+    },
+    {
+     "w": "MASUK",
+     "mula": 53.691,
+     "tamat": 53.995
+    },
+    {
+     "w": "MEDAN",
+     "mula": 53.92,
+     "tamat": 54.3
+    },
+    {
+     "w": "PERANG?!",
+     "mula": 54.3,
+     "tamat": 54.7
+    }
+   ]
+  },
+  {
+   "mula": 54.902,
+   "tamat": 58.248,
+   "teks": "Dia terus berlari masuk ke kedai dan bersembunyi di belakang rak Maggi!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Dia",
+     "mula": 54.902,
+     "tamat": 55.047
+    },
+    {
+     "w": "terus",
+     "mula": 55.047,
+     "tamat": 55.338
+    },
+    {
+     "w": "berlari",
+     "mula": 55.338,
+     "tamat": 55.775
+    },
+    {
+     "w": "masuk",
+     "mula": 55.775,
+     "tamat": 56.066
+    },
+    {
+     "w": "ke",
+     "mula": 56.066,
+     "tamat": 56.211
+    },
+    {
+     "w": "kedai",
+     "mula": 56.211,
+     "tamat": 56.502
+    },
+    {
+     "w": "dan",
+     "mula": 56.502,
+     "tamat": 56.648
+    },
+    {
+     "w": "bersembunyi",
+     "mula": 56.648,
+     "tamat": 57.23
+    },
+    {
+     "w": "di",
+     "mula": 57.23,
+     "tamat": 57.375
+    },
+    {
+     "w": "belakang",
+     "mula": 57.375,
+     "tamat": 57.812
+    },
+    {
+     "w": "rak",
+     "mula": 57.812,
+     "tamat": 57.957
+    },
+    {
+     "w": "Maggi!",
+     "mula": 57.957,
+     "tamat": 58.248
+    }
+   ]
+  },
+  {
+   "mula": 58.548,
+   "tamat": 63.491,
+   "teks": "Berita malam melaporkan bahawa keselamatan negara kini dikawal oleh ketua-ketua samseng.",
+   "watak": "ANCHOR2",
+   "kata": [
+    {
+     "w": "Berita",
+     "mula": 58.548,
+     "tamat": 58.997
+    },
+    {
+     "w": "malam",
+     "mula": 58.997,
+     "tamat": 59.297
+    },
+    {
+     "w": "melaporkan",
+     "mula": 59.297,
+     "tamat": 59.896
+    },
+    {
+     "w": "bahawa",
+     "mula": 59.896,
+     "tamat": 60.345
+    },
+    {
+     "w": "keselamatan",
+     "mula": 60.345,
+     "tamat": 61.094
+    },
+    {
+     "w": "negara",
+     "mula": 61.094,
+     "tamat": 61.544
+    },
+    {
+     "w": "kini",
+     "mula": 61.544,
+     "tamat": 61.843
+    },
+    {
+     "w": "dikawal",
+     "mula": 61.843,
+     "tamat": 62.293
+    },
+    {
+     "w": "oleh",
+     "mula": 62.293,
+     "tamat": 62.592
+    },
+    {
+     "w": "ketua-ketua",
+     "mula": 62.592,
+     "tamat": 63.191
+    },
+    {
+     "w": "samseng.",
+     "mula": 63.191,
+     "tamat": 63.491
+    }
+   ]
+  },
+  {
+   "mula": 63.791,
+   "tamat": 66.218,
+   "teks": "Setiap kawasan mempunyai ketua gang masing-masing.",
+   "watak": "ANCHOR2",
+   "kata": [
+    {
+     "w": "Setiap",
+     "mula": 63.791,
+     "tamat": 64.115
+    },
+    {
+     "w": "kawasan",
+     "mula": 64.115,
+     "tamat": 64.6
+    },
+    {
+     "w": "mempunyai",
+     "mula": 64.6,
+     "tamat": 65.085
+    },
+    {
+     "w": "ketua",
+     "mula": 65.085,
+     "tamat": 65.409
+    },
+    {
+     "w": "gang",
+     "mula": 65.409,
+     "tamat": 65.571
+    },
+    {
+     "w": "masing-masing.",
+     "mula": 65.571,
+     "tamat": 66.218
+    }
+   ]
+  },
+  {
+   "mula": 66.518,
+   "tamat": 69.526,
+   "teks": "Ada Gang Bukit, Gang Rantau dan Gang Pandamaran!",
+   "watak": "ANCHOR2",
+   "kata": [
+    {
+     "w": "Ada",
+     "mula": 66.518,
+     "tamat": 66.948
+    },
+    {
+     "w": "Gang",
+     "mula": 66.948,
+     "tamat": 67.163
+    },
+    {
+     "w": "Bukit,",
+     "mula": 67.163,
+     "tamat": 67.592
+    },
+    {
+     "w": "Gang",
+     "mula": 67.592,
+     "tamat": 67.807
+    },
+    {
+     "w": "Rantau",
+     "mula": 67.807,
+     "tamat": 68.237
+    },
+    {
+     "w": "dan",
+     "mula": 68.237,
+     "tamat": 68.452
+    },
+    {
+     "w": "Gang",
+     "mula": 68.452,
+     "tamat": 68.667
+    },
+    {
+     "w": "Pandamaran!",
+     "mula": 68.667,
+     "tamat": 69.526
+    }
+   ]
+  },
+  {
+   "mula": 69.826,
+   "tamat": 72.649,
+   "teks": "“Tuan, bagaimana kerajaan memastikan keamanan negara?”",
+   "watak": "WARTAWAN",
+   "kata": [
+    {
+     "w": "Tuan,",
+     "mula": 69.826,
+     "tamat": 69.983
+    },
+    {
+     "w": "bagaimana",
+     "mula": 69.983,
+     "tamat": 70.61
+    },
+    {
+     "w": "kerajaan",
+     "mula": 70.61,
+     "tamat": 71.081
+    },
+    {
+     "w": "memastikan",
+     "mula": 71.081,
+     "tamat": 71.708
+    },
+    {
+     "w": "keamanan",
+     "mula": 71.708,
+     "tamat": 72.179
+    },
+    {
+     "w": "negara?",
+     "mula": 72.179,
+     "tamat": 72.649
+    }
+   ]
+  },
+  {
+   "mula": 72.949,
+   "tamat": 76.452,
+   "teks": "“Senang sahaja. Kalau ada pergaduhan, kami akan turun padang!”",
+   "watak": "KETUA",
+   "kata": [
+    {
+     "w": "Senang",
+     "mula": 72.949,
+     "tamat": 73.283
+    },
+    {
+     "w": "sahaja.",
+     "mula": 73.283,
+     "tamat": 73.783
+    },
+    {
+     "w": "Kalau",
+     "mula": 73.783,
+     "tamat": 74.117
+    },
+    {
+     "w": "ada",
+     "mula": 74.117,
+     "tamat": 74.45
+    },
+    {
+     "w": "pergaduhan,",
+     "mula": 74.45,
+     "tamat": 75.118
+    },
+    {
+     "w": "kami",
+     "mula": 75.118,
+     "tamat": 75.451
+    },
+    {
+     "w": "akan",
+     "mula": 75.451,
+     "tamat": 75.785
+    },
+    {
+     "w": "turun",
+     "mula": 75.785,
+     "tamat": 76.118
+    },
+    {
+     "w": "padang!",
+     "mula": 76.118,
+     "tamat": 76.452
+    }
+   ]
+  },
+  {
+   "mula": 76.752,
+   "tamat": 77.858,
+   "teks": "“Untuk tangkap penjenayah?”",
+   "watak": "WARTAWAN",
+   "kata": [
+    {
+     "w": "Untuk",
+     "mula": 76.752,
+     "tamat": 77.028
+    },
+    {
+     "w": "tangkap",
+     "mula": 77.028,
+     "tamat": 77.305
+    },
+    {
+     "w": "penjenayah?",
+     "mula": 77.305,
+     "tamat": 77.858
+    }
+   ]
+  },
+  {
+   "mula": 78.158,
+   "tamat": 80.747,
+   "teks": "“BUKAN! UNTUK TENTUKAN SIAPA PALING KUAT!”",
+   "watak": "KETUA",
+   "kata": [
+    {
+     "w": "BUKAN!",
+     "mula": 78.158,
+     "tamat": 78.59
+    },
+    {
+     "w": "UNTUK",
+     "mula": 78.59,
+     "tamat": 79.021
+    },
+    {
+     "w": "TENTUKAN",
+     "mula": 79.021,
+     "tamat": 79.668
+    },
+    {
+     "w": "SIAPA",
+     "mula": 79.668,
+     "tamat": 80.1
+    },
+    {
+     "w": "PALING",
+     "mula": 80.1,
+     "tamat": 80.531
+    },
+    {
+     "w": "KUAT!",
+     "mula": 80.531,
+     "tamat": 80.747
+    }
+   ]
+  },
+  {
+   "mula": 81.047,
+   "tamat": 84.051,
+   "teks": "Demikianlah kehidupan di Klang, ibu negara Malaysia.",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Demikianlah",
+     "mula": 81.047,
+     "tamat": 81.715
+    },
+    {
+     "w": "kehidupan",
+     "mula": 81.715,
+     "tamat": 82.382
+    },
+    {
+     "w": "di",
+     "mula": 82.382,
+     "tamat": 82.549
+    },
+    {
+     "w": "Klang,",
+     "mula": 82.549,
+     "tamat": 82.716
+    },
+    {
+     "w": "ibu",
+     "mula": 82.716,
+     "tamat": 83.05
+    },
+    {
+     "w": "negara",
+     "mula": 83.05,
+     "tamat": 83.55
+    },
+    {
+     "w": "Malaysia.",
+     "mula": 83.55,
+     "tamat": 84.051
+    }
+   ]
+  },
+  {
+   "mula": 84.351,
+   "tamat": 87.498,
+   "teks": "Negara lain ada tentera, Klang ada KETUA KAWASAN!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Negara",
+     "mula": 84.351,
+     "tamat": 84.906
+    },
+    {
+     "w": "lain",
+     "mula": 84.906,
+     "tamat": 85.091
+    },
+    {
+     "w": "ada",
+     "mula": 85.091,
+     "tamat": 85.462
+    },
+    {
+     "w": "tentera,",
+     "mula": 85.462,
+     "tamat": 86.017
+    },
+    {
+     "w": "Klang",
+     "mula": 86.017,
+     "tamat": 86.202
+    },
+    {
+     "w": "ada",
+     "mula": 86.202,
+     "tamat": 86.572
+    },
+    {
+     "w": "KETUA",
+     "mula": 86.572,
+     "tamat": 86.943
+    },
+    {
+     "w": "KAWASAN!",
+     "mula": 86.943,
+     "tamat": 87.498
+    }
+   ]
+  }
+ ],
+ "cakap": [
+  {
+   "watak": "ANCHOR",
+   "mula": 0.0,
+   "tamat": 2.795
+  },
+  {
+   "watak": "ANCHOR",
+   "mula": 3.095,
+   "tamat": 6.61
+  },
+  {
+   "watak": "ANCHOR",
+   "mula": 6.91,
+   "tamat": 11.037
+  },
+  {
+   "watak": "CIKGU",
+   "mula": 20.434,
+   "tamat": 24.347
+  },
+  {
+   "watak": "CIKGU",
+   "mula": 24.647,
+   "tamat": 26.884
+  },
+  {
+   "watak": "PENGULAS",
+   "mula": 34.582,
+   "tamat": 37.75
+  },
+  {
+   "watak": "LELAKI",
+   "mula": 51.111,
+   "tamat": 54.602
+  },
+  {
+   "watak": "ANCHOR2",
+   "mula": 58.548,
+   "tamat": 63.491
+  },
+  {
+   "watak": "ANCHOR2",
+   "mula": 63.791,
+   "tamat": 66.218
+  },
+  {
+   "watak": "ANCHOR2",
+   "mula": 66.518,
+   "tamat": 69.526
+  },
+  {
+   "watak": "WARTAWAN",
+   "mula": 69.826,
+   "tamat": 72.649
+  },
+  {
+   "watak": "KETUA",
+   "mula": 72.949,
+   "tamat": 76.452
+  },
+  {
+   "watak": "WARTAWAN",
+   "mula": 76.752,
+   "tamat": 77.858
+  },
+  {
+   "watak": "KETUA",
+   "mula": 78.158,
+   "tamat": 80.747
+  }
+ ],
+ "overlay": [
+  {
+   "jenis": "tajuk",
+   "mula": 0.05,
+   "tamat": 3.0,
+   "baris": [
+    "POV:",
+    "KLANG JADI IBU NEGARA",
+    "MALAYSIA 💀🇲🇾"
+   ]
+  },
+  {
+   "jenis": "berita",
+   "mula": 3.0,
+   "tamat": 11.2,
+   "kepala": "BREAKING NEWS",
+   "tajuk": "KLANG RASMI JADI IBU NEGARA",
+   "ticker": "ARAHAN BARU: SEMUA RAKYAT WAJIB BELAJAR SENI MEMPERTAHANKAN DIRI • PARODI FIKSYEN • "
+  },
+  {
+   "jenis": "babak",
+   "mula": 11.25,
+   "tamat": 13.2,
+   "teks": "BABAK 1",
+   "sub": "SEKOLAH KLANG"
+  },
+  {
+   "jenis": "babak",
+   "mula": 38.0,
+   "tamat": 40.0,
+   "teks": "BABAK 2",
+   "sub": "NAK PERGI KEDAI PUN SUSAH"
+  },
+  {
+   "jenis": "babak",
+   "mula": 58.45,
+   "tamat": 60.4,
+   "teks": "BABAK 3",
+   "sub": "KESELAMATAN NEGARA"
+  },
+  {
+   "jenis": "berita",
+   "mula": 60.4,
+   "tamat": 69.7,
+   "kepala": "BERITA MALAM",
+   "tajuk": "KESELAMATAN NEGARA DIKAWAL KETUA SAMSENG",
+   "ticker": "GANG BUKIT • GANG RANTAU • GANG PANDAMARAN • PARODI FIKSYEN • "
+  },
+  {
+   "jenis": "live",
+   "mula": 69.7,
+   "tamat": 80.9,
+   "teks": "SIARAN LANGSUNG · BANGUNAN KERAJAAN KLANG"
+  },
+  {
+   "jenis": "beep",
+   "mula": 53.92,
+   "tamat": 54.7
+  },
+  {
+   "jenis": "letterbox",
+   "mula": 0,
+   "tamat": 3.0
+  },
+  {
+   "jenis": "letterbox",
+   "mula": 42.4,
+   "tamat": 48.15
+  },
+  {
+   "jenis": "letterbox",
+   "mula": 80.9,
+   "tamat": 87.6
+  },
+  {
+   "jenis": "akhir",
+   "mula": 87.638,
+   "tamat": 90.6,
+   "baris": [
+    "TAMAT 💀",
+    "NEGARA LAIN ADA TENTERA,",
+    "KLANG ADA KETUA KAWASAN!"
+   ],
+   "nota": "Parodi fiksyen. Tiada kaitan dengan mana-mana sekolah, penduduk atau pihak sebenar."
+  },
+  {
+   "jenis": "nota",
+   "mula": 0.2,
+   "tamat": 3.0,
+   "teks": "PARODI FIKSYEN"
+  }
+ ],
+ "scene": [
+  {
+   "id": "SC01",
+   "tajuk": "Trailer: Klang",
+   "mula": 0,
+   "tamat": 3.0,
+   "babak": "B1 · Sekolah",
+   "lokasi": "LOK-KLANG-UDARA",
+   "watak": [],
+   "visual": "Trailer: Klang",
+   "gerakan": "Trailer: Klang",
+   "ekspresi": "Over-the-top",
+   "dialog": "POV: KLANG JADI IBU NEGARA MALAYSIA!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "POV: KLANG JADI IBU NEGARA MALAYSIA!",
+   "cap_suara": "0.0–3.0 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC02",
+   "tajuk": "Breaking News",
+   "mula": 3.0,
+   "tamat": 6.76,
+   "babak": "B1 · Sekolah",
+   "lokasi": "LOK-STUDIO-BERITA",
+   "watak": [],
+   "visual": "Breaking News",
+   "gerakan": "Breaking News",
+   "ekspresi": "Over-the-top",
+   "dialog": "BREAKING NEWS! KLANG RASMI MENJADI IBU NEGARA MALAYSIA!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "BREAKING NEWS! KLANG RASMI MENJADI IBU NEGARA MALAYSIA!",
+   "cap_suara": "3.0–6.8 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC03",
+   "tajuk": "Wajib belajar silat",
+   "mula": 6.76,
+   "tamat": 11.187,
+   "babak": "B1 · Sekolah",
+   "lokasi": "LOK-JALAN",
+   "watak": [],
+   "visual": "Wajib belajar silat",
+   "gerakan": "Wajib belajar silat",
+   "ekspresi": "Over-the-top",
+   "dialog": "Mulai hari ini, semua rakyat wajib belajar seni mempertahankan diri!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Mulai hari ini, semua rakyat wajib belajar seni mempertahankan diri!",
+   "cap_suara": "6.8–11.2 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC04",
+   "tajuk": "Jalan gaya samseng",
+   "mula": 11.187,
+   "tamat": 15.009,
+   "babak": "B1 · Sekolah",
+   "lokasi": "LOK-JALAN",
+   "watak": [],
+   "visual": "Jalan gaya samseng",
+   "gerakan": "Jalan gaya samseng",
+   "ekspresi": "Over-the-top",
+   "dialog": "Pagi-pagi lagi, budak sekolah datang ke kelas dengan gaya samseng.",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Pagi-pagi lagi, budak sekolah datang ke kelas dengan gaya samseng.",
+   "cap_suara": "11.2–15.0 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SC05",
+   "tajuk": "Beg, pembaris, pistol air",
+   "mula": 15.009,
+   "tamat": 20.284,
+   "babak": "B1 · Sekolah",
+   "lokasi": "LOK-STUDIO",
+   "watak": [],
+   "visual": "Beg, pembaris, pistol air",
+   "gerakan": "Beg, pembaris, pistol air",
+   "ekspresi": "Over-the-top",
+   "dialog": "Ada yang bawa beg sekolah, ada yang bawa pembaris panjang dan ada yang bawa pistol air!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Ada yang bawa beg sekolah, ada yang bawa pembaris panjang dan ada yang bawa pistol air!",
+   "cap_suara": "15.0–20.3 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SC06",
+   "tajuk": "Bergaduh 101",
+   "mula": 20.284,
+   "tamat": 24.497,
+   "babak": "B1 · Sekolah",
+   "lokasi": "LOK-KELAS4A",
+   "watak": [],
+   "visual": "Bergaduh 101",
+   "gerakan": "Bergaduh 101",
+   "ekspresi": "Over-the-top",
+   "dialog": "“Hari ini kita belajar mata pelajaran Bergaduh 101.”",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "“Hari ini kita belajar mata pelajaran Bergaduh 101.”",
+   "cap_suara": "20.3–24.5 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC07",
+   "tajuk": "Kelas tambahan",
+   "mula": 24.497,
+   "tamat": 27.034,
+   "babak": "B1 · Sekolah",
+   "lokasi": "LOK-KELAS4A",
+   "watak": [],
+   "visual": "Kelas tambahan",
+   "gerakan": "Kelas tambahan",
+   "ekspresi": "Over-the-top",
+   "dialog": "“Siapa tak lulus, kena masuk kelas tambahan!”",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "“Siapa tak lulus, kena masuk kelas tambahan!”",
+   "cap_suara": "24.5–27.0 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC08",
+   "tajuk": "Poster perlawanan",
+   "mula": 27.034,
+   "tamat": 34.432,
+   "babak": "B1 · Sekolah",
+   "lokasi": "LOK-STUDIO",
+   "watak": [],
+   "visual": "Poster perlawanan",
+   "gerakan": "Poster perlawanan",
+   "ekspresi": "Over-the-top",
+   "dialog": "Habis sekolah, diumumkan perlawanan persahabatan antara SMK Bukit Tinggi Klang menentang SMK Rantau Panjang Klang!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Habis sekolah, diumumkan perlawanan persahabatan antara SMK Bukit Tinggi Klang menentang SMK Rantau Panjang Klang!",
+   "cap_suara": "27.0–34.4 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SC09",
+   "tajuk": "Siapa Raja Klang?!",
+   "mula": 34.432,
+   "tamat": 37.9,
+   "babak": "B1 · Sekolah",
+   "lokasi": "LOK-STUDIO",
+   "watak": [],
+   "visual": "Siapa Raja Klang?!",
+   "gerakan": "Siapa Raja Klang?!",
+   "ekspresi": "Over-the-top",
+   "dialog": "“PERLAWANAN PALING DINANTI-NANTIKAN! SIAPA RAJA KLANG?!”",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "“PERLAWANAN PALING DINANTI-NANTIKAN! SIAPA RAJA KLANG?!”",
+   "cap_suara": "34.4–37.9 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC10",
+   "tajuk": "Nak pergi kedai",
+   "mula": 37.9,
+   "tamat": 42.478,
+   "babak": "B2 · Kedai",
+   "lokasi": "LOK-RUMAH-ABANG",
+   "watak": [],
+   "visual": "Nak pergi kedai",
+   "gerakan": "Nak pergi kedai",
+   "ekspresi": "Over-the-top",
+   "dialog": "Di Klang, nak keluar beli barang pun kena buat persediaan macam nak masuk medan perang!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Di Klang, nak keluar beli barang pun kena buat persediaan macam nak masuk medan perang!",
+   "cap_suara": "37.9–42.5 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SC11",
+   "tajuk": "Bersiap macam askar",
+   "mula": 42.478,
+   "tamat": 48.15,
+   "babak": "B2 · Kedai",
+   "lokasi": "LOK-RUMAH-ABANG",
+   "watak": [],
+   "visual": "Bersiap macam askar",
+   "gerakan": "Bersiap macam askar",
+   "ekspresi": "Over-the-top",
+   "dialog": "Seorang lelaki memakai helmet, jaket tebal dan membawa pistol air sebelum keluar membeli Milo.",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Seorang lelaki memakai helmet, jaket tebal dan membawa pistol air sebelum keluar membeli Milo.",
+   "cap_suara": "42.5–48.1 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SC12",
+   "tajuk": "Tembakan & letupan",
+   "mula": 48.15,
+   "tamat": 50.961,
+   "babak": "B2 · Kedai",
+   "lokasi": "LOK-JALAN",
+   "watak": [],
+   "visual": "Tembakan & letupan",
+   "gerakan": "Tembakan & letupan",
+   "ekspresi": "Over-the-top",
+   "dialog": "Tiba-tiba kedengaran bunyi tembakan dan letupan!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Tiba-tiba kedengaran bunyi tembakan dan letupan!",
+   "cap_suara": "48.1–51.0 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SC13",
+   "tajuk": "Beli Milo je!",
+   "mula": 50.961,
+   "tamat": 54.752,
+   "babak": "B2 · Kedai",
+   "lokasi": "LOK-JALAN",
+   "watak": [],
+   "visual": "Beli Milo je!",
+   "gerakan": "Beli Milo je!",
+   "ekspresi": "Over-the-top",
+   "dialog": "“AKU KELUAR BELI MILO JE! KENAPA RASA MACAM NAK MASUK MEDAN PERANG?!”",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "“AKU KELUAR BELI MILO JE! KENAPA RASA MACAM NAK MASUK MEDAN PERANG?!”",
+   "cap_suara": "51.0–54.8 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC14",
+   "tajuk": "Sembunyi rak Maggi",
+   "mula": 54.752,
+   "tamat": 58.398,
+   "babak": "B2 · Kedai",
+   "lokasi": "LOK-KEDAI-RUNCIT",
+   "watak": [],
+   "visual": "Sembunyi rak Maggi",
+   "gerakan": "Sembunyi rak Maggi",
+   "ekspresi": "Over-the-top",
+   "dialog": "Dia terus berlari masuk ke kedai dan bersembunyi di belakang rak Maggi!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Dia terus berlari masuk ke kedai dan bersembunyi di belakang rak Maggi!",
+   "cap_suara": "54.8–58.4 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SC15",
+   "tajuk": "Berita malam",
+   "mula": 58.398,
+   "tamat": 63.641,
+   "babak": "B3 · Keselamatan Negara",
+   "lokasi": "LOK-STUDIO-BERITA",
+   "watak": [],
+   "visual": "Berita malam",
+   "gerakan": "Berita malam",
+   "ekspresi": "Over-the-top",
+   "dialog": "Berita malam melaporkan bahawa keselamatan negara kini dikawal oleh ketua-ketua samseng.",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Berita malam melaporkan bahawa keselamatan negara kini dikawal oleh ketua-ketua samseng.",
+   "cap_suara": "58.4–63.6 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC16",
+   "tajuk": "Peta kawasan gang",
+   "mula": 63.641,
+   "tamat": 69.676,
+   "babak": "B3 · Keselamatan Negara",
+   "lokasi": "LOK-PETA",
+   "watak": [],
+   "visual": "Peta kawasan gang",
+   "gerakan": "Peta kawasan gang",
+   "ekspresi": "Over-the-top",
+   "dialog": "Setiap kawasan mempunyai ketua gang masing-masing. Ada Gang Bukit, Gang Rantau dan Gang Pandamaran!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Setiap kawasan mempunyai ketua gang masing-masing. Ada Gang Bukit, Gang Rantau dan Gang Pandamaran!",
+   "cap_suara": "63.6–69.7 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC17",
+   "tajuk": "Wartawan bertanya",
+   "mula": 69.676,
+   "tamat": 72.799,
+   "babak": "B3 · Keselamatan Negara",
+   "lokasi": "LOK-BANGUNAN-KERAJAAN",
+   "watak": [],
+   "visual": "Wartawan bertanya",
+   "gerakan": "Wartawan bertanya",
+   "ekspresi": "Over-the-top",
+   "dialog": "“Tuan, bagaimana kerajaan memastikan keamanan negara?”",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "“Tuan, bagaimana kerajaan memastikan keamanan negara?”",
+   "cap_suara": "69.7–72.8 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC18",
+   "tajuk": "Turun padang",
+   "mula": 72.799,
+   "tamat": 76.602,
+   "babak": "B3 · Keselamatan Negara",
+   "lokasi": "LOK-BANGUNAN-KERAJAAN",
+   "watak": [],
+   "visual": "Turun padang",
+   "gerakan": "Turun padang",
+   "ekspresi": "Over-the-top",
+   "dialog": "“Senang sahaja. Kalau ada pergaduhan, kami akan turun padang!”",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "“Senang sahaja. Kalau ada pergaduhan, kami akan turun padang!”",
+   "cap_suara": "72.8–76.6 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC19",
+   "tajuk": "Tangkap penjenayah?",
+   "mula": 76.602,
+   "tamat": 78.008,
+   "babak": "B3 · Keselamatan Negara",
+   "lokasi": "LOK-BANGUNAN-KERAJAAN",
+   "watak": [],
+   "visual": "Tangkap penjenayah?",
+   "gerakan": "Tangkap penjenayah?",
+   "ekspresi": "Over-the-top",
+   "dialog": "“Untuk tangkap penjenayah?”",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "“Untuk tangkap penjenayah?”",
+   "cap_suara": "76.6–78.0 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC20",
+   "tajuk": "Siapa paling kuat!",
+   "mula": 78.008,
+   "tamat": 80.897,
+   "babak": "B3 · Keselamatan Negara",
+   "lokasi": "LOK-BANGUNAN-KERAJAAN",
+   "watak": [],
+   "visual": "Siapa paling kuat!",
+   "gerakan": "Siapa paling kuat!",
+   "ekspresi": "Over-the-top",
+   "dialog": "“BUKAN! UNTUK TENTUKAN SIAPA PALING KUAT!”",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "“BUKAN! UNTUK TENTUKAN SIAPA PALING KUAT!”",
+   "cap_suara": "78.0–80.9 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SC21",
+   "tajuk": "Klang ibu negara",
+   "mula": 80.897,
+   "tamat": 84.201,
+   "babak": "B3 · Keselamatan Negara",
+   "lokasi": "LOK-PETA",
+   "watak": [],
+   "visual": "Klang ibu negara",
+   "gerakan": "Klang ibu negara",
+   "ekspresi": "Over-the-top",
+   "dialog": "Demikianlah kehidupan di Klang, ibu negara Malaysia.",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Demikianlah kehidupan di Klang, ibu negara Malaysia.",
+   "cap_suara": "80.9–84.2 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SC22",
+   "tajuk": "Tentera vs ketua kawasan",
+   "mula": 84.201,
+   "tamat": 87.638,
+   "babak": "B3 · Keselamatan Negara",
+   "lokasi": "LOK-PETA",
+   "watak": [],
+   "visual": "Tentera vs ketua kawasan",
+   "gerakan": "Tentera vs ketua kawasan",
+   "ekspresi": "Over-the-top",
+   "dialog": "Negara lain ada tentera, Klang ada KETUA KAWASAN!",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "Negara lain ada tentera, Klang ada KETUA KAWASAN!",
+   "cap_suara": "84.2–87.6 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SC23",
+   "tajuk": "Tamat",
+   "mula": 87.638,
+   "tamat": 90.6,
+   "babak": "B3 · Keselamatan Negara",
+   "lokasi": "LOK-HITAM",
+   "watak": [],
+   "visual": "Tamat",
+   "gerakan": "Tamat",
+   "ekspresi": "Over-the-top",
+   "dialog": "(tiada)",
+   "sudut": "Sinematik",
+   "gerak_kamera": "Trailer",
+   "teknik": "gred warna teal-oren, garis luar tebal",
+   "sfx": "Trailer aksi",
+   "sari_kata": "",
+   "cap_suara": "87.6–90.6 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  }
+ ]
+}

@@ -30,7 +30,7 @@ const inputProps = { ep };
 const composition = await selectComposition({ serveUrl, id: "Episod", inputProps, browserExecutable });
 let last = -1;
 await renderMedia({
-  composition, serveUrl, codec: "h264", crf: 19, outputLocation: path.resolve(out), inputProps, browserExecutable, concurrency: 4,
+  composition, serveUrl, codec: "h264", crf: Number(process.env.CRF || 17), x264Preset: "slow", outputLocation: path.resolve(out), inputProps, browserExecutable, concurrency: 4,
   onProgress: ({ progress }) => { const p = Math.floor(progress * 10); if (p !== last) { last = p; console.log(`render ${p * 10}%`); } },
 });
 console.log(`SIAP: ${path.resolve(out)} (${composition.durationInFrames} bingkai)`);

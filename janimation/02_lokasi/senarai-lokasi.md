@@ -282,7 +282,8 @@ panjang, akar menjalar, kabus di kaki pokok.
 
 ### LOK-TAMAN-KLCC
 ```
-LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 ```

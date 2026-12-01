@@ -7,5 +7,5 @@
 | `suara/campuran.wav` | Suara + muzik + SFX (`bunyi.py`) |
 
 - 20 segmen dipadankan dengan skrip (suku kata + pic: narator bersuara rendah ~105 Hz; Lelaki A & Man bersuara tinggi).
-- Lip-sync 3D: mulut watak dibuka ikut sampul amplitud suara dalam julat `cakap` (A / B).
+- Lip-sync: mulut watak dibuka ikut sampul amplitud suara dalam julat `cakap` (A / B).
 - `do_times` dalam `adegan.json` = masa setiap "do/dowh" → zoom kamera tekanan + bunyi hentakan.

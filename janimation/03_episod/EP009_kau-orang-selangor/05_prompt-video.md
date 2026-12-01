@@ -22,21 +22,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Weh! Weh!
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Lebar dua orang → sedang A. Zum masuk pantas (punch-in). Teknik: 2D flat vektor, lip-sync, gegar kamera.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -66,21 +69,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Haah, kenapa? Haah, kenapa?
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Dekat B (bahu ke atas). Statik, tolak masuk perlahan. Teknik: 2D flat, mata separuh tertutup, teh tarik.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -110,21 +116,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Budak KL? Budak KL?
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Dekat A. Tolak masuk perlahan. Teknik: 2D flat, ibu jari ke dada, kilauan.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -154,21 +163,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Takde air Takde air
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Sedang lebar A + KLCC → dekat B. Tolak masuk, potong ke B pada 'takde'. Teknik: 2D flat, kilauan KLCC, awan hitam, latar digelapkan.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -198,21 +210,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Busuk do Busuk do
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Sedang dua orang. Zum hentakan pada 'do'. Teknik: 2D flat, garis bau + lalat, muka hijau.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -242,21 +257,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Apa kabar Man Apa kabar Man
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Lebar berdiri. Statik. Teknik: 2D flat, IK lengan salam.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -286,21 +304,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Salam petik Salam petik
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Sisipan dekat tangan → sedang B. Potong. Teknik: 2D flat, tangan besar, jari bertampal, latar kabur.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -330,21 +351,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Jari cacat Jari cacat
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Sedang B. Statik. Teknik: 2D flat, petik jari + percikan.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -374,21 +398,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Tak perfect Tak perfect
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Dekat A. Tolak masuk perlahan. Teknik: 2D flat, air mata air terjun, hujan, ton biru.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -418,21 +445,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Tunjuk otot Tunjuk otot
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Sedang A → dekat meja (lawan tangan). Zum hentakan pada setiap 'do'. Teknik: 2D flat, otot bisep, debu, meja bergegar.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -462,21 +492,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Zaman Mazlan Zaman Mazlan
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Sedang A heroik. Tolak masuk perlahan. Teknik: 2D flat, latar sinaran emas berputar.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -506,21 +539,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Nak gaduh ke? Nak gaduh ke?
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Sedang B. Statik, gegar bila kerusi jatuh. Teknik: 2D flat, bangun dari kerusi, kerusi tumbang.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -550,21 +586,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Kau goy tak?! Kau goy tak?!
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Dua muka dekat (dahi berlaga). Anjak ke A. Teknik: 2D flat, garis laju merah, kilat antara mata.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -594,21 +633,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Aku takut?! Aku takut?!
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Dua muka dekat (dahi berlaga). Anjak ke B. Teknik: 2D flat, garis laju merah, peluh.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -638,21 +680,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Satu taman keluar Satu taman keluar
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Dekat → lebar taman. Tarik keluar paralaks. Teknik: 2D flat, tingkap terbuka + jiran, figuran masuk, salam KLIK.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -682,21 +727,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Faham tak?! Faham tak?!
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Sedang dua orang. Tolak masuk perlahan. Teknik: 2D flat, konfeti, jiran bersorak.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
@@ -726,21 +774,24 @@ latar belakang lukisan tangan yang lembut dan sedikit kabur, animasi lancar 24 f
 kualiti siri anime televisyen, suasana dan budaya Malaysia.
 
 [WATAK]
-LELAKI-A: pemuda chibi 3D, kulit sawo matang cerah, topi merah dipakai terbalik, baju-T hitam,
-rantai emas, seluar jeans biru, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+LELAKI-A: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang cerah, topi merah dipakai terbalik,
+baju-T hitam, rantai emas, seluar jeans biru, kasut putih, kepala besar, mata putih bujur bergaris
+luar gelap, hidung bulat kecil, garis luar bersih sekata.
 
-MAN: pemuda chibi 3D, kulit sawo matang, rambut hitam serabai, jersi kuning berjalur merah,
-seluar kelabu gelap, kasut putih, kepala besar dan mata besar bergaya toon bergaris luar.
+MAN: pemuda kartun 2D vektor rata pandangan 3/4, kulit sawo matang, rambut hitam serabai, jersi kuning
+berjalur merah, seluar kelabu gelap, kasut putih, kepala besar, mata putih bujur bergaris luar gelap,
+hidung bulat kecil, garis luar bersih sekata.
 
-[LATAR] LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
-plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
-awan gebu, menara berkembar KLCC di kaki langit.
+[LATAR] LOK-TAMAN-KLCC: ilustrasi vektor rata kedai mamak tepi jalan taman perumahan waktu petang cerah,
+kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi plastik merah dan biru,
+teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
+menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
 [AKSI] Akhir Akhir
 
 [EKSPRESI] Keterlaluan
 
-[KAMERA] 3D. 3D. Teknik: 3D toon.
+[KAMERA] Sedang dua orang. Tarik keluar perlahan. Teknik: 2D flat, kad akhir.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 

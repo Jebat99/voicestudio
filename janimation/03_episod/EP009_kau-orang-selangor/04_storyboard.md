@@ -9,23 +9,23 @@
 
 | SC | Masa | Durasi | Babak | Lokasi | Watak | Kamera | Sari kata |
 |---|---|---|---|---|---|---|---|
-| 01 | 00:00.0–00:01.8 | 1.8 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | WEH! KAU ORANG SELANGOR KE?! |
-| 02 | 00:01.8–00:03.0 | 1.2 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Haah, kenapa? |
-| 03 | 00:03.0–00:05.9 | 2.9 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Kau orang mana…… perh budak KL…… |
-| 04 | 00:05.9–00:09.3 | 3.4 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | selalu pergi KLCC ni…… weh kat Selangor TAKDE AIR eh…… |
-| 05 | 00:09.3–00:10.9 | 1.6 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | weh tak mandi, BUSUK do kau! |
-| 06 | 00:10.9–00:13.0 | 2.1 s | B2 · Salam | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Apa kabar Man? |
-| 07 | 00:13.0–00:15.9 | 2.9 s | B2 · Salam | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | F*aaak… tak strong dowh, jari kau CACAT…… |
-| 08 | 00:15.9–00:19.9 | 4.0 s | B2 · Salam | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | macam mana aku nak salam petik kau…… tak KLIK la macam ni. |
-| 09 | 00:19.9–00:21.7 | 1.8 s | B2 · Salam | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Sori man, aku tak perfect. |
-| 10 | 00:21.7–00:27.0 | 5.3 s | B3 · Kekuatan | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Weeeeyh tak strong do ko Man, tak strong do, tak strong do, bapak kau orang susah. |
-| 11 | 00:27.0–00:28.9 | 1.9 s | B3 · Kekuatan | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Sekarang ni zaman MAZLAN tau! |
-| 12 | 00:28.9–00:30.5 | 1.6 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Kau pa hal, nak gaduh ke? |
-| 13 | 00:30.5–00:32.1 | 1.6 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Kau GOY tak? Kau GOY tak?! |
-| 14 | 00:32.1–00:34.2 | 2.1 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Aku goy?! Kau ingat aku TAKUT?! |
-| 15 | 00:34.2–00:39.6 | 5.3 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | Begitulah kehidupan kalau kau orang Selangor. Belum sempat gaduh, satu taman dah keluar tengok! |
-| 16 | 00:39.6–00:43.1 | 3.5 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D | ORANG SELANGOR, KORANG FAHAM TAK?! |
-| 17 | 00:43.1–00:45.6 | 2.5 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | 3D |  |
+| 01 | 00:00.0–00:01.8 | 1.8 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | Lebar dua orang → sedang A | WEH! KAU ORANG SELANGOR KE?! |
+| 02 | 00:01.8–00:03.0 | 1.2 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | Dekat B (bahu ke atas) | Haah, kenapa? |
+| 03 | 00:03.0–00:05.9 | 2.9 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | Dekat A | Kau orang mana…… perh budak KL…… |
+| 04 | 00:05.9–00:09.3 | 3.4 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | Sedang lebar A + KLCC → dekat B | selalu pergi KLCC ni…… weh kat Selangor TAKDE AIR eh…… |
+| 05 | 00:09.3–00:10.9 | 1.6 s | B1 · Identiti | LOK-TAMAN-KLCC | LELAKI-A, MAN | Sedang dua orang | weh tak mandi, BUSUK do kau! |
+| 06 | 00:10.9–00:13.0 | 2.1 s | B2 · Salam | LOK-TAMAN-KLCC | LELAKI-A, MAN | Lebar berdiri | Apa kabar Man? |
+| 07 | 00:13.0–00:15.9 | 2.9 s | B2 · Salam | LOK-TAMAN-KLCC | LELAKI-A, MAN | Sisipan dekat tangan → sedang B | F*aaak… tak strong dowh, jari kau CACAT…… |
+| 08 | 00:15.9–00:19.9 | 4.0 s | B2 · Salam | LOK-TAMAN-KLCC | LELAKI-A, MAN | Sedang B | macam mana aku nak salam petik kau…… tak KLIK la macam ni. |
+| 09 | 00:19.9–00:21.7 | 1.8 s | B2 · Salam | LOK-TAMAN-KLCC | LELAKI-A, MAN | Dekat A | Sori man, aku tak perfect. |
+| 10 | 00:21.7–00:27.0 | 5.3 s | B3 · Kekuatan | LOK-TAMAN-KLCC | LELAKI-A, MAN | Sedang A → dekat meja (lawan tangan) | Weeeeyh tak strong do ko Man, tak strong do, tak strong do, bapak kau orang susah. |
+| 11 | 00:27.0–00:28.9 | 1.9 s | B3 · Kekuatan | LOK-TAMAN-KLCC | LELAKI-A, MAN | Sedang A heroik | Sekarang ni zaman MAZLAN tau! |
+| 12 | 00:28.9–00:30.5 | 1.6 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | Sedang B | Kau pa hal, nak gaduh ke? |
+| 13 | 00:30.5–00:32.1 | 1.6 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | Dua muka dekat (dahi berlaga) | Kau GOY tak? Kau GOY tak?! |
+| 14 | 00:32.1–00:34.2 | 2.1 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | Dua muka dekat (dahi berlaga) | Aku goy?! Kau ingat aku TAKUT?! |
+| 15 | 00:34.2–00:39.6 | 5.3 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | Dekat → lebar taman | Begitulah kehidupan kalau kau orang Selangor. Belum sempat gaduh, satu taman dah keluar tengok! |
+| 16 | 00:39.6–00:43.1 | 3.5 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | Sedang dua orang | ORANG SELANGOR, KORANG FAHAM TAK?! |
+| 17 | 00:43.1–00:45.6 | 2.5 s | B4 · Goy | LOK-TAMAN-KLCC | LELAKI-A, MAN | Sedang dua orang |  |
 
 ---
 
@@ -39,9 +39,9 @@
 - Gerakan watak: Weh!
 - Ekspresi: Keterlaluan
 - Dialog: WEH! KAU ORANG SELANGOR KE?!
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Lebar dua orang → sedang A
+- Gerakan kamera: Zum masuk pantas (punch-in)
+- Teknik animasi: 2D flat vektor, lip-sync, gegar kamera
 - Bunyi/SFX: 
 - Sari kata: WEH! KAU ORANG SELANGOR KE?!
 - Cap masa suara: 0.0–1.8 s
@@ -56,9 +56,9 @@
 - Gerakan watak: Haah, kenapa?
 - Ekspresi: Keterlaluan
 - Dialog: Haah, kenapa?
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Dekat B (bahu ke atas)
+- Gerakan kamera: Statik, tolak masuk perlahan
+- Teknik animasi: 2D flat, mata separuh tertutup, teh tarik
 - Bunyi/SFX: 
 - Sari kata: Haah, kenapa?
 - Cap masa suara: 1.8–3.0 s
@@ -73,9 +73,9 @@
 - Gerakan watak: Budak KL?
 - Ekspresi: Keterlaluan
 - Dialog: Kau orang mana…… perh budak KL……
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Dekat A
+- Gerakan kamera: Tolak masuk perlahan
+- Teknik animasi: 2D flat, ibu jari ke dada, kilauan
 - Bunyi/SFX: 
 - Sari kata: Kau orang mana…… perh budak KL……
 - Cap masa suara: 3.0–5.9 s
@@ -90,9 +90,9 @@
 - Gerakan watak: Takde air
 - Ekspresi: Keterlaluan
 - Dialog: selalu pergi KLCC ni…… weh kat Selangor TAKDE AIR eh……
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Sedang lebar A + KLCC → dekat B
+- Gerakan kamera: Tolak masuk, potong ke B pada 'takde'
+- Teknik animasi: 2D flat, kilauan KLCC, awan hitam, latar digelapkan
 - Bunyi/SFX: 
 - Sari kata: selalu pergi KLCC ni…… weh kat Selangor TAKDE AIR eh……
 - Cap masa suara: 5.9–9.3 s
@@ -107,9 +107,9 @@
 - Gerakan watak: Busuk do
 - Ekspresi: Keterlaluan
 - Dialog: weh tak mandi, BUSUK do kau!
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Sedang dua orang
+- Gerakan kamera: Zum hentakan pada 'do'
+- Teknik animasi: 2D flat, garis bau + lalat, muka hijau
 - Bunyi/SFX: 
 - Sari kata: weh tak mandi, BUSUK do kau!
 - Cap masa suara: 9.3–10.9 s
@@ -124,9 +124,9 @@
 - Gerakan watak: Apa kabar Man
 - Ekspresi: Keterlaluan
 - Dialog: Apa kabar Man?
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Lebar berdiri
+- Gerakan kamera: Statik
+- Teknik animasi: 2D flat, IK lengan salam
 - Bunyi/SFX: 
 - Sari kata: Apa kabar Man?
 - Cap masa suara: 10.9–13.0 s
@@ -141,9 +141,9 @@
 - Gerakan watak: Salam petik
 - Ekspresi: Keterlaluan
 - Dialog: F*aaak… tak strong dowh, jari kau CACAT……
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Sisipan dekat tangan → sedang B
+- Gerakan kamera: Potong
+- Teknik animasi: 2D flat, tangan besar, jari bertampal, latar kabur
 - Bunyi/SFX: 
 - Sari kata: F*aaak… tak strong dowh, jari kau CACAT……
 - Cap masa suara: 13.0–15.9 s
@@ -158,9 +158,9 @@
 - Gerakan watak: Jari cacat
 - Ekspresi: Keterlaluan
 - Dialog: macam mana aku nak salam petik kau…… tak KLIK la macam ni.
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Sedang B
+- Gerakan kamera: Statik
+- Teknik animasi: 2D flat, petik jari + percikan
 - Bunyi/SFX: 
 - Sari kata: macam mana aku nak salam petik kau…… tak KLIK la macam ni.
 - Cap masa suara: 15.9–19.9 s
@@ -175,9 +175,9 @@
 - Gerakan watak: Tak perfect
 - Ekspresi: Keterlaluan
 - Dialog: Sori man, aku tak perfect.
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Dekat A
+- Gerakan kamera: Tolak masuk perlahan
+- Teknik animasi: 2D flat, air mata air terjun, hujan, ton biru
 - Bunyi/SFX: 
 - Sari kata: Sori man, aku tak perfect.
 - Cap masa suara: 19.9–21.7 s
@@ -192,9 +192,9 @@
 - Gerakan watak: Tunjuk otot
 - Ekspresi: Keterlaluan
 - Dialog: Weeeeyh tak strong do ko Man, tak strong do, tak strong do, bapak kau orang susah.
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Sedang A → dekat meja (lawan tangan)
+- Gerakan kamera: Zum hentakan pada setiap 'do'
+- Teknik animasi: 2D flat, otot bisep, debu, meja bergegar
 - Bunyi/SFX: 
 - Sari kata: Weeeeyh tak strong do ko Man, tak strong do, tak strong do, bapak kau orang susah.
 - Cap masa suara: 21.7–27.0 s
@@ -209,9 +209,9 @@
 - Gerakan watak: Zaman Mazlan
 - Ekspresi: Keterlaluan
 - Dialog: Sekarang ni zaman MAZLAN tau!
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Sedang A heroik
+- Gerakan kamera: Tolak masuk perlahan
+- Teknik animasi: 2D flat, latar sinaran emas berputar
 - Bunyi/SFX: 
 - Sari kata: Sekarang ni zaman MAZLAN tau!
 - Cap masa suara: 27.0–28.9 s
@@ -226,9 +226,9 @@
 - Gerakan watak: Nak gaduh ke?
 - Ekspresi: Keterlaluan
 - Dialog: Kau pa hal, nak gaduh ke?
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Sedang B
+- Gerakan kamera: Statik, gegar bila kerusi jatuh
+- Teknik animasi: 2D flat, bangun dari kerusi, kerusi tumbang
 - Bunyi/SFX: 
 - Sari kata: Kau pa hal, nak gaduh ke?
 - Cap masa suara: 28.9–30.5 s
@@ -243,9 +243,9 @@
 - Gerakan watak: Kau goy tak?!
 - Ekspresi: Keterlaluan
 - Dialog: Kau GOY tak? Kau GOY tak?!
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Dua muka dekat (dahi berlaga)
+- Gerakan kamera: Anjak ke A
+- Teknik animasi: 2D flat, garis laju merah, kilat antara mata
 - Bunyi/SFX: 
 - Sari kata: Kau GOY tak? Kau GOY tak?!
 - Cap masa suara: 30.5–32.1 s
@@ -260,9 +260,9 @@
 - Gerakan watak: Aku takut?!
 - Ekspresi: Keterlaluan
 - Dialog: Aku goy?! Kau ingat aku TAKUT?!
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Dua muka dekat (dahi berlaga)
+- Gerakan kamera: Anjak ke B
+- Teknik animasi: 2D flat, garis laju merah, peluh
 - Bunyi/SFX: 
 - Sari kata: Aku goy?! Kau ingat aku TAKUT?!
 - Cap masa suara: 32.1–34.2 s
@@ -277,9 +277,9 @@
 - Gerakan watak: Satu taman keluar
 - Ekspresi: Keterlaluan
 - Dialog: Begitulah kehidupan kalau kau orang Selangor. Belum sempat gaduh, satu taman dah keluar tengok!
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Dekat → lebar taman
+- Gerakan kamera: Tarik keluar paralaks
+- Teknik animasi: 2D flat, tingkap terbuka + jiran, figuran masuk, salam KLIK
 - Bunyi/SFX: 
 - Sari kata: Begitulah kehidupan kalau kau orang Selangor. Belum sempat gaduh, satu taman dah keluar tengok!
 - Cap masa suara: 34.2–39.6 s
@@ -294,9 +294,9 @@
 - Gerakan watak: Faham tak?!
 - Ekspresi: Keterlaluan
 - Dialog: ORANG SELANGOR, KORANG FAHAM TAK?!
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Sedang dua orang
+- Gerakan kamera: Tolak masuk perlahan
+- Teknik animasi: 2D flat, konfeti, jiran bersorak
 - Bunyi/SFX: 
 - Sari kata: ORANG SELANGOR, KORANG FAHAM TAK?!
 - Cap masa suara: 39.6–43.1 s
@@ -311,9 +311,9 @@
 - Gerakan watak: Akhir
 - Ekspresi: Keterlaluan
 - Dialog: (tiada)
-- Sudut kamera: 3D
-- Gerakan kamera: 3D
-- Teknik animasi: 3D toon
+- Sudut kamera: Sedang dua orang
+- Gerakan kamera: Tarik keluar perlahan
+- Teknik animasi: 2D flat, kad akhir
 - Bunyi/SFX: 
 - Sari kata: 
 - Cap masa suara: 43.1–45.6 s

@@ -124,6 +124,11 @@ Untuk suara ElevenLabs, minta teks tepat yang ditaip pengguna supaya sari kata s
 - **Remotion** (`janimation/remotion/`): `cd janimation/remotion && npm ci && node render.mjs ../03_episod/EPxxx_* ../07_output/EPxxx_vN.mp4`.
   Kanvas watak dilukis oleh pustaka yang sama; Remotion mengawal audio, sari kata karaoke (perlukan `kata` dalam
   `sari_kata`), teks tajuk/CTA beranimasi spring. Lesen Remotion: percuma untuk individu/syarikat kecil.
+- **Animasi 2D flat** (`enjin: "remotion-2d"`, gaya utama sejak EP009 v2): kit SVG `remotion/src/flat/kit.tsx`
+  (watak vektor pandangan 3/4, garis luar bersih sekata, IK lengan, mulut lip-sync, kelip mata),
+  `flat/latar.tsx` (latar rata berlapis + kesan) dan `flat/Teks.tsx` (sari kata Anton, cebisan ≤4 perkataan,
+  perkataan semasa kuning-oren). Koreografi per episod `remotion/src/flat/EPxxx.tsx` (daftar dalam `EpisodFlat.tsx`):
+  kamera 2D berlapis (paralaks + kabur latar bila zum). Render pantas tanpa GL.
 - **Animasi 3D** (`enjin: "remotion-3d"` dalam `adegan.json`): kit `remotion/src/three/kit.tsx` (bahan toon bergaris
   luar, watak chibi berangka, set Malaysia) + koreografi per episod `remotion/src/ep/EPxxx.tsx` (daftar dalam
   `Episod3D.tsx`). Render perisian WebGL (`swangle`); pratonton: `STILLS="1.0,5.5" node render.mjs <ep> <folder>`.

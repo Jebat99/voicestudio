@@ -122,7 +122,7 @@ export const Overlays: React.FC<{ list: Ov[]; T: number; fps: number; flat?: boo
       if (o.jenis === "berita") return <Berita key={i} o={o} T={T} fps={fps} />;
       if (o.jenis === "tajuk") return (
         <div key={i} style={{ position: "absolute", top: 230, left: 40, width: 1000, display: "flex", flexDirection: "column", alignItems: "center", gap: 4 }}>
-          {o.baris.map((t: string, j: number) => { const k = sp(T, o.mula + j * 0.55, fps, 9); return <div key={j} style={{ fontFamily: F_, fontWeight: W_, fontStyle: "italic", fontSize: j === 0 ? 96 : j === 1 ? 84 : 112, color: ["#FFFFFF", "#FFD23F", "#FF4D8D"][j], transform: `scale(${k}) rotate(${(j % 2 ? 2 : -2) * (1 - k)}deg)`, textAlign: "center", ...ts_(16) }}>{t}</div>; })}
+          {o.baris.map((t: string, j: number) => { const k = sp(T, o.masa ? o.masa[j] : o.mula + j * 0.55, fps, 9); return <div key={j} style={{ fontFamily: F_, fontWeight: W_, fontStyle: "italic", fontSize: j === 0 ? 96 : j === 1 ? 84 : 112, color: ["#FFFFFF", "#FFD23F", "#FF4D8D"][j], transform: `scale(${k}) rotate(${(j % 2 ? 2 : -2) * (1 - k)}deg)`, textAlign: "center", ...ts_(16) }}>{t}</div>; })}
         </div>);
       if (o.jenis === "nota") return <div key={i} style={{ position: "absolute", top: 172, right: 40, background: "rgba(0,0,0,.55)", color: "#fff", fontFamily: F_, fontWeight: 800, fontSize: 30, padding: "6px 16px", borderRadius: 12 }}>{o.teks}</div>;
       if (o.jenis === "babak") { const k = sp(T, o.mula, fps, 14), out = interpolate(T, [o.tamat - 0.3, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });

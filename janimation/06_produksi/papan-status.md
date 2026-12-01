@@ -18,7 +18,7 @@ Status: `IDEA → KONSEP → STRUKTUR → SKRIP → MENUNGGU SUARA → STORYBOAR
 
 | EP | Tajuk | Status | Durasi | Langkah seterusnya | Tarikh pos |
 |---|---|---|---|---|---|
-| EP009 | POV: Kau Orang Selangor (2D flat, Remotion SVG; v1 3D diganti) | MP4 v2 siap | 45.6 s | Pengguna semak | — |
+| EP009 | POV: Kau Orang Selangor (2D flat, Remotion SVG; v1 3D diganti) | MP4 v3 siap (sari kata diselaraskan) | 45.6 s | Pengguna semak | — |
 | EP008 | POV: Klang Jadi Ibu Negara Malaysia (parodi berita, Remotion) | MP4 v1 siap | 90.6 s | Pengguna semak | — |
 | EP007 | Kenapa Pocong Melompat?! (Format D, suara dijana, Remotion) | MP4 v1 siap | 64.5 s | Pengguna semak | — |
 | EP006 | Asal Usul Pontianak — Kenapa Pontianak Suka Menjerit?! (Format D) | ANIMATIK v1 MP4 siap | 89.4 s | Pengguna semak | — |

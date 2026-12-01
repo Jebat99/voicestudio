@@ -61,15 +61,16 @@ export const EP009Flat: React.FC<{ T: number; data: any; talk: (who: string, T: 
   let chairB = 0, tableShake = 0, insert = false, bGlass = false, hideSet = false, kilat = false, cheer = 0;
   const sparks: [number, number, number, string?][] = [];
 
-  if (id === "SH01") { rest(); const z = eo(prog(lt, 0, 0.4)); cam = { x: mix(540, 470, z), y: mix(960, 1030, z), z: mix(1, 1.35, z) }; bGlass = true;
-    A.pose = { ...A.pose, lean: 6 * z, nearT: tg(A, 560, 990), nearHand: "point" }; A.face = { talk: ta, eyes: "shock", brow: "up" };
-    B.pose = { ...B.pose, nearT: tg(B, 700, 1090), nearHand: "glass" }; B.face = { eyes: "half", mouth: "flat" }; shake = (1 - z) * 10 + ta * 4; }
+  if (id === "SH01") { rest(); const z = eo(prog(T, kk.weh - 0.12, kk.weh + 0.28)); cam = { x: mix(540, 470, z), y: mix(960, 1030, z), z: mix(1, 1.35, z) }; bGlass = true;
+    if (T > kk.weh - 0.12) { A.pose = { ...A.pose, lean: 6 * z, nearT: tg(A, 560, 990), nearHand: "point" }; A.face = { talk: ta, eyes: "shock", brow: "up" }; }
+    else { A.face = { eyes: "normal", mouth: "smile", look: [-0.5, 0] }; }
+    B.pose = { ...B.pose, nearT: tg(B, 700, 1090), nearHand: "glass" }; B.face = { eyes: "half", mouth: "flat" }; shake = (T > kk.weh - 0.12 ? (1 - z) * 10 : 0) + ta * 4; }
   if (id === "SH02") { rest(); bGlass = true; cam = { x: 690, y: 1100, z: 2.0 + k * 0.08 };
     A.pose = { ...A.pose, nearT: tg(A, 560, 990), nearHand: "point" };
     B.pose = { ...B.pose, nearT: tg(B, 690, 1092 - Math.max(0, 1 - lt / 0.3) * 60), nearHand: "glass", head: -3 }; B.face = { talk: tb, eyes: "half", mouth: "smirk", brow: "flat" }; }
   if (id === "SH03") { rest(); cam = { x: 390, y: 1080, z: 1.85 + 0.15 * eio(k) };
     A.pose = { ...A.pose, lean: -5, nearT: [92, -150], nearHand: "thumb", head: -4 }; A.face = { talk: ta, eyes: "half", mouth: "smirk", brow: "up" };
-    if (T > 4.97) { const q = (T - 4.97) * 1.6; const h = hd(A); [[-150, -120], [150, -170], [180, 60]].forEach(([ox, oy], i) => sparks.push([h[0] + ox, h[1] + oy, (q + i * 0.3) % 1, "#FFE66D"])); } }
+    if (T > kk.budak) { const q = (T - kk.budak) * 1.6; const h = hd(A); [[-150, -120], [150, -170], [180, 60]].forEach(([ox, oy], i) => sparks.push([h[0] + ox, h[1] + oy, (q + i * 0.3) % 1, "#FFE66D"])); } }
   if (id === "SH04") { rest(); const tk = kk.takde;
     if (T < tk) { cam = { x: 520, y: 900 - k * 20, z: 1.08 + 0.1 * eio(prog(lt, 0, tk - sh.mula)) }; glow = eo(prog(lt, 0.2, 0.8));
       A.pose = { ...A.pose, lean: -4, near: [150, 6], nearHand: "point" }; A.face = { talk: ta, eyes: "normal", mouth: "grin", brow: "up", look: [0.4, -0.7] }; B.face = { eyes: "half", mouth: "flat" }; }
@@ -80,13 +81,13 @@ export const EP009Flat: React.FC<{ T: number; data: any; talk: (who: string, T: 
     A.pose.nearT = tg(A, h[0] + 82, h[1] + 34); A.pose.far = [100 + Math.sin(T * 22) * 22, 40]; A.pose.farHand = "open"; A.pose.farT = undefined;
     A.face = { talk: ta, eyes: "closed", mouth: "frown", green: 0.6, brow: "sad" }; B.face = { eyes: "half", brow: "angry", mouth: "frown", vein: 1 }; shake = punch * 10; }
   if (id === "SH06") { stand(A, 290); stand(B, 790); cam = { x: 540, y: 1020, z: 1.15 };
-    const ext = eo(prog(lt, 0.15, 0.9)), apart = eo(prog(lt, 1.7, 2.1)), shk = lt > 0.9 && lt < 1.7 ? Math.sin((lt - 0.9) * 22) * 16 : 0;
+    const ext = eo(prog(lt, 0, 0.35)), apart = eo(prog(lt, 0.9, 1.2)), shk = lt > 0.35 && lt < 0.9 ? Math.sin((lt - 0.35) * 34) * 16 : 0;
     const mx = 540, my = 1150 + shk;
     A.pose = { nearT: tg(A, mix(A.x + 60, mx - 14 - apart * 70, ext), mix(1230, my - apart * 60, ext)), nearHand: apart > 0.5 ? "snap" : "fist" };
     B.pose = { nearT: tg(B, mix(B.x - 60, mx + 14 + apart * 70, ext), mix(1230, my - apart * 60, ext)), nearHand: apart > 0.5 ? "snap" : "fist" };
-    A.face = { talk: ta, eyes: "normal", mouth: "grin", brow: "up" }; B.face = { eyes: lt > 0.9 ? "happy" : "normal", mouth: "smile" }; }
+    A.face = { talk: ta, eyes: "normal", mouth: "grin", brow: "up" }; B.face = { eyes: lt > 0.35 ? "happy" : "normal", mouth: "smile" }; }
   if (id === "SH07") { stand(A, 290); stand(B, 790);
-    if (lt < 1.55) { insert = true; cam = { x: 540, y: 1100, z: 2.6 * (1 + 0.08 * punch) }; }
+    if (lt < 1.45) { insert = true; cam = { x: 540, y: 1100, z: 2.6 * (1 + 0.08 * punch) }; }
     else { cam = { x: 700, y: 1040, z: 1.8 }; B.pose = { near: [100, 6], nearHand: "point", lean: -6 }; B.face = { talk: tb, eyes: "shock", brow: "up", mouth: "frown", green: 0.15 }; } }
   if (id === "SH08") { stand(A, 290); stand(B, 790); cam = { x: 690, y: 1040, z: 1.65 }; const q = (lt * 1.15) % 1;
     B.pose = { nearT: tg(B, B.x - 190, 950 + Math.max(0, 0.25 - q) * 60), nearHand: "snap", farT: [-70, -24] }; B.face = { talk: tb, eyes: "angry", brow: "angry" };
@@ -172,12 +173,12 @@ export const EP009Flat: React.FC<{ T: number; data: any; talk: (who: string, T: 
         {sparks.map(([x, y, q, c], i) => <Percikan key={i} x={x} y={y} k={q} c={c} R={70} />)}
       </Lay>
       {bg === "biasa" && !insert && <Lay cam={C} p={1.15}><Kanvas y={150} t={T} /></Lay>}
-      {insert && (() => { const sep = 1, snap = eo(prog(lt, 0.25, 0.45)), fail = prog(lt, 0.6, 1.0), z = 1 + 0.08 * punch;
+      {insert && (() => { const sep = 1, snap = eo(prog(lt, 0, 0.12)), fail = prog(lt, 0.08, 0.4), z = 1 + 0.08 * punch;
         return <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><g transform={`translate(540 900) scale(${z}) translate(-540 -900)`}>
           <g transform="translate(540 980) scale(1.3) translate(-540 -940)"><TanganBesar x={350} y={940 + sep * 10} flip={1} skin={A_R.skin} sleeve={A_R.shirt} crooked snap={fail} t={T} />
           <TanganBesar x={740} y={930} flip={-1} skin={B_R.skin} sleeve={B_R.shirt} snap={snap} t={T} /></g>
-          <Percikan x={790} y={640} k={prog(lt, 0.4, 0.9)} c="#FFE66D" R={120} />
-          {fail > 0 && <g opacity={1 - prog(lt, 1.2, 1.5)}><circle cx={330 + fail * 20} cy={640 - fail * 60} r={40 + fail * 40} fill="#CFCFCF" opacity={0.7 * (1 - fail * 0.5)} />
+          <Percikan x={790} y={640} k={prog(lt, 0.05, 0.5)} c="#FFE66D" R={120} />
+          {fail > 0 && <g opacity={1 - prog(lt, 1.15, 1.45)}><circle cx={330 + fail * 20} cy={640 - fail * 60} r={40 + fail * 40} fill="#CFCFCF" opacity={0.7 * (1 - fail * 0.5)} />
             <text x={250} y={520} fontFamily="Anton" fontSize={130} fill="#FFFFFF" stroke="#1A1220" strokeWidth={8} paintOrder="stroke" transform={`rotate(-8 250 520)`}>?!</text></g>}
         </g></svg>; })()}
       {tint && <div style={{ position: "absolute", inset: 0, background: tint, mixBlendMode: "multiply" }} />}

@@ -13,7 +13,7 @@
 
 ---
 
-### SH01 — Weh! (1.8 s · 00:00.0–00:01.8)
+### SH01 — POV + Weh! (4.8 s · 00:00.0–00:04.8)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -35,7 +35,7 @@ kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi pl
 teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
 menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 
-[AKSI] Weh! Weh!
+[AKSI] Pembukaan: narator baca tajuk "POV: Kau orang Selangor" di syot lebar meja mamak, kemudian A menjerit. Weh!
 
 [EKSPRESI] Keterlaluan
 
@@ -43,7 +43,7 @@ menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman med
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 1.8 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 4.8 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -52,7 +52,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 0.0–1.8 s · SFX:  · Sari kata: WEH! KAU ORANG SELANGOR KE?! · 
+**Suntingan:** suara 1.04–4.56 s · SFX:  · Sari kata: WEH! Korang Selangor ke?! · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -60,7 +60,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH02 — Haah, kenapa? (1.2 s · 00:01.8–00:03.0)
+### SH02 — Haah, kenapa? (1.0 s · 00:04.8–00:05.8)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -90,7 +90,7 @@ menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman med
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 1.2 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 1.0 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -99,7 +99,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 1.8–3.0 s · SFX:  · Sari kata: Haah, kenapa? · 
+**Suntingan:** suara 4.94–5.68 s · SFX:  · Sari kata: Haah, kenapa? · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -107,7 +107,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH03 — Budak KL? (2.9 s · 00:03.0–00:05.9)
+### SH03 — Budak KL? (1.6 s · 00:05.8–00:07.4)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -137,7 +137,7 @@ menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman med
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 2.9 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 1.6 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -146,7 +146,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 3.0–5.9 s · SFX:  · Sari kata: Kau orang mana…… perh budak KL…… · 
+**Suntingan:** suara 6.00–7.24 s · SFX:  · Sari kata: Perh, budak KL…… · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -154,7 +154,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH04 — Takde air (3.4 s · 00:05.9–00:09.3)
+### SH04 — Takde air (3.5 s · 00:07.4–00:10.9)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -184,7 +184,7 @@ menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman med
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 3.4 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 3.5 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -193,7 +193,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 5.9–9.3 s · SFX:  · Sari kata: selalu pergi KLCC ni…… weh kat Selangor TAKDE AIR eh…… · 
+**Suntingan:** suara 7.50–10.75 s · SFX:  · Sari kata: selalu pergi KLCC ni…… weh kat Selangor TAKDE AIR eh…… · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -201,7 +201,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH05 — Busuk do (1.6 s · 00:09.3–00:10.9)
+### SH05 — Busuk do (2.0 s · 00:10.9–00:12.9)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -231,7 +231,7 @@ menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman med
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 1.6 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 2.0 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -240,7 +240,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 9.3–10.9 s · SFX:  · Sari kata: weh tak mandi, BUSUK do kau! · 
+**Suntingan:** suara 11.03–12.77 s · SFX:  · Sari kata: weh tak mandi, BUSUK do kau! · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -248,7 +248,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH06 — Apa kabar Man (2.1 s · 00:10.9–00:13.0)
+### SH06 — Apa kabar Man (1.2 s · 00:12.9–00:14.2)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -278,7 +278,7 @@ menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman med
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 2.1 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 1.2 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -287,7 +287,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 10.9–13.0 s · SFX:  · Sari kata: Apa kabar Man? · 
+**Suntingan:** suara 13.17–13.85 s · SFX:  · Sari kata: Apa kabar Man? · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -295,7 +295,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH07 — Salam petik (2.9 s · 00:13.0–00:15.9)
+### SH07 — Salam petik (2.6 s · 00:14.2–00:16.8)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -325,7 +325,7 @@ menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman med
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 2.9 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 2.6 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -334,7 +334,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 13.0–15.9 s · SFX:  · Sari kata: F*aaak… tak strong dowh, jari kau CACAT…… · 
+**Suntingan:** suara 14.29–16.69 s · SFX:  · Sari kata: F*aaak… tak strong dowh, jari kau CACAT…… · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -342,7 +342,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH08 — Jari cacat (4.0 s · 00:15.9–00:19.9)
+### SH08 — Jari cacat (3.1 s · 00:16.8–00:19.9)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -372,7 +372,7 @@ menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman med
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 4.0 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 3.1 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -381,7 +381,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 15.9–19.9 s · SFX:  · Sari kata: macam mana aku nak salam petik kau…… tak KLIK la macam ni. · 
+**Suntingan:** suara 16.83–19.53 s · SFX:  · Sari kata: macam mana aku nak salam petik kau…… tak KLIK la macam ni. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -428,7 +428,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 19.9–21.7 s · SFX:  · Sari kata: Sori man, aku tak perfect. · 
+**Suntingan:** suara 20.09–21.71 s · SFX:  · Sari kata: Sori man, aku tak perfect. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -475,7 +475,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 21.7–27.0 s · SFX:  · Sari kata: Weeeeyh tak strong do ko Man, tak strong do, tak strong do, bapak kau orang susah. · 
+**Suntingan:** suara 21.95–26.86 s · SFX:  · Sari kata: Weeeeyh tak strong do ko Man, tak strong do, tak strong do, bapak kau orang susah. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -522,7 +522,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 27.0–28.9 s · SFX:  · Sari kata: Sekarang ni zaman MAZLAN tau! · 
+**Suntingan:** suara 27.14–28.70 s · SFX:  · Sari kata: Sekarang ni zaman MAZLAN tau! · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -569,7 +569,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 28.9–30.5 s · SFX:  · Sari kata: Kau pa hal, nak gaduh ke? · 
+**Suntingan:** suara 29.08–30.24 s · SFX:  · Sari kata: Kau pa hal, nak gaduh ke? · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -616,7 +616,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 30.5–32.1 s · SFX:  · Sari kata: Kau GOY tak? Kau GOY tak?! · 
+**Suntingan:** suara 30.68–32.02 s · SFX:  · Sari kata: Kau GOY tak? Kau GOY tak?! · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -663,7 +663,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 32.1–34.2 s · SFX:  · Sari kata: Aku goy?! Kau ingat aku TAKUT?! · 
+**Suntingan:** suara 32.36–34.12 s · SFX:  · Sari kata: Aku goy?! Kau ingat aku TAKUT?! · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -710,7 +710,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 34.2–39.6 s · SFX:  · Sari kata: Begitulah kehidupan kalau kau orang Selangor. Belum sempat gaduh, satu taman dah keluar tengok! · 
+**Suntingan:** suara 34.38–39.50 s · SFX:  · Sari kata: Begitulah kehidupan kalau kau orang Selangor. Belum sempat gaduh, satu taman dah keluar tengok! · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -748,7 +748,7 @@ menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman med
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 3.5 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 3.5 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -757,7 +757,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 39.6–43.1 s · SFX:  · Sari kata: ORANG SELANGOR, KORANG FAHAM TAK?! · 
+**Suntingan:** suara 40.54–42.70 s · SFX:  · Sari kata: — · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -804,7 +804,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 43.1–45.6 s · SFX:  · Sari kata:  · 
+**Suntingan:** suara — · SFX:  · Sari kata: — · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|

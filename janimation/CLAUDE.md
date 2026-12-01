@@ -121,6 +121,11 @@ Untuk suara ElevenLabs, minta teks tepat yang ditaip pengguna supaya sari kata s
   merapatkan jeda (suara tidak dipotong). Muzik/SFX sintetik: tulis `03_episod/EPxxx_*/bunyi.py`
   guna `alat/bunyi.py`, output `suara/*_campuran.wav` (rujuk `episod.audio_campuran` dalam `adegan.json`).
   Sari kata ikut masa suara: medan `sari_kata` (senarai `{mula, tamat, teks}`) dalam `adegan.json`.
+- **Sari kata selari suara (WAJIB)**: tulis teks & watak setiap baris `sari_kata` mengikut susunan dalam audio,
+  kemudian `python3 janimation/alat/selaras_kata.py janimation/03_episod/EPxxx_*` (guna `--semak` dahulu untuk
+  banding teks dengan apa yang model dengar). Masa setiap perkataan diukur daripada audio (penjajaran paksa CTC,
+  model Omnilingual ASR 1600+ bahasa, ONNX; arahan muat turun di kepala skrip) dan `cakap` dijana semula.
+  Selepas itu ikat masa syot, tindanan & `kata_kunci` kepada `kata[].mula`, bukan anggaran.
 - **Remotion** (`janimation/remotion/`): `cd janimation/remotion && npm ci && node render.mjs ../03_episod/EPxxx_* ../07_output/EPxxx_vN.mp4`.
   Kanvas watak dilukis oleh pustaka yang sama; Remotion mengawal audio, sari kata karaoke (perlukan `kata` dalam
   `sari_kata`), teks tajuk/CTA beranimasi spring. Lesen Remotion: percuma untuk individu/syarikat kecil.

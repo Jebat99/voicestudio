@@ -15,7 +15,9 @@ fs.mkdirSync(pub, { recursive: true });
 
 const data = JSON.parse(fs.readFileSync(path.join(epDir, "adegan.json"), "utf8"));
 for (const [src, dst] of [[path.join(alat, "lukis.js"), "lukis.js"], [path.join(alat, "latar.js"), "latar.js"], [path.join(epDir, "animatik.js"), "animatik.js"],
-  [path.join(epDir, "adegan.json"), "adegan.json"], [path.join(epDir, data.episod.audio_campuran || data.episod.audio), "campuran.wav"]]) fs.copyFileSync(src, path.join(pub, dst));
+  [path.join(epDir, "adegan.json"), "adegan.json"], [path.join(epDir, data.episod.audio_campuran || data.episod.audio), "campuran.wav"]]) if (fs.existsSync(src)) fs.copyFileSync(src, path.join(pub, dst));
+const is3D = data.episod.enjin === "remotion-3d", compId = is3D ? "Episod3D" : "Episod";
+const chromiumOptions = is3D ? { gl: process.env.REMOTION_GL || "swangle" } : {};
 
 // Sampul amplitud suara (lip-sync), 100 nilai sesaat.
 const pcm = execFileSync("ffmpeg", ["-v", "error", "-i", path.join(epDir, data.episod.audio), "-f", "s16le", "-ac", "1", "-ar", "8000", "-"], { maxBuffer: 1 << 28 });
@@ -27,10 +29,15 @@ fs.writeFileSync(path.join(pub, "env.json"), JSON.stringify(env.map((v) => +Math
 const browserExecutable = process.env.REMOTION_BROWSER || "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell";
 const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts"), publicDir: path.resolve("public") });
 const inputProps = { ep };
-const composition = await selectComposition({ serveUrl, id: "Episod", inputProps, browserExecutable });
+const composition = await selectComposition({ serveUrl, id: compId, inputProps, browserExecutable, chromiumOptions });
+if (process.env.STILLS) { // pratonton bingkai: STILLS="1.0,5.5" → out-dir
+  const { renderStill } = await import("@remotion/renderer");
+  for (const t of process.env.STILLS.split(",").map(Number)) await renderStill({ composition, serveUrl, inputProps, browserExecutable, chromiumOptions, frame: Math.round(t * 30), output: path.resolve(out, `f_${t.toFixed(2)}.png`), imageFormat: "png" });
+  console.log("stills ok"); process.exit(0);
+}
 let last = -1;
 await renderMedia({
-  composition, serveUrl, codec: "h264", crf: Number(process.env.CRF || 17), x264Preset: "slow", outputLocation: path.resolve(out), inputProps, browserExecutable, concurrency: 4,
+  composition, serveUrl, codec: "h264", crf: Number(process.env.CRF || 17), x264Preset: "slow", outputLocation: path.resolve(out), inputProps, browserExecutable, chromiumOptions, concurrency: Number(process.env.CONC || 4), timeoutInMilliseconds: 120000,
   onProgress: ({ progress }) => { const p = Math.floor(progress * 10); if (p !== last) { last = p; console.log(`render ${p * 10}%`); } },
 });
 console.log(`SIAP: ${path.resolve(out)} (${composition.durationInFrames} bingkai)`);

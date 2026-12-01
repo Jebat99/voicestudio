@@ -279,3 +279,10 @@ bergerak, langit biru keunguan berbintang.
 LOK-POKOK-BESAR: sebatang pokok besar tua di pinggir kampung pada waktu malam, dahan mendatar yang
 panjang, akar menjalar, kabus di kaki pokok.
 ```
+
+### LOK-TAMAN-KLCC
+```
+LOK-TAMAN-KLCC: jalan taman perumahan 3D waktu petang cerah, meja mamak bulat besi dengan kerusi
+plastik merah dan dua gelas teh tarik, deretan rumah teres pastel berpagar putih, pokok rendang,
+awan gebu, menara berkembar KLCC di kaki langit.
+```

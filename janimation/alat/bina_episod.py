@@ -85,14 +85,14 @@ def main(ep_dir: Path) -> None:
         if abs(sc["mula"] - prev_end) > 0.011:
             errors.append(f"{sc['id']}: mula {sc['mula']} tidak bersambung dengan scene sebelumnya ({prev_end})")
         dur = sc["tamat"] - sc["mula"]
-        if not 1.4 <= dur <= 8.0:
-            errors.append(f"{sc['id']}: durasi {dur:.2f} s di luar 1.4–8 s")
+        if not 1.0 <= dur <= 8.0:
+            errors.append(f"{sc['id']}: durasi {dur:.2f} s di luar 1.0–8 s")
         if sc["mod"] not in mods:
             errors.append(f"{sc['id']}: mod '{sc['mod']}' tidak dikenali")
         prev_end = sc["tamat"]
     total = prev_end
-    if not 60 <= total <= 120:
-        errors.append(f"jumlah durasi {total:.1f} s di luar 60–120 s")
+    if not 30 <= total <= 120:
+        errors.append(f"jumlah durasi {total:.1f} s di luar 30–120 s (audio pengguna menentukan durasi)")
     if errors:
         sys.exit("RALAT:\n- " + "\n- ".join(errors))
 

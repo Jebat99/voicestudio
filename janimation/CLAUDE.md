@@ -124,6 +124,9 @@ Untuk suara ElevenLabs, minta teks tepat yang ditaip pengguna supaya sari kata s
 - **Remotion** (`janimation/remotion/`): `cd janimation/remotion && npm ci && node render.mjs ../03_episod/EPxxx_* ../07_output/EPxxx_vN.mp4`.
   Kanvas watak dilukis oleh pustaka yang sama; Remotion mengawal audio, sari kata karaoke (perlukan `kata` dalam
   `sari_kata`), teks tajuk/CTA beranimasi spring. Lesen Remotion: percuma untuk individu/syarikat kecil.
+- **Animasi 3D** (`enjin: "remotion-3d"` dalam `adegan.json`): kit `remotion/src/three/kit.tsx` (bahan toon bergaris
+  luar, watak chibi berangka, set Malaysia) + koreografi per episod `remotion/src/ep/EPxxx.tsx` (daftar dalam
+  `Episod3D.tsx`). Render perisian WebGL (`swangle`); pratonton: `STILLS="1.0,5.5" node render.mjs <ep> <folder>`.
 - **Suara dijana** (hanya bila pengguna minta): tulis `skrip.json` dan jalankan `alat/tts_skrip.py` (eSpeak-NG + MBROLA).
 - Bahasa prompt: **Bahasa Melayu**. Istilah teknikal yang tiada padanan biasa boleh
   disertakan dalam kurungan (cth. "cel shading"). Lihat `04_prompt/kamus-kamera.md`.

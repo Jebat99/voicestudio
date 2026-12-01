@@ -29,10 +29,12 @@ const TAG: Record<string, { bg: string; fg: string; label: string }> = {
   LELAKI: { bg: "#556B2F", fg: "#FFFFFF", label: "🪖 ABANG MILO" },
   WARTAWAN: { bg: "#4F8FD6", fg: "#FFFFFF", label: "🎤 WARTAWAN" },
   KETUA: { bg: "#1B1B1F", fg: "#FFD23F", label: "😎 KETUA SAMSENG" },
+  A: { bg: "#16161A", fg: "#FFFFFF", label: "🧢 BUDAK KL" },
+  B: { bg: "#FFD23F", fg: "#C62828", label: "😤 MAN SELANGOR" },
 };
 const QUOTE = (w?: string) => !!w && w !== "N" && !w.startsWith("ANCHOR");
 
-const Sarikata: React.FC<{ subs: Sub[]; T: number; fps: number }> = ({ subs, T, fps }) => {
+export const Sarikata: React.FC<{ subs: Sub[]; T: number; fps: number }> = ({ subs, T, fps }) => {
   const idx = subs.findIndex((k, i) => !k.sembunyi && T >= k.mula - 0.04 && T < Math.min(subs[i + 1] ? subs[i + 1].mula - 0.02 : 1e9, k.tamat + 0.35));
   if (idx < 0) return null;
   const k = subs[idx];
@@ -109,7 +111,7 @@ const Berita: React.FC<{ o: Ov; T: number; fps: number }> = ({ o, T, fps }) => {
     </div>
   );
 };
-const Overlays: React.FC<{ list: Ov[]; T: number; fps: number }> = ({ list, T, fps }) => (
+export const Overlays: React.FC<{ list: Ov[]; T: number; fps: number }> = ({ list, T, fps }) => (
   <>
     {list.filter((o) => T >= o.mula && T < o.tamat).map((o, i) => {
       if (o.jenis === "letterbox") { const k = Math.min(sp(T, o.mula, fps, 20), interpolate(T, [o.tamat - 0.25, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })); return <React.Fragment key={i}><div style={{ position: "absolute", top: 0, left: 0, width: 1080, height: 150 * k, background: "#000" }} /><div style={{ position: "absolute", bottom: 0, left: 0, width: 1080, height: 150 * k, background: "#000" }} /></React.Fragment>; }
@@ -130,12 +132,23 @@ const Overlays: React.FC<{ list: Ov[]; T: number; fps: number }> = ({ list, T, f
           <div style={{ background: "#fff", color: "#111", fontFamily: FONT, fontWeight: 900, fontSize: 32, padding: "14px 18px", border: "6px solid #000" }}>{o.teks}</div>
         </div>); }
       if (o.jenis === "beep") { const k = sp(T, o.mula, fps, 8); return <div key={i} style={{ position: "absolute", top: 380, left: 0, width: 1080, textAlign: "center", fontFamily: FONT, fontWeight: 900, fontSize: 120, color: "#FF2D55", transform: `scale(${k}) rotate(-8deg)`, ...stroke(18) }}>*BEEP!* 🤐</div>; }
+      if (o.jenis === "pop") { const k = sp(T, o.mula, fps, 8), out = interpolate(T, [o.tamat - 0.25, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        return <div key={i} style={{ position: "absolute", top: o.y - 60, left: 0, width: 1080, textAlign: "center", opacity: out }}><span style={{ display: "inline-block", fontFamily: FONT, fontWeight: 900, fontSize: 96, color: o.warna, transform: `scale(${k}) rotate(${o.rot || 0}deg)`, ...stroke(18) }}>{o.teks}</span></div>; }
+      if (o.jenis === "kilat") { const f = interpolate(T, [o.mula, o.mula + 0.12, o.tamat], [0.9, 0.2, 0], { extrapolateRight: "clamp" });
+        return <div key={i} style={{ position: "absolute", inset: 0, background: `rgba(255,255,255,${f})` }}><svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: f > 0.1 ? 1 : 0 }}><polygon points="640,120 520,560 610,560 470,980 760,440 660,440 760,120" fill="#FFE066" stroke="#000" strokeWidth={10} /></svg></div>; }
+      if (o.jenis === "besar") return (
+        <div key={i} style={{ position: "absolute", top: 300, left: 40, width: 1000, display: "flex", flexDirection: "column", alignItems: "center" }}>
+          {o.baris.map((t: string, j: number) => { const k = sp(T, o.mula + j * 0.4, fps, 9); return <div key={j} style={{ fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: j ? 96 : 104, color: j ? "#FFD23F" : "#FFFFFF", transform: `scale(${k}) rotate(${j ? 2 : -2}deg)`, textAlign: "center", ...stroke(18) }}>{t}</div>; })}
+        </div>);
       if (o.jenis === "akhir") return (
-        <div key={i} style={{ position: "absolute", top: 330, left: 40, width: 1000, display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
+        <React.Fragment key={i}>
+        {o.latar && <div style={{ position: "absolute", top: 0, left: 0, width: 1080, height: 1920, opacity: sp(T, o.mula, fps, 20), background: "linear-gradient(180deg, rgba(10,10,30,.8), rgba(10,10,30,.35) 60%, rgba(10,10,30,.8))" }} />}
+        <div style={{ position: "absolute", top: 330, left: 40, width: 1000, display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
           {o.baris.map((t: string, j: number) => { const k = sp(T, o.mula + j * 0.25, fps, 10); return <div key={j} style={{ fontFamily: FONT, fontWeight: 900, fontSize: j === 0 ? 150 : 70, color: j === 0 ? "#FFFFFF" : j === 1 ? "#FFD23F" : "#FF4D8D", transform: `scale(${k})`, textAlign: "center", ...stroke(j === 0 ? 22 : 14) }}>{t}</div>; })}
           <div style={{ marginTop: 40, fontFamily: FONT, fontWeight: 700, fontSize: 30, color: "#ddd", textAlign: "center", opacity: sp(T, o.mula + 1, fps) }}>{o.nota}</div>
           <div style={{ marginTop: 20, background: "#FF2D55", color: "#fff", fontFamily: FONT, fontWeight: 900, fontSize: 54, padding: "16px 40px", borderRadius: 999, border: "6px solid #000", transform: `scale(${sp(T, o.mula + 1.2, fps, 9)})` }}>🔔 FOLLOW JANIMATION</div>
-        </div>);
+        </div>
+        </React.Fragment>);
       return null;
     })}
   </>

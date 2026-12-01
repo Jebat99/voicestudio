@@ -8,7 +8,7 @@ sebelum menulis apa-apa untuk Janimation. Arahan di sini mengatasi kebiasaan lal
 
 ## 1. Matlamat
 
-Hasilkan siri animasi kartun **2D gaya anime** dalam **Bahasa Melayu Malaysia** untuk
+Hasilkan siri animasi kartun **2D flat vektor** dalam **Bahasa Melayu Malaysia** untuk
 **TikTok**, yang membuat penonton menonton sampai habis, komen, kongsi dan **follow**.
 Setiap keputusan kreatif diukur dengan satu soalan: *"Adakah ini membuat orang terus
 menonton dan mahu episod seterusnya?"*
@@ -29,7 +29,7 @@ Claude memegang lima peranan. Nyatakan peranan aktif di awal setiap peringkat ke
 
 | Perkara | Standard |
 |---|---|
-| Gaya | Kartun 2D gaya anime — garisan bersih, cel shading 2 tona, mata ekspresif |
+| Gaya | **TETAP: 2D flat vektor (enjin `remotion-2d`)** — ditetapkan pengguna 2026-12-01 ("guna style ni je bila2"). Watak vektor pandangan 3/4, garis luar bersih sekata, warna rata + satu ton bayang, mata putih bujur ekspresif, latar ilustrasi rata berlapis yang kabur bila zum, sari kata Anton huruf besar (perkataan semasa kuning-oren). Rujukan: EP009 v3. **Jangan guna 3D atau animatik kanvas lama** melainkan pengguna minta |
 | Bahasa | Bahasa Melayu Malaysia (dialog, prompt, sari kata, kapsyen). Lihat `00_bible/panduan-bahasa.md` |
 | Durasi | **60–120 saat** setiap episod |
 | Format | **A — Kes Sekolah**: komedi + misteri + sekolah + plot twist (keempat-empat wajib). **B — Apa Jadi Kalau?**: narasi satira komedi tentang Malaysia, dengan plot twist (sekolah tidak wajib). Lihat `00_bible/siri-bible.md` |
@@ -113,7 +113,7 @@ Untuk suara ElevenLabs, minta teks tepat yang ditaip pengguna supaya sari kata s
   kemudian jalankan `python3 janimation/alat/bina_episod.py janimation/03_episod/EPxxx_*`.
   Alat ini menyalin blok kunci secara tepat dan menyemak durasi, kesinambungan masa dan
   ID watak/lokasi. Jangan sunting `04_storyboard.md` atau `05_prompt-video.md` secara manual.
-- **Animatik MP4** (watak 2D dilukis dengan kod, bukan AI video): tulis
+- **Animatik MP4** (arkib EP001–EP008, hanya jika pengguna minta; kanvas 2D lama): tulis
   `03_episod/EPxxx_*/animatik.js` (satu fungsi setiap scene) dan jalankan
   `node janimation/alat/animatik/render.cjs janimation/03_episod/EPxxx_* janimation/07_output/EPxxx_animatik_vN.mp4`.
   Guna `--stills t1,t2 --stills-dir <dir>` untuk semak bingkai sebelum render penuh.
@@ -129,12 +129,12 @@ Untuk suara ElevenLabs, minta teks tepat yang ditaip pengguna supaya sari kata s
 - **Remotion** (`janimation/remotion/`): `cd janimation/remotion && npm ci && node render.mjs ../03_episod/EPxxx_* ../07_output/EPxxx_vN.mp4`.
   Kanvas watak dilukis oleh pustaka yang sama; Remotion mengawal audio, sari kata karaoke (perlukan `kata` dalam
   `sari_kata`), teks tajuk/CTA beranimasi spring. Lesen Remotion: percuma untuk individu/syarikat kecil.
-- **Animasi 2D flat** (`enjin: "remotion-2d"`, gaya utama sejak EP009 v2): kit SVG `remotion/src/flat/kit.tsx`
+- **Animasi 2D flat** (`enjin: "remotion-2d"`, **GAYA TETAP semua episod baharu**; watak/latar baharu ditambah ke kit ini): kit SVG `remotion/src/flat/kit.tsx`
   (watak vektor pandangan 3/4, garis luar bersih sekata, IK lengan, mulut lip-sync, kelip mata),
   `flat/latar.tsx` (latar rata berlapis + kesan) dan `flat/Teks.tsx` (sari kata Anton, cebisan ≤4 perkataan,
   perkataan semasa kuning-oren). Koreografi per episod `remotion/src/flat/EPxxx.tsx` (daftar dalam `EpisodFlat.tsx`):
   kamera 2D berlapis (paralaks + kabur latar bila zum). Render pantas tanpa GL.
-- **Animasi 3D** (`enjin: "remotion-3d"` dalam `adegan.json`): kit `remotion/src/three/kit.tsx` (bahan toon bergaris
+- **Animasi 3D** (arkib, hanya jika pengguna minta; `enjin: "remotion-3d"`): kit `remotion/src/three/kit.tsx` (bahan toon bergaris
   luar, watak chibi berangka, set Malaysia) + koreografi per episod `remotion/src/ep/EPxxx.tsx` (daftar dalam
   `Episod3D.tsx`). Render perisian WebGL (`swangle`); pratonton: `STILLS="1.0,5.5" node render.mjs <ep> <folder>`.
 - **Suara dijana** (hanya bila pengguna minta): tulis `skrip.json` dan jalankan `alat/tts_skrip.py` (eSpeak-NG + MBROLA).

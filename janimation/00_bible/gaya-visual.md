@@ -2,6 +2,12 @@
 
 ## Identiti gaya
 
+> **Gaya tetap (pengguna, 2026-12-01): 2D flat vektor seperti EP009 v3** — dihasilkan dengan kit
+> `remotion/src/flat/` (enjin `remotion-2d`). Watak vektor pandangan 3/4 bergaris luar bersih sekata, warna
+> rata dengan satu ton bayang, mata putih bujur, hidung bulat kecil; latar ilustrasi rata tanpa garis luar,
+> berlapis (paralaks) dan kabur lembut bila kamera zum; sari kata Anton huruf besar dengan bayang lembut.
+> Palet dan dua mod suasana di bawah masih terpakai. Penerangan anime di bawah ialah gaya asal (arkib).
+
 **Kartun 2D gaya anime moden**: garisan luar bersih dan tegas, *cel shading* dua tona
 (satu tona bayang sahaja), mata besar ekspresif dengan kilauan putih, warna cerah dan
 tepu sederhana, latar belakang lukisan lembut yang sedikit kabur supaya watak menonjol.

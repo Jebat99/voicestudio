@@ -287,3 +287,28 @@ kanopi berjalur hijau-putih dengan lampu mentol, meja besi segi empat, kerusi pl
 teh tarik dan roti canai, deretan rumah teres pastel berpagar putih, pokok rendang, awan gebu,
 menara berkembar KLCC di kaki langit; latar belakang kabur lembut (kedalaman medan).
 ```
+
+### LOK-BENDANG-PERLIS
+```
+LOK-BENDANG-PERLIS: ilustrasi vektor rata bendang padi hijau luas hingga ke kaki langit, batas tanah
+coklat, banjaran bukit batu kapur hijau kebiruan berjalur batu kelabu, pokok kelapa, rumah kampung kayu
+bertiang di kejauhan, langit biru cerah (atau senja jingga / subuh merah jambu), kabur lembut bila zum.
+```
+
+### LOK-KAMPUNG-PERLIS
+```
+LOK-KAMPUNG-PERLIS: ilustrasi vektor rata jalan kampung bertar sempit, rumah kayu bertiang beratap zink
+dengan tingkap hijau kebiruan, pokok kelapa, rumput hijau, bukit batu kapur di belakang, langit cerah.
+```
+
+### LOK-NAT-PERLIS
+```
+LOK-NAT-PERLIS: ilustrasi vektor rata nat (pasar tani) meriah, deretan gerai berkanopi berjalur merah,
+biru, oren dan ungu, meja kayu dengan longgok tomato, kobis, lobak, pisang dan cili, pokok rendang.
+```
+
+### LOK-GEDUNG-PERLIS
+```
+LOK-GEDUNG-PERLIS: ilustrasi vektor rata bangunan hospital ("gedung") putih berjalur biru dengan deretan
+tingkap kaca, papan tanda biru berhuruf H, pintu masuk kaca, pokok rendang, langit cerah.
+```

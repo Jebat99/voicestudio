@@ -25,7 +25,7 @@ const chunks = (ws: Kata[]) => {
   return out;
 };
 
-export const SarikataFlat: React.FC<{ subs: Sub[]; T: number; fps: number; top?: number }> = ({ subs, T, fps, top = 1150 }) => {
+export const SarikataFlat: React.FC<{ subs: Sub[]; T: number; fps: number; top?: number; tags?: Record<string, { bg: string; fg: string; label: string }> }> = ({ subs, T, fps, top = 1150, tags }) => {
   const i = subs.findIndex((k, j) => !k.sembunyi && T >= k.mula - 0.04 && T < Math.min(subs[j + 1] ? subs[j + 1].mula - 0.02 : 1e9, k.tamat + 0.3));
   if (i < 0) return null;
   const k = subs[i];
@@ -35,7 +35,7 @@ export const SarikataFlat: React.FC<{ subs: Sub[]; T: number; fps: number; top?:
   if (c < 0) c = cs.length - 1;
   const ch = cs[c];
   const pop = spring({ frame: Math.round((T - ch[0].mula + 0.04) * fps), fps, config: { damping: 14, stiffness: 220 } });
-  const tag = k.watak && TAG[k.watak];
+  const tag = k.watak && ((tags || TAG)[k.watak] || (k.watak.includes("+") ? null : TAG[k.watak]));
   return (
     <div style={{ position: "absolute", top, left: 40, width: 1000, display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
       {tag && <div style={{ background: tag.bg, color: tag.fg, fontFamily: "Inter, 'Noto Color Emoji'", fontWeight: 900, fontSize: 30, padding: "6px 20px", borderRadius: 999, boxShadow: "0 4px 0 rgba(0,0,0,.35)", opacity: pop }}>{tag.label}</div>}

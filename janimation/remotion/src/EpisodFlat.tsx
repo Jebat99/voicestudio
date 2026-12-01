@@ -3,9 +3,10 @@ import { AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurren
 import { Overlays } from "./Episod";
 import { SarikataFlat } from "./flat/Teks";
 import { EP009Flat } from "./flat/EP009";
+import { EP010Flat } from "./flat/EP010";
 
 // Episod 2D "flat": watak & latar vektor SVG (src/flat/), sari kata gaya TikTok (Anton) seiring masa perkataan.
-const ADEGAN: Record<string, React.FC<any>> = { "EP009_kau-orang-selangor": EP009Flat };
+const ADEGAN: Record<string, React.FC<any>> = { "EP009_kau-orang-selangor": EP009Flat, "EP010_loghat-perlis": EP010Flat };
 
 export const EpisodFlat: React.FC<{ ep: string }> = ({ ep }) => {
   const frame = useCurrentFrame();
@@ -35,7 +36,7 @@ export const EpisodFlat: React.FC<{ ep: string }> = ({ ep }) => {
       {data && Scene && <Scene T={T} data={data} talk={talk} />}
       {data && <>
         <Overlays list={data.overlay || []} T={T} fps={fps} flat />
-        <SarikataFlat subs={data.sari_kata || []} T={T} fps={fps} />
+        <SarikataFlat subs={data.sari_kata || []} T={T} fps={fps} tags={data.label} />
       </>}
       <Audio src={staticFile(`${ep}/campuran.wav`)} />
     </AbsoluteFill>

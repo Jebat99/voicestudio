@@ -10,18 +10,19 @@ const SH_N = [56, -200], SH_F = [-44, -206];
 
 export type Rupa = {
   skin: string; shirt: string; shirt2?: string; jersey?: boolean; chain?: boolean; pants: string; shoe: string;
-  hair: string; style: "cap" | "messy" | "spiky" | "kopiah" | "tudung"; cap?: string; tudung?: string; misai?: boolean;
+  hair: string; style: "cap" | "messy" | "spiky" | "kopiah" | "tudung" | "kemas" | "jerami"; cap?: string; tudung?: string; misai?: boolean;
+  corak?: "bunga" | "batik"; corakC?: string; kamera?: boolean; beg?: string; tuala?: boolean; jerami?: string;
 };
 export type Muka = {
-  eyes?: "normal" | "shock" | "half" | "closed" | "happy" | "angry" | "star" | "sad";
+  eyes?: "normal" | "shock" | "half" | "closed" | "happy" | "angry" | "star" | "sad" | "swirl";
   brow?: "up" | "angry" | "sad" | "flat"; mouth?: "smile" | "frown" | "flat" | "o" | "grin" | "smirk";
   talk?: number; blush?: number; sweat?: number; tears?: number; green?: number; vein?: number; look?: [number, number];
 };
-type Hand = "fist" | "open" | "point" | "thumb" | "glass" | "snap";
+type Hand = "fist" | "open" | "point" | "thumb" | "glass" | "snap" | "beg" | "kasut";
 export type Pose = {
   sit?: number; lean?: number; head?: number; bob?: number; walk?: number;
   near?: [number, number]; far?: [number, number]; nearT?: [number, number]; farT?: [number, number];
-  nearHand?: Hand; farHand?: Hand; muscle?: number;
+  nearHand?: Hand; farHand?: Hand; muscle?: number; lift?: number;
 };
 
 export const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
@@ -68,6 +69,13 @@ const Tangan: React.FC<{ at: number[]; dir: number; kind: Hand; skin: string; lw
     {[-26, -9, 8, 25].map((o, i) => { const a = (dir + o) * D2R; return <Limb key={i} pts={[[x, y], [x + Math.sin(a) * 36, y + Math.cos(a) * 36]]} w={11} c={skin} lw={lw} />; })}
     <ellipse cx={x} cy={y} rx={24} ry={24} fill={skin} stroke={OL} strokeWidth={lw} />
   </>);
+  if (kind === "beg") return (<>
+    <path d={`M ${x} ${y} V ${y + 30}`} stroke={OL} strokeWidth={8} />
+    <rect x={x - 46} y={y + 28} width={92} height={130} rx={14} fill="#E5533D" stroke={OL} strokeWidth={lw} />
+    <path d={`M ${x - 46} ${y + 70} H ${x + 46} M ${x - 46} ${y + 112} H ${x + 46}`} stroke="#B83A28" strokeWidth={6} />
+    <circle cx={x - 28} cy={y + 164} r={9} fill="#333" /><circle cx={x + 28} cy={y + 164} r={9} fill="#333" />{fist}</>);
+  if (kind === "kasut") return (<><g transform={`translate(${x - 6},${y + 26}) rotate(-20)`}>
+    <path d="M -22 -8 Q -26 16 -12 16 L 46 16 Q 60 16 56 2 Q 50 -10 26 -12 L 10 -16 Q -20 -20 -22 -8 Z" fill="#8D6E63" stroke={OL} strokeWidth={lw} strokeLinejoin="round" /></g>{fist}</>);
   if (kind === "snap") return (<>{fist}<Limb pts={[[x + 6, y - 10], [x + 18, y - 34]]} w={12} c={skin} lw={lw} /></>);
   if (kind === "glass") return (<>
     <path d={`M ${x - 20} ${y - 66} L ${x + 20} ${y - 66} L ${x + 16} ${y + 16} L ${x - 16} ${y + 16} Z`} fill="#E9F4FA" fillOpacity={0.75} stroke={OL} strokeWidth={lw} />
@@ -80,6 +88,8 @@ const Tangan: React.FC<{ at: number[]; dir: number; kind: Hand; skin: string; lw
 
 const Mata: React.FC<{ cx: number; rx: number; ry: number; kind: string; look: number[]; lw: number; skin: string; inner: 1 | -1; id: string }> = ({ cx, rx, ry, kind, look, lw, skin, inner, id }) => {
   if (kind === "closed") return <path d={`M ${cx - rx} -2 Q ${cx} ${ry * 0.5} ${cx + rx} -2`} stroke={OL} strokeWidth={lw * 1.4} fill="none" strokeLinecap="round" />;
+  if (kind === "swirl") { const pts = [...Array(40)].map((_, i) => { const a = i * 0.45, r = (i / 40) * rx * 0.95; return `${(cx + Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r * ry / rx).toFixed(1)}`; });
+    return <g><ellipse cx={cx} cy={0} rx={rx} ry={ry} fill="#FFFFFF" stroke={OL} strokeWidth={lw} /><path d={"M" + pts.join(" L")} stroke={OL} strokeWidth={lw * 1.1} fill="none" /></g>; }
   if (kind === "happy") return <path d={`M ${cx - rx} 8 Q ${cx} ${-ry * 0.9} ${cx + rx} 8`} stroke={OL} strokeWidth={lw * 1.5} fill="none" strokeLinecap="round" />;
   const k = kind === "shock" ? 1.18 : 1, RX = rx * k, RY = ry * k;
   const px = cx + 5 + look[0] * rx * 0.38, py = look[1] * ry * 0.3, pr = kind === "shock" ? 6 : rx * 0.42;
@@ -154,7 +164,7 @@ export const Kepala: React.FC<{ r: Rupa; face: Muka; lw: number; t: number; phas
         {r.style === "cap" && <ellipse cx={10} cy={-66} rx={120} ry={16} fill={sk2} opacity={0.6} />}
       </g>
       <path d={FACE} fill="none" stroke={OL} strokeWidth={lw} />
-      {(r.style === "cap" || r.style === "kopiah") && <path d="M -100 -44 C -106 0 -98 34 -84 50 L -60 40 C -66 6 -64 -24 -56 -52 Z" fill={hairC} />}
+      {(r.style === "cap" || r.style === "kopiah" || r.style === "kemas" || r.style === "jerami") && <path d="M -100 -44 C -106 0 -98 34 -84 50 L -60 40 C -66 6 -64 -24 -56 -52 Z" fill={hairC} />}
       {/* telinga */}
       {r.style !== "tudung" && <g><ellipse cx={-64} cy={16} rx={19} ry={27} fill={sk} stroke={OL} strokeWidth={lw} /><path d="M -68 6 Q -58 16 -66 28" stroke={sk2} strokeWidth={6} fill="none" strokeLinecap="round" /></g>}
       {/* rambut / topi */}
@@ -173,6 +183,17 @@ export const Kepala: React.FC<{ r: Rupa; face: Muka; lw: number; t: number; phas
       </g>)}
       {r.style === "spiky" && (<path d="M -98 -14 C -108 -70 -84 -122 -20 -132 L -6 -160 L 14 -132 L 40 -152 L 46 -124 L 78 -132 L 72 -104 C 100 -90 108 -64 104 -40 L 84 -50 L 76 -30 L 54 -54 L 20 -46 L -10 -60 L -40 -40 L -66 -50 L -72 -10 Z"
         fill={hairC} stroke={OL} strokeWidth={lw} strokeLinejoin="round" />)}
+      {r.style === "kemas" && (<g>
+        <path d="M -102 -4 C -112 -82 -60 -134 6 -136 C 72 -138 110 -98 104 -38 C 96 -62 74 -76 44 -72 C 22 -90 -14 -96 -42 -82 C -64 -70 -82 -44 -86 -2 Z" fill={hairC} stroke={OL} strokeWidth={lw} strokeLinejoin="round" />
+        <path d="M -20 -124 C 10 -110 40 -100 70 -96" stroke={shade(hairC, 0.3)} strokeWidth={8} fill="none" strokeLinecap="round" />
+      </g>)}
+      {r.style === "jerami" && (() => { const jc = r.jerami || "#E8C872"; return (<g>
+        <ellipse cx={-6} cy={-70} rx={196} ry={40} fill={shade(jc, -0.08)} stroke={OL} strokeWidth={lw} transform="rotate(-4,-6,-70)" />
+        {[-150, -100, -50, 0, 50, 100, 150].map((o, i) => <path key={i} d={`M ${o - 6} ${-70 + Math.abs(o) * 0.04 - 30} L ${o * 1.08 - 6} ${-70 + 30}`} stroke={shade(jc, -0.25)} strokeWidth={3} opacity={0.6} />)}
+        <path d="M -96 -74 C -100 -150 -50 -172 4 -172 C 60 -172 104 -150 100 -78 Z" fill={jc} stroke={OL} strokeWidth={lw} strokeLinejoin="round" />
+        <path d="M -98 -86 C -40 -100 50 -100 100 -90 L 100 -76 C 50 -86 -40 -86 -98 -72 Z" fill="#8D3B2B" />
+        <path d="M -60 -150 C -20 -162 30 -162 64 -150" stroke={shade(jc, 0.3)} strokeWidth={8} fill="none" strokeLinecap="round" />
+      </g>); })()}
       {r.style === "kopiah" && (<g>
         <path d="M -100 0 C -104 -40 -96 -60 -86 -66 L -80 10 Z" fill={hairC} />
         <path d="M -90 -64 C -84 -128 74 -132 96 -66 C 40 -80 -40 -80 -90 -64 Z" fill="#FAFAFA" stroke={OL} strokeWidth={lw} />
@@ -214,7 +235,8 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
   const lw = 4.6 / (s * zoom);
   const st = clamp(pose.sit || 0), hipH = 330 - 80 * st, lean = pose.lean || 0, bob = pose.bob || 0;
   const w = pose.walk || 0, sw = Math.sin(w) * (1 - st);
-  const legs = (k: "n" | "f", sgn: number) => LEG.stand[k].map((p, i) => [mix(p[0], LEG.sit[k][i][0], st) + sgn * sw * [0, 26, 46][i], mix(p[1], LEG.sit[k][i][1], st) - (i === 2 ? Math.max(0, sgn * sw) * 20 : 0)]);
+  const legs = (k: "n" | "f", sgn: number) => { const q = k === "n" ? Math.max(st, clamp(pose.lift || 0)) : st;
+    return LEG.stand[k].map((p, i) => [mix(p[0], LEG.sit[k][i][0], q) + sgn * sw * [0, 26, 46][i], mix(p[1], LEG.sit[k][i][1], q) - (i === 2 ? Math.max(0, sgn * sw) * 20 : 0) - (k === "n" ? (q - st) * 60 * (i ? 1 : 0) : 0)]); };
   const nl = legs("n", 1), fl = legs("f", -1);
   const breathe = 1 + Math.sin((t + phase) * 2.4) * 0.008;
   const arm = (sh: number[], ang?: [number, number], tgt?: [number, number]) => {
@@ -250,6 +272,7 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
         <ellipse cx={st * 20} cy={4} rx={72} ry={34} fill={r.pants} stroke={OL} strokeWidth={lw} />
         <Limb pts={nl} w={56} c={r.pants} lw={lw} /><Kasut at={nl[2]} c={r.shoe} lw={lw} />
         <g transform={`rotate(${lean}) scale(1,${breathe})`}>
+          {r.beg && <rect x={-150} y={-214} width={96} height={170} rx={30} fill={r.beg} stroke={OL} strokeWidth={lw} />}
           {drawArm(F, SH_F, pose.farHand || "fist", true)}
           {/* leher */}
           <rect x={-14} y={-250} width={50} height={40} fill={shade(r.skin, -0.16)} stroke={OL} strokeWidth={lw} />
@@ -257,11 +280,18 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
           <path d={TORSO} fill={r.shirt} />
           <g clipPath={`url(#${tid})`}>
             {r.jersey && <><rect x={-100} y={-160} width={210} height={34} fill={r.shirt2} /><rect x={-100} y={-112} width={210} height={12} fill={r.shirt2} /><rect x={-100} y={-40} width={210} height={12} fill={r.shirt2} /></>}
+            {r.corak === "bunga" && [[-40, -190], [30, -170], [70, -120], [-20, -110], [40, -60], [-60, -40], [10, -20], [-50, -150]].map(([fx, fy], i) => (
+              <g key={i} transform={`translate(${fx},${fy}) rotate(${i * 40})`}>{[0, 72, 144, 216, 288].map((a) => <ellipse key={a} cx={0} cy={-11} rx={8} ry={12} fill={r.corakC || "#FFFFFF"} transform={`rotate(${a})`} />)}<circle r={6} fill="#FFD23F" /></g>))}
+            {r.corak === "batik" && [-200, -150, -100, -50, 0].map((fy, i) => <path key={i} d={`M -100 ${fy} q 25 -22 50 0 t 50 0 t 50 0 t 50 0`} stroke={r.corakC || "#FFD23F"} strokeWidth={7} fill="none" opacity={0.8} />)}
             <rect x={-100} y={-240} width={44} height={270} fill="#000" opacity={0.16} />
           </g>
           <path d={TORSO} fill="none" stroke={OL} strokeWidth={lw} />
           <path d="M -10 -224 Q 14 -196 40 -224" stroke={r.jersey ? r.shirt2 : shade(r.shirt, 0.18)} strokeWidth={r.jersey ? 12 : 8} fill="none" />
           <path d="M -12 -222 Q 14 -194 42 -222" stroke={OL} strokeWidth={lw} fill="none" />
+          {r.beg && <path d="M 64 -214 C 70 -150 66 -90 58 -40" stroke={shade(r.beg, -0.2)} strokeWidth={16} fill="none" strokeLinecap="round" />}
+          {r.kamera && <g><path d="M -14 -220 Q 20 -150 50 -218" stroke="#333" strokeWidth={5} fill="none" /><rect x={-10} y={-160} width={62} height={44} rx={8} fill="#37474F" stroke={OL} strokeWidth={lw} /><circle cx={21} cy={-138} r={14} fill="#90A4AE" stroke={OL} strokeWidth={lw * 0.8} /><circle cx={21} cy={-138} r={6} fill="#263238" /></g>}
+          {r.tuala && <path d="M 70 -226 C 96 -230 104 -200 96 -150 L 92 -100 L 62 -100 L 66 -170 C 66 -200 50 -222 70 -226 Z" fill="#FAFAFA" stroke={OL} strokeWidth={lw} />}
+          {r.tuala && <path d="M 64 -118 L 94 -118" stroke="#E53935" strokeWidth={7} />}
           {r.chain && <><path d="M -12 -218 Q 14 -160 44 -218" stroke="#F2C230" strokeWidth={7} fill="none" /><circle cx={15} cy={-170} r={11} fill="#F2C230" stroke={OL} strokeWidth={lw * 0.8} /></>}
           <g transform={`translate(16,-246) rotate(${pose.head || 0})`}><g transform="translate(8,-112)"><Kepala r={r} face={face} lw={lw} t={t} phase={phase} /></g></g>
           {drawArm(N, SH_N, pose.nearHand || "fist", false)}

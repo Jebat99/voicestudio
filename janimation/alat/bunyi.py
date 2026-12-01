@@ -278,3 +278,16 @@ def dram(d, bpm=128, amp=.35):
         jj = int((i + .5) * beat * SR); out[jj:jj + len(hh)] += hh[: max(0, len(out) - jj)] * amp
         i += 1
     return out
+
+
+def boing(amp=.3, d=.5):
+    """Boing kartun: nada meleret turun-naik dengan vibrato."""
+    t = t_(d); f = 220 + 520 * np.exp(-6 * t) * (1 + .25 * np.sin(2 * np.pi * 18 * t))
+    return amp * np.sin(2 * np.pi * np.cumsum(f) / SR) * env_exp(len(t), 5)
+
+
+def shutter(amp=.35):
+    """Bunyi pengatup kamera."""
+    a = noise_band(.03, 3) * env_exp(int(.03 * SR), 120); b = noise_band(.05, 3, seed=2) * env_exp(int(.05 * SR), 80)
+    out = np.zeros(int(.12 * SR)); out[:len(a)] += a; out[int(.06 * SR):int(.06 * SR) + len(b)] += b
+    return amp * out / (np.abs(out).max() + 1e-9)

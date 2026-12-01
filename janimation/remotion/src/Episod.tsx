@@ -118,15 +118,25 @@ export const Overlays: React.FC<{ list: Ov[]; T: number; fps: number; flat?: boo
   return (
   <>
     {list.filter((o) => T >= o.mula && T < o.tamat).map((o, i) => {
+      if (o.jenis === "kamus") { const k = sp(T, o.mula, fps, 10), out = interpolate(T, [o.tamat - 0.2, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        return (<div key={i} style={{ position: "absolute", top: o.y ?? 250, left: 0, width: 1080, display: "flex", justifyContent: "center", opacity: out }}>
+          <div style={{ transform: `scale(${k}) rotate(${o.rot ?? -3}deg)`, background: "#FFFDF3", borderRadius: 26, boxShadow: "0 10px 0 rgba(26,18,32,.85)", border: "6px solid #1A1220", overflow: "hidden", minWidth: 560 }}>
+            <div style={{ background: "#2E7D32", color: "#FFF59D", fontFamily: F_, fontSize: 40, padding: "6px 26px", letterSpacing: 2 }}>📖 KAMUS PERLIH</div>
+            <div style={{ padding: "6px 34px 16px", textAlign: "center" }}>
+              <div style={{ fontFamily: F_, fontSize: 120, lineHeight: 1.05, color: "#E53935" }}>{o.kata}</div>
+              <div style={{ fontFamily: F_, fontSize: 56, color: "#1A1220" }}>= {o.maksud}</div>
+            </div>
+          </div>
+        </div>); }
       if (o.jenis === "letterbox") { const k = Math.min(sp(T, o.mula, fps, 20), interpolate(T, [o.tamat - 0.25, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })); return <React.Fragment key={i}><div style={{ position: "absolute", top: 0, left: 0, width: 1080, height: 150 * k, background: "#000" }} /><div style={{ position: "absolute", bottom: 0, left: 0, width: 1080, height: 150 * k, background: "#000" }} /></React.Fragment>; }
       if (o.jenis === "berita") return <Berita key={i} o={o} T={T} fps={fps} />;
       if (o.jenis === "tajuk") return (
         <div key={i} style={{ position: "absolute", top: 230, left: 40, width: 1000, display: "flex", flexDirection: "column", alignItems: "center", gap: 4 }}>
-          {o.baris.map((t: string, j: number) => { const k = sp(T, o.masa ? o.masa[j] : o.mula + j * 0.55, fps, 9); return <div key={j} style={{ fontFamily: F_, fontWeight: W_, fontStyle: "italic", fontSize: j === 0 ? 96 : j === 1 ? 84 : 112, color: ["#FFFFFF", "#FFD23F", "#FF4D8D"][j], transform: `scale(${k}) rotate(${(j % 2 ? 2 : -2) * (1 - k)}deg)`, textAlign: "center", ...ts_(16) }}>{t}</div>; })}
+          {o.baris.map((t: string, j: number) => { const k = sp(T, o.masa ? o.masa[j] : o.mula + j * 0.55, fps, 9); return <div key={j} style={{ fontFamily: F_, fontWeight: W_, fontStyle: "italic", fontSize: o.saiz ? o.saiz[j] : j === 0 ? 96 : j === 1 ? 84 : 112, color: (o.warna || ["#FFFFFF", "#FFD23F", "#FF4D8D"])[j % (o.warna || [0, 0, 0]).length], transform: `scale(${k}) rotate(${(j % 2 ? 2 : -2) * (1 - k)}deg)`, textAlign: "center", ...ts_(16) }}>{t}</div>; })}
         </div>);
       if (o.jenis === "nota") return <div key={i} style={{ position: "absolute", top: 172, right: 40, background: "rgba(0,0,0,.55)", color: "#fff", fontFamily: F_, fontWeight: 800, fontSize: 30, padding: "6px 16px", borderRadius: 12 }}>{o.teks}</div>;
       if (o.jenis === "babak") { const k = sp(T, o.mula, fps, 14), out = interpolate(T, [o.tamat - 0.3, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-        return (<div key={i} style={{ position: "absolute", top: 700, left: 0, width: 1080, display: "flex", flexDirection: "column", alignItems: "center", opacity: out, transform: `translateX(${(1 - k) * -1080}px)` }}>
+        return (<div key={i} style={{ position: "absolute", top: o.y ?? 700, left: 0, width: 1080, display: "flex", flexDirection: "column", alignItems: "center", opacity: out, transform: `translateX(${(1 - k) * -1080}px)` }}>
           <div style={{ background: "#FFD23F", color: "#000", fontFamily: F_, fontWeight: W_, fontSize: 46, padding: "6px 30px", border: "6px solid #000" }}>{o.teks}</div>
           <div style={{ marginTop: 10, background: "#000", color: "#fff", fontFamily: F_, fontWeight: W_, fontStyle: "italic", fontSize: 70, padding: "10px 34px", transform: "skewX(-8deg)" }}>{o.sub}</div>
         </div>); }

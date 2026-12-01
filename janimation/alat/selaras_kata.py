@@ -50,11 +50,22 @@ def _logprobs(model: Path, wav: Path) -> tuple[np.ndarray, float]:
     import onnxruntime as ort
     pcm = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"],
                                        capture_output=True, check=True).stdout, np.int16).astype(np.float32) / 32768
-    x = (pcm - pcm.mean()) / (pcm.std() + 1e-7)
-    lg = ort.InferenceSession(str(model / "model.int8.onnx")).run(None, {"x": x[None]})[0][0].astype(np.float64)
-    lg -= lg.max(-1, keepdims=True)
-    lp = lg - np.log(np.exp(lg).sum(-1, keepdims=True))
-    return lp, len(pcm) / SR / lp.shape[0]
+    # Model merosot pada input panjang (>~30 s keluar hampir semua 'blank'), jadi jalankan dalam tetingkap
+    # 16 s dengan konteks 2 s di kiri/kanan dan cantum hanya bingkai teras setiap tetingkap.
+    sess = ort.InferenceSession(str(model / "model.int8.onnx"))
+    DT, CORE, CTX = 0.02, 16.0, 2.0
+    dur = len(pcm) / SR; n = int(round(dur / DT)); out = None; t0 = 0.0
+    while t0 < dur:
+        a, b = max(0.0, t0 - CTX), min(dur, t0 + CORE + CTX)
+        x = pcm[int(a * SR):int(b * SR)]; x = (x - x.mean()) / (x.std() + 1e-7)
+        lg = sess.run(None, {"x": x[None]})[0][0].astype(np.float64)
+        if out is None: out = np.zeros((n, lg.shape[1]))
+        dt = (b - a) / lg.shape[0]
+        for f in range(int(round(t0 / DT)), min(n, int(round(min(dur, t0 + CORE) / DT)))):
+            out[f] = lg[min(lg.shape[0] - 1, int((f * DT + DT / 2 - a) / dt))]
+        t0 += CORE
+    out -= out.max(-1, keepdims=True)
+    return out - np.log(np.exp(out).sum(-1, keepdims=True)), DT
 
 
 def _align(lp: np.ndarray, words: list[list[int]], space: int, blank: int = 0) -> list[tuple[int, int]]:

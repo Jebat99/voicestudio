@@ -14,15 +14,15 @@ export type Rupa = {
   corak?: "bunga" | "batik"; corakC?: string; kamera?: boolean; beg?: string; tuala?: boolean; jerami?: string;
 };
 export type Muka = {
-  eyes?: "normal" | "shock" | "half" | "closed" | "happy" | "angry" | "star" | "sad" | "swirl";
+  eyes?: "normal" | "shock" | "half" | "closed" | "happy" | "angry" | "star" | "sad" | "swirl" | "love";
   brow?: "up" | "angry" | "sad" | "flat"; mouth?: "smile" | "frown" | "flat" | "o" | "grin" | "smirk";
-  talk?: number; blush?: number; sweat?: number; tears?: number; green?: number; vein?: number; look?: [number, number];
+  talk?: number; blush?: number; sweat?: number; tears?: number; green?: number; vein?: number; look?: [number, number]; pipi?: number;
 };
-type Hand = "fist" | "open" | "point" | "thumb" | "glass" | "snap" | "beg" | "kasut";
+type Hand = "fist" | "open" | "point" | "thumb" | "glass" | "snap" | "beg" | "kasut" | "tampar" | "tiga" | "cubit";
 export type Pose = {
   sit?: number; lean?: number; head?: number; bob?: number; walk?: number;
   near?: [number, number]; far?: [number, number]; nearT?: [number, number]; farT?: [number, number];
-  nearHand?: Hand; farHand?: Hand; muscle?: number; lift?: number;
+  nearHand?: Hand; farHand?: Hand; muscle?: number; lift?: number; handC?: string; perut?: number;
 };
 
 export const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
@@ -57,30 +57,38 @@ const Limb: React.FC<{ pts: number[][]; w: number; c: string; lw: number }> = ({
   </>);
 };
 
+/** Tangan kartun: tapak + 4 jari + ibu jari, dilukis dalam bingkai tempatan (+y = arah lengan bawah). */
 const Tangan: React.FC<{ at: number[]; dir: number; kind: Hand; skin: string; lw: number }> = ({ at, dir, kind, skin, lw }) => {
-  const [x, y] = at, dx = Math.sin(dir * D2R), dy = Math.cos(dir * D2R);
-  const fist = <circle cx={x} cy={y} r={23} fill={skin} stroke={OL} strokeWidth={lw} />;
-  if (kind === "point") return (<>
-    <Limb pts={[[x, y], [x + dx * 40, y + dy * 40]]} w={13} c={skin} lw={lw} />{fist}
-  </>);
-  if (kind === "thumb") return (<>{fist}<Limb pts={[[x + 4, y - 8], [x + 6, y - 38]]} w={14} c={skin} lw={lw} />
-    <path d={`M ${x - 12} ${y - 4} h 22 M ${x - 12} ${y + 8} h 22`} stroke={OL} strokeWidth={lw * 0.7} /></>);
-  if (kind === "open") return (<>
-    {[-26, -9, 8, 25].map((o, i) => { const a = (dir + o) * D2R; return <Limb key={i} pts={[[x, y], [x + Math.sin(a) * 36, y + Math.cos(a) * 36]]} w={11} c={skin} lw={lw} />; })}
-    <ellipse cx={x} cy={y} rx={24} ry={24} fill={skin} stroke={OL} strokeWidth={lw} />
-  </>);
+  const [x, y] = at, R = dir * D2R;
+  const cap = (p: number[][], w: number, k?: number) => <Limb key={k} pts={p} w={w} c={skin} lw={lw} />;
+  const ray = (bx: number, by: number, a: number, L: number) => [[bx, by], [bx + Math.sin(a * D2R) * L, by + Math.cos(a * D2R) * L]];
+  const palm = <rect x={-23} y={-8} width={46} height={50} rx={18} fill={skin} stroke={OL} strokeWidth={lw} />;
+  const knuck = <path d="M -15 30 V 40 M -4 32 V 42 M 7 31 V 41" stroke={OL} strokeWidth={lw * 0.65} strokeLinecap="round" />;
+  const thumbFold = cap([[19, 6], [4, 26]], 13);
+  const up = [Math.sin(R), -Math.cos(R)]; // arah "atas dunia" dalam bingkai tempatan
+  const local = (g: React.ReactNode) => <g transform={`translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${(-dir).toFixed(1)})`}>{g}</g>;
+  const fist = local(<>{palm}{knuck}{thumbFold}</>);
+  if (kind === "open" || kind === "tampar") {
+    const spread = kind === "open" ? [-20, -7, 6, 18] : [-3, -1, 1, 3];
+    return local(<>{[[-16, 30], [-5.5, 36], [5.5, 35], [16, 28]].map(([bx, L], i) => cap(ray(bx, 34, spread[i], L), 11.5, i))}
+      {cap(ray(19, 10, kind === "open" ? 62 : 20, 27), 12.5)}{palm}</>);
+  }
+  if (kind === "point") return local(<>{cap([[13, 34], [14, 80]], 11.5)}{palm}{knuck}{thumbFold}</>);
+  if (kind === "tiga") return local(<>{[[-12, 34], [-1, 40], [10, 36]].map(([bx, L], i) => cap(ray(bx, 34, (i - 1) * 6, L), 11.5, i))}{palm}{cap([[19, 6], [-6, 30]], 13)}</>);
+  if (kind === "cubit") return local(<>{cap([[13, 34], [22, 58], [12, 70]], 11)}{cap([[20, 8], [28, 42], [15, 68]], 12)}{palm}{knuck}</>);
+  if (kind === "thumb") return local(<>{palm}{knuck}{cap([[16, 14], [16 + up[0] * 36, 14 + up[1] * 36]], 13.5)}</>);
+  if (kind === "snap") return local(<>{palm}{knuck}{cap([[18, 10], [26, 40]], 12.5)}{cap([[2, 34], [20, 46]], 11)}</>);
   if (kind === "beg") return (<>
-    <path d={`M ${x} ${y} V ${y + 30}`} stroke={OL} strokeWidth={8} />
-    <rect x={x - 46} y={y + 28} width={92} height={130} rx={14} fill="#E5533D" stroke={OL} strokeWidth={lw} />
-    <path d={`M ${x - 46} ${y + 70} H ${x + 46} M ${x - 46} ${y + 112} H ${x + 46}`} stroke="#B83A28" strokeWidth={6} />
-    <circle cx={x - 28} cy={y + 164} r={9} fill="#333" /><circle cx={x + 28} cy={y + 164} r={9} fill="#333" />{fist}</>);
-  if (kind === "kasut") return (<><g transform={`translate(${x - 6},${y + 26}) rotate(-20)`}>
+    <path d={`M ${x} ${y} V ${y + 40}`} stroke={OL} strokeWidth={8} />
+    <rect x={x - 46} y={y + 38} width={92} height={130} rx={14} fill="#E5533D" stroke={OL} strokeWidth={lw} />
+    <path d={`M ${x - 46} ${y + 80} H ${x + 46} M ${x - 46} ${y + 122} H ${x + 46}`} stroke="#B83A28" strokeWidth={6} />
+    <circle cx={x - 28} cy={y + 174} r={9} fill="#333" /><circle cx={x + 28} cy={y + 174} r={9} fill="#333" />{fist}</>);
+  if (kind === "kasut") return (<><g transform={`translate(${x - 6},${y + 40}) rotate(-20)`}>
     <path d="M -22 -8 Q -26 16 -12 16 L 46 16 Q 60 16 56 2 Q 50 -10 26 -12 L 10 -16 Q -20 -20 -22 -8 Z" fill="#8D6E63" stroke={OL} strokeWidth={lw} strokeLinejoin="round" /></g>{fist}</>);
-  if (kind === "snap") return (<>{fist}<Limb pts={[[x + 6, y - 10], [x + 18, y - 34]]} w={12} c={skin} lw={lw} /></>);
   if (kind === "glass") return (<>
-    <path d={`M ${x - 20} ${y - 66} L ${x + 20} ${y - 66} L ${x + 16} ${y + 16} L ${x - 16} ${y + 16} Z`} fill="#E9F4FA" fillOpacity={0.75} stroke={OL} strokeWidth={lw} />
-    <path d={`M ${x - 18} ${y - 42} L ${x + 18} ${y - 42} L ${x + 15} ${y + 13} L ${x - 15} ${y + 13} Z`} fill="#C98B4E" />
-    <path d={`M ${x - 19} ${y - 54} L ${x + 19} ${y - 54} L ${x + 18} ${y - 42} L ${x - 18} ${y - 42} Z`} fill="#F6E7CC" />
+    <path d={`M ${x - 20} ${y - 60} L ${x + 20} ${y - 60} L ${x + 16} ${y + 22} L ${x - 16} ${y + 22} Z`} fill="#E9F4FA" fillOpacity={0.75} stroke={OL} strokeWidth={lw} />
+    <path d={`M ${x - 18} ${y - 36} L ${x + 18} ${y - 36} L ${x + 15} ${y + 19} L ${x - 15} ${y + 19} Z`} fill="#C98B4E" />
+    <path d={`M ${x - 19} ${y - 48} L ${x + 19} ${y - 48} L ${x + 18} ${y - 36} L ${x - 18} ${y - 36} Z`} fill="#F6E7CC" />
     {fist}
   </>);
   return fist;
@@ -90,6 +98,7 @@ const Mata: React.FC<{ cx: number; rx: number; ry: number; kind: string; look: n
   if (kind === "closed") return <path d={`M ${cx - rx} -2 Q ${cx} ${ry * 0.5} ${cx + rx} -2`} stroke={OL} strokeWidth={lw * 1.4} fill="none" strokeLinecap="round" />;
   if (kind === "swirl") { const pts = [...Array(40)].map((_, i) => { const a = i * 0.45, r = (i / 40) * rx * 0.95; return `${(cx + Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r * ry / rx).toFixed(1)}`; });
     return <g><ellipse cx={cx} cy={0} rx={rx} ry={ry} fill="#FFFFFF" stroke={OL} strokeWidth={lw} /><path d={"M" + pts.join(" L")} stroke={OL} strokeWidth={lw * 1.1} fill="none" /></g>; }
+  if (kind === "love") return <path d={`M ${cx} ${ry * 0.55} C ${cx - rx * 1.5} ${-ry * 0.2} ${cx - rx * 0.6} ${-ry * 1.1} ${cx} ${-ry * 0.35} C ${cx + rx * 0.6} ${-ry * 1.1} ${cx + rx * 1.5} ${-ry * 0.2} ${cx} ${ry * 0.55} Z`} fill="#FF3D6E" stroke={OL} strokeWidth={lw} />;
   if (kind === "happy") return <path d={`M ${cx - rx} 8 Q ${cx} ${-ry * 0.9} ${cx + rx} 8`} stroke={OL} strokeWidth={lw * 1.5} fill="none" strokeLinecap="round" />;
   const k = kind === "shock" ? 1.18 : 1, RX = rx * k, RY = ry * k;
   const px = cx + 5 + look[0] * rx * 0.38, py = look[1] * ry * 0.3, pr = kind === "shock" ? 6 : rx * 0.42;
@@ -213,6 +222,7 @@ export const Kepala: React.FC<{ r: Rupa; face: Muka; lw: number; t: number; phas
       {face.tears ? <g opacity={clamp(face.tears)}>{[6, 64].map((x, i) => <path key={i} d={`M ${x - 9} 26 Q ${x - 14 + Math.sin(t * 20 + i) * 4} 90 ${x - 8} 170 L ${x + 8} 170 Q ${x + 12 + Math.sin(t * 20 + i) * 4} 90 ${x + 9} 26 Z`} fill="#7EC8F2" stroke={OL} strokeWidth={lw * 0.6} />)}</g> : null}
       {face.sweat ? <g opacity={clamp(face.sweat)}>{[0, 1].map((i) => { const y = -70 + ((t * 1.6 + i * 0.5) % 1) * 90;
         return <path key={i} d={`M ${-80 + i * 160} ${y - 22} Q ${-66 + i * 160} ${y} ${-80 + i * 160} ${y + 6} Q ${-94 + i * 160} ${y} ${-80 + i * 160} ${y - 22} Z`} fill="#BFE6FF" stroke={OL} strokeWidth={lw * 0.7} />; })}</g> : null}
+      {face.pipi ? <g transform="translate(-6,44) rotate(-12)" opacity={clamp(face.pipi)}><ellipse rx={36} ry={24} fill="#FF5252" opacity={0.75} />{[-18, -6, 6, 18].map((fx) => <rect key={fx} x={fx - 4} y={-30} width={8} height={30} rx={4} fill="#FF5252" opacity={0.75} />)}</g> : null}
       {face.vein ? <g transform="translate(-40,-104)" opacity={face.vein}><path d="M -16 -4 Q -4 -4 -4 -16 M 4 -16 Q 4 -4 16 -4 M 16 4 Q 4 4 4 16 M -4 16 Q -4 4 -16 4" stroke="#E53935" strokeWidth={7} fill="none" strokeLinecap="round" /></g> : null}
     </g>
   );
@@ -259,7 +269,7 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
       <Limb pts={[sh, mid]} w={52} c={shirt} lw={lw} />
       {m > 0 && <ellipse cx={bx} cy={by} rx={(16 + 26 * m) * 1.25} ry={16 + 26 * m} transform={`rotate(${90 - A.a},${bx},${by})`} fill={skin} stroke={OL} strokeWidth={lw} />}
       {r.jersey && <path d={`M ${mid[0]} ${mid[1]} L ${sh[0] + (mid[0] - sh[0]) * 0.9} ${sh[1] + (mid[1] - sh[1]) * 0.9}`} stroke={r.shirt2} strokeWidth={50} strokeLinecap="butt" opacity={0.9} />}
-      <Tangan at={[A.wr[0] + Math.sin(A.dir * D2R) * 14, A.wr[1] + Math.cos(A.dir * D2R) * 14]} dir={A.dir} kind={kind} skin={skin} lw={lw} />
+      <Tangan at={A.wr} dir={A.dir} kind={kind} skin={pose.handC ? (far ? shade(pose.handC, -0.12) : pose.handC) : skin} lw={lw} />
     </g>);
   };
   const TORSO = "M -66 14 C -74 -60 -84 -140 -82 -186 C -80 -212 -60 -222 -36 -224 L 44 -224 C 74 -222 92 -206 92 -180 C 90 -120 80 -50 72 14 Z";
@@ -286,6 +296,10 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
             <rect x={-100} y={-240} width={44} height={270} fill="#000" opacity={0.16} />
           </g>
           <path d={TORSO} fill="none" stroke={OL} strokeWidth={lw} />
+          {pose.perut ? (() => { const p = pose.perut, rx = 74 + 70 * p, ry = 64 + 56 * p, cx = 26 + 30 * p, cy = -74 + 10 * p; return (<g>
+            <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill={r.shirt} stroke={OL} strokeWidth={lw} />
+            <ellipse cx={cx - rx * 0.45} cy={cy} rx={rx * 0.5} ry={ry * 0.95} fill="#000" opacity={0.1} />
+            <ellipse cx={cx + rx * 0.35} cy={cy - ry * 0.4} rx={rx * 0.25} ry={ry * 0.18} fill="#FFFFFF" opacity={0.25} /></g>); })() : null}
           <path d="M -10 -224 Q 14 -196 40 -224" stroke={r.jersey ? r.shirt2 : shade(r.shirt, 0.18)} strokeWidth={r.jersey ? 12 : 8} fill="none" />
           <path d="M -12 -222 Q 14 -194 42 -222" stroke={OL} strokeWidth={lw} fill="none" />
           {r.beg && <path d="M 64 -214 C 70 -150 66 -90 58 -40" stroke={shade(r.beg, -0.2)} strokeWidth={16} fill="none" strokeLinecap="round" />}

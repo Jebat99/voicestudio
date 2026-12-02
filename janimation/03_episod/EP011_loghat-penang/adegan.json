@@ -1,0 +1,2323 @@
+{
+ "episod": {
+  "kod": "EP011",
+  "tajuk": "POV: Apa Jadi Kalau Kau Orang Pulau Pinang? 😂",
+  "format": "B — Apa Jadi Kalau? (sketsa POV, 2D flat)",
+  "audio": "suara/narasi.wav",
+  "audio_campuran": "suara/campuran.wav",
+  "audio_asal": "suara/narasi_asal.mp3",
+  "durasi_audio": 77.8,
+  "enjin": "remotion-2d"
+ },
+ "label": {
+  "A": {
+   "bg": "#F57C00",
+   "fg": "#FFFFFF",
+   "label": "😬 DINDA"
+  },
+  "B": {
+   "bg": "#212121",
+   "fg": "#FFD23F",
+   "label": "😡 KANDA MAN"
+  }
+ },
+ "sari_kata": [
+  {
+   "mula": 0.96,
+   "tamat": 1.36,
+   "teks": "POV:",
+   "watak": "N",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "POV:",
+     "mula": 0.96,
+     "tamat": 1.3
+    }
+   ]
+  },
+  {
+   "mula": 1.84,
+   "tamat": 3.54,
+   "teks": "Apa jadi kalau kau orang Pulau Pinang?",
+   "watak": "N",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "Apa",
+     "mula": 1.84,
+     "tamat": 2.08
+    },
+    {
+     "w": "jadi",
+     "mula": 2.08,
+     "tamat": 2.44
+    },
+    {
+     "w": "kalau",
+     "mula": 2.44,
+     "tamat": 2.7
+    },
+    {
+     "w": "kau",
+     "mula": 2.7,
+     "tamat": 2.82
+    },
+    {
+     "w": "orang",
+     "mula": 2.82,
+     "tamat": 3.0
+    },
+    {
+     "w": "Pulau",
+     "mula": 3.0,
+     "tamat": 3.18
+    },
+    {
+     "w": "Pinang?",
+     "mula": 3.18,
+     "tamat": 3.48
+    }
+   ]
+  },
+  {
+   "mula": 4.56,
+   "tamat": 6.7,
+   "teks": "Renjit skit bro renjit skit,",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Renjit",
+     "mula": 4.56,
+     "tamat": 5.06
+    },
+    {
+     "w": "skit",
+     "mula": 5.06,
+     "tamat": 5.36
+    },
+    {
+     "w": "bro",
+     "mula": 5.36,
+     "tamat": 5.76
+    },
+    {
+     "w": "renjit",
+     "mula": 5.76,
+     "tamat": 6.16
+    },
+    {
+     "w": "skit,",
+     "mula": 6.16,
+     "tamat": 6.64
+    }
+   ]
+  },
+  {
+   "mula": 7.04,
+   "tamat": 9.26,
+   "teks": "Man adik lu macam adik gue gak Man",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Man",
+     "mula": 7.04,
+     "tamat": 7.48
+    },
+    {
+     "w": "adik",
+     "mula": 7.48,
+     "tamat": 7.84
+    },
+    {
+     "w": "lu",
+     "mula": 7.84,
+     "tamat": 8.0
+    },
+    {
+     "w": "macam",
+     "mula": 8.0,
+     "tamat": 8.24
+    },
+    {
+     "w": "adik",
+     "mula": 8.24,
+     "tamat": 8.48
+    },
+    {
+     "w": "gue",
+     "mula": 8.48,
+     "tamat": 8.8
+    },
+    {
+     "w": "gak",
+     "mula": 8.8,
+     "tamat": 8.96
+    },
+    {
+     "w": "Man",
+     "mula": 8.96,
+     "tamat": 9.2
+    }
+   ]
+  },
+  {
+   "mula": 9.6,
+   "tamat": 11.66,
+   "teks": "cubit pehe kanan pehe kiri terasa.",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "cubit",
+     "mula": 9.6,
+     "tamat": 9.92
+    },
+    {
+     "w": "pehe",
+     "mula": 9.92,
+     "tamat": 10.22
+    },
+    {
+     "w": "kanan",
+     "mula": 10.22,
+     "tamat": 10.68
+    },
+    {
+     "w": "pehe",
+     "mula": 10.68,
+     "tamat": 10.92
+    },
+    {
+     "w": "kiri",
+     "mula": 10.92,
+     "tamat": 11.22
+    },
+    {
+     "w": "terasa.",
+     "mula": 11.22,
+     "tamat": 11.6
+    }
+   ]
+  },
+  {
+   "mula": 12.1,
+   "tamat": 13.16,
+   "teks": "Takpa kanda takpa",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Takpa",
+     "mula": 12.1,
+     "tamat": 12.46
+    },
+    {
+     "w": "kanda",
+     "mula": 12.46,
+     "tamat": 12.86
+    },
+    {
+     "w": "takpa",
+     "mula": 12.86,
+     "tamat": 13.1
+    }
+   ]
+  },
+  {
+   "mula": 13.54,
+   "tamat": 15.7,
+   "teks": "sekarang ni juga dinda pi belasah dia!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "sekarang",
+     "mula": 13.54,
+     "tamat": 13.96
+    },
+    {
+     "w": "ni",
+     "mula": 13.96,
+     "tamat": 14.08
+    },
+    {
+     "w": "juga",
+     "mula": 14.08,
+     "tamat": 14.5
+    },
+    {
+     "w": "dinda",
+     "mula": 14.5,
+     "tamat": 14.92
+    },
+    {
+     "w": "pi",
+     "mula": 14.92,
+     "tamat": 15.06
+    },
+    {
+     "w": "belasah",
+     "mula": 15.06,
+     "tamat": 15.58
+    },
+    {
+     "w": "dia!",
+     "mula": 15.58,
+     "tamat": 15.64
+    }
+   ]
+  },
+  {
+   "mula": 16.06,
+   "tamat": 17.38,
+   "teks": "La ni aku suruh hang pi buat apa?!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "La",
+     "mula": 16.06,
+     "tamat": 16.2
+    },
+    {
+     "w": "ni",
+     "mula": 16.2,
+     "tamat": 16.36
+    },
+    {
+     "w": "aku",
+     "mula": 16.36,
+     "tamat": 16.52
+    },
+    {
+     "w": "suruh",
+     "mula": 16.52,
+     "tamat": 16.7
+    },
+    {
+     "w": "hang",
+     "mula": 16.7,
+     "tamat": 16.84
+    },
+    {
+     "w": "pi",
+     "mula": 16.84,
+     "tamat": 16.98
+    },
+    {
+     "w": "buat",
+     "mula": 16.98,
+     "tamat": 17.14
+    },
+    {
+     "w": "apa?!",
+     "mula": 17.14,
+     "tamat": 17.32
+    }
+   ]
+  },
+  {
+   "mula": 17.88,
+   "tamat": 19.04,
+   "teks": "Pi bincang la kanda!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Pi",
+     "mula": 17.88,
+     "tamat": 18.04
+    },
+    {
+     "w": "bincang",
+     "mula": 18.04,
+     "tamat": 18.58
+    },
+    {
+     "w": "la",
+     "mula": 18.58,
+     "tamat": 18.72
+    },
+    {
+     "w": "kanda!",
+     "mula": 18.72,
+     "tamat": 18.98
+    }
+   ]
+  },
+  {
+   "mula": 19.56,
+   "tamat": 21.32,
+   "teks": "Habis hang bawok semuo ni pi buat apa?!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Habis",
+     "mula": 19.56,
+     "tamat": 19.88
+    },
+    {
+     "w": "hang",
+     "mula": 19.88,
+     "tamat": 20.08
+    },
+    {
+     "w": "bawok",
+     "mula": 20.08,
+     "tamat": 20.46
+    },
+    {
+     "w": "semuo",
+     "mula": 20.46,
+     "tamat": 20.72
+    },
+    {
+     "w": "ni",
+     "mula": 20.72,
+     "tamat": 20.84
+    },
+    {
+     "w": "pi",
+     "mula": 20.84,
+     "tamat": 20.94
+    },
+    {
+     "w": "buat",
+     "mula": 20.94,
+     "tamat": 21.1
+    },
+    {
+     "w": "apa?!",
+     "mula": 21.1,
+     "tamat": 21.26
+    }
+   ]
+  },
+  {
+   "mula": 21.82,
+   "tamat": 23.66,
+   "teks": "Hang jangan dok pandai-pandai buat hakim sendiri,",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Hang",
+     "mula": 21.82,
+     "tamat": 21.98
+    },
+    {
+     "w": "jangan",
+     "mula": 21.98,
+     "tamat": 22.18
+    },
+    {
+     "w": "dok",
+     "mula": 22.18,
+     "tamat": 22.32
+    },
+    {
+     "w": "pandai-pandai",
+     "mula": 22.32,
+     "tamat": 22.92
+    },
+    {
+     "w": "buat",
+     "mula": 22.92,
+     "tamat": 23.06
+    },
+    {
+     "w": "hakim",
+     "mula": 23.06,
+     "tamat": 23.32
+    },
+    {
+     "w": "sendiri,",
+     "mula": 23.32,
+     "tamat": 23.6
+    }
+   ]
+  },
+  {
+   "mula": 23.86,
+   "tamat": 25.36,
+   "teks": "hang paham tak?! Blahh!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "hang",
+     "mula": 23.86,
+     "tamat": 24.04
+    },
+    {
+     "w": "paham",
+     "mula": 24.04,
+     "tamat": 24.36
+    },
+    {
+     "w": "tak?!",
+     "mula": 24.36,
+     "tamat": 24.72
+    },
+    {
+     "w": "Blahh!",
+     "mula": 24.72,
+     "tamat": 25.3
+    }
+   ]
+  },
+  {
+   "mula": 25.34,
+   "tamat": 26.04,
+   "teks": "Eeh mari sat!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Eeh",
+     "mula": 25.34,
+     "tamat": 25.64
+    },
+    {
+     "w": "mari",
+     "mula": 25.64,
+     "tamat": 25.86
+    },
+    {
+     "w": "sat!",
+     "mula": 25.86,
+     "tamat": 25.98
+    }
+   ]
+  },
+  {
+   "mula": 26.3,
+   "tamat": 28.94,
+   "teks": "Hang jangan dok cakap Keyel dengan aku lain kali, paham!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Hang",
+     "mula": 26.3,
+     "tamat": 26.52
+    },
+    {
+     "w": "jangan",
+     "mula": 26.52,
+     "tamat": 26.82
+    },
+    {
+     "w": "dok",
+     "mula": 26.82,
+     "tamat": 26.96
+    },
+    {
+     "w": "cakap",
+     "mula": 26.96,
+     "tamat": 27.32
+    },
+    {
+     "w": "Keyel",
+     "mula": 27.32,
+     "tamat": 27.64
+    },
+    {
+     "w": "dengan",
+     "mula": 27.64,
+     "tamat": 27.88
+    },
+    {
+     "w": "aku",
+     "mula": 27.88,
+     "tamat": 28.1
+    },
+    {
+     "w": "lain",
+     "mula": 28.1,
+     "tamat": 28.3
+    },
+    {
+     "w": "kali,",
+     "mula": 28.3,
+     "tamat": 28.64
+    },
+    {
+     "w": "paham!",
+     "mula": 28.64,
+     "tamat": 28.88
+    }
+   ]
+  },
+  {
+   "mula": 29.28,
+   "tamat": 30.24,
+   "teks": "Mak hang beranak dekat mana?",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Mak",
+     "mula": 29.28,
+     "tamat": 29.44
+    },
+    {
+     "w": "hang",
+     "mula": 29.44,
+     "tamat": 29.58
+    },
+    {
+     "w": "beranak",
+     "mula": 29.58,
+     "tamat": 29.86
+    },
+    {
+     "w": "dekat",
+     "mula": 29.86,
+     "tamat": 30.04
+    },
+    {
+     "w": "mana?",
+     "mula": 30.04,
+     "tamat": 30.18
+    }
+   ]
+  },
+  {
+   "mula": 30.58,
+   "tamat": 31.32,
+   "teks": "Nibong Tebel.",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Nibong",
+     "mula": 30.58,
+     "tamat": 30.96
+    },
+    {
+     "w": "Tebel.",
+     "mula": 30.96,
+     "tamat": 31.26
+    }
+   ]
+  },
+  {
+   "mula": 31.6,
+   "tamat": 32.0,
+   "teks": "KAT MANA?!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "KAT",
+     "mula": 31.6,
+     "tamat": 31.74
+    },
+    {
+     "w": "MANA?!",
+     "mula": 31.74,
+     "tamat": 31.94
+    }
+   ]
+  },
+  {
+   "mula": 32.32,
+   "tamat": 33.4,
+   "teks": "NIBONG TEBEL!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "NIBONG",
+     "mula": 32.32,
+     "tamat": 32.86
+    },
+    {
+     "w": "TEBEL!",
+     "mula": 32.86,
+     "tamat": 33.34
+    }
+   ]
+  },
+  {
+   "mula": 34.48,
+   "tamat": 36.3,
+   "teks": "Hari ni aku dah kena nasi kandaq,",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Hari",
+     "mula": 34.48,
+     "tamat": 34.82
+    },
+    {
+     "w": "ni",
+     "mula": 34.82,
+     "tamat": 35.04
+    },
+    {
+     "w": "aku",
+     "mula": 35.04,
+     "tamat": 35.22
+    },
+    {
+     "w": "dah",
+     "mula": 35.22,
+     "tamat": 35.38
+    },
+    {
+     "w": "kena",
+     "mula": 35.38,
+     "tamat": 35.72
+    },
+    {
+     "w": "nasi",
+     "mula": 35.72,
+     "tamat": 35.98
+    },
+    {
+     "w": "kandaq,",
+     "mula": 35.98,
+     "tamat": 36.24
+    }
+   ]
+  },
+  {
+   "mula": 36.62,
+   "tamat": 37.86,
+   "teks": "aku bukan takat kena sekali.",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "aku",
+     "mula": 36.62,
+     "tamat": 36.82
+    },
+    {
+     "w": "bukan",
+     "mula": 36.82,
+     "tamat": 37.06
+    },
+    {
+     "w": "takat",
+     "mula": 37.06,
+     "tamat": 37.3
+    },
+    {
+     "w": "kena",
+     "mula": 37.3,
+     "tamat": 37.54
+    },
+    {
+     "w": "sekali.",
+     "mula": 37.54,
+     "tamat": 37.8
+    }
+   ]
+  },
+  {
+   "mula": 38.3,
+   "tamat": 41.7,
+   "teks": "Aku kena 3 kali pagi tengahhari sampai malam,",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Aku",
+     "mula": 38.3,
+     "tamat": 38.54
+    },
+    {
+     "w": "kena",
+     "mula": 38.54,
+     "tamat": 38.86
+    },
+    {
+     "w": "3",
+     "mula": 38.86,
+     "tamat": 39.32
+    },
+    {
+     "w": "kali",
+     "mula": 39.32,
+     "tamat": 39.82
+    },
+    {
+     "w": "pagi",
+     "mula": 39.82,
+     "tamat": 40.28
+    },
+    {
+     "w": "tengahhari",
+     "mula": 40.28,
+     "tamat": 40.88
+    },
+    {
+     "w": "sampai",
+     "mula": 40.88,
+     "tamat": 41.36
+    },
+    {
+     "w": "malam,",
+     "mula": 41.36,
+     "tamat": 41.64
+    }
+   ]
+  },
+  {
+   "mula": 42.0,
+   "tamat": 43.72,
+   "teks": "gila perut penuh dengan kari.",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "gila",
+     "mula": 42.0,
+     "tamat": 42.5
+    },
+    {
+     "w": "perut",
+     "mula": 42.5,
+     "tamat": 42.78
+    },
+    {
+     "w": "penuh",
+     "mula": 42.78,
+     "tamat": 43.2
+    },
+    {
+     "w": "dengan",
+     "mula": 43.2,
+     "tamat": 43.44
+    },
+    {
+     "w": "kari.",
+     "mula": 43.44,
+     "tamat": 43.66
+    }
+   ]
+  },
+  {
+   "mula": 44.02,
+   "tamat": 45.56,
+   "teks": "Memang suntiiiiik!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Memang",
+     "mula": 44.02,
+     "tamat": 44.36
+    },
+    {
+     "w": "suntiiiiik!",
+     "mula": 44.36,
+     "tamat": 45.5
+    }
+   ]
+  },
+  {
+   "mula": 46.66,
+   "tamat": 47.7,
+   "teks": "Hang tengok tangan aku ni…",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Hang",
+     "mula": 46.66,
+     "tamat": 46.84
+    },
+    {
+     "w": "tengok",
+     "mula": 46.84,
+     "tamat": 47.1
+    },
+    {
+     "w": "tangan",
+     "mula": 47.1,
+     "tamat": 47.36
+    },
+    {
+     "w": "aku",
+     "mula": 47.36,
+     "tamat": 47.58
+    },
+    {
+     "w": "ni…",
+     "mula": 47.58,
+     "tamat": 47.64
+    }
+   ]
+  },
+  {
+   "mula": 47.98,
+   "tamat": 48.92,
+   "teks": "kuning oooo!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "kuning",
+     "mula": 47.98,
+     "tamat": 48.6
+    },
+    {
+     "w": "oooo!",
+     "mula": 48.6,
+     "tamat": 48.86
+    }
+   ]
+  },
+  {
+   "mula": 49.18,
+   "tamat": 50.58,
+   "teks": "Syuntiiiiik nasi kandaq!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Syuntiiiiik",
+     "mula": 49.18,
+     "tamat": 50.0
+    },
+    {
+     "w": "nasi",
+     "mula": 50.0,
+     "tamat": 50.24
+    },
+    {
+     "w": "kandaq!",
+     "mula": 50.24,
+     "tamat": 50.52
+    }
+   ]
+  },
+  {
+   "mula": 50.86,
+   "tamat": 51.56,
+   "teks": "Awat hang ni?",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Awat",
+     "mula": 50.86,
+     "tamat": 51.26
+    },
+    {
+     "w": "hang",
+     "mula": 51.26,
+     "tamat": 51.44
+    },
+    {
+     "w": "ni?",
+     "mula": 51.44,
+     "tamat": 51.5
+    }
+   ]
+  },
+  {
+   "mula": 51.92,
+   "tamat": 53.22,
+   "teks": "Tangan hang awat kuning macam tu?!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Tangan",
+     "mula": 51.92,
+     "tamat": 52.18
+    },
+    {
+     "w": "hang",
+     "mula": 52.18,
+     "tamat": 52.34
+    },
+    {
+     "w": "awat",
+     "mula": 52.34,
+     "tamat": 52.54
+    },
+    {
+     "w": "kuning",
+     "mula": 52.54,
+     "tamat": 52.84
+    },
+    {
+     "w": "macam",
+     "mula": 52.84,
+     "tamat": 53.08
+    },
+    {
+     "w": "tu?!",
+     "mula": 53.08,
+     "tamat": 53.16
+    }
+   ]
+  },
+  {
+   "mula": 53.58,
+   "tamat": 56.82,
+   "teks": "Ni semua pasai nasi kandaq la! Kari dia padu sungguh!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Ni",
+     "mula": 53.58,
+     "tamat": 53.74
+    },
+    {
+     "w": "semua",
+     "mula": 53.74,
+     "tamat": 54.0
+    },
+    {
+     "w": "pasai",
+     "mula": 54.0,
+     "tamat": 54.24
+    },
+    {
+     "w": "nasi",
+     "mula": 54.24,
+     "tamat": 54.46
+    },
+    {
+     "w": "kandaq",
+     "mula": 54.46,
+     "tamat": 54.9
+    },
+    {
+     "w": "la!",
+     "mula": 54.9,
+     "tamat": 54.98
+    },
+    {
+     "w": "Kari",
+     "mula": 55.36,
+     "tamat": 55.7
+    },
+    {
+     "w": "dia",
+     "mula": 55.7,
+     "tamat": 55.92
+    },
+    {
+     "w": "padu",
+     "mula": 55.92,
+     "tamat": 56.38
+    },
+    {
+     "w": "sungguh!",
+     "mula": 56.38,
+     "tamat": 56.76
+    }
+   ]
+  },
+  {
+   "mula": 57.12,
+   "tamat": 59.84,
+   "teks": "Hang ni kalau nampak nasi kandaq, terus lupa dunia!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Hang",
+     "mula": 57.12,
+     "tamat": 57.42
+    },
+    {
+     "w": "ni",
+     "mula": 57.42,
+     "tamat": 57.58
+    },
+    {
+     "w": "kalau",
+     "mula": 57.58,
+     "tamat": 57.8
+    },
+    {
+     "w": "nampak",
+     "mula": 57.8,
+     "tamat": 58.2
+    },
+    {
+     "w": "nasi",
+     "mula": 58.2,
+     "tamat": 58.42
+    },
+    {
+     "w": "kandaq,",
+     "mula": 58.42,
+     "tamat": 58.86
+    },
+    {
+     "w": "terus",
+     "mula": 58.86,
+     "tamat": 59.32
+    },
+    {
+     "w": "lupa",
+     "mula": 59.32,
+     "tamat": 59.56
+    },
+    {
+     "w": "dunia!",
+     "mula": 59.56,
+     "tamat": 59.78
+    }
+   ]
+  },
+  {
+   "mula": 60.18,
+   "tamat": 62.48,
+   "teks": "Perut dah macam tong minyak pun masih nak tambah!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Perut",
+     "mula": 60.18,
+     "tamat": 60.46
+    },
+    {
+     "w": "dah",
+     "mula": 60.46,
+     "tamat": 60.58
+    },
+    {
+     "w": "macam",
+     "mula": 60.58,
+     "tamat": 60.84
+    },
+    {
+     "w": "tong",
+     "mula": 60.84,
+     "tamat": 61.02
+    },
+    {
+     "w": "minyak",
+     "mula": 61.02,
+     "tamat": 61.42
+    },
+    {
+     "w": "pun",
+     "mula": 61.42,
+     "tamat": 61.6
+    },
+    {
+     "w": "masih",
+     "mula": 61.6,
+     "tamat": 62.0
+    },
+    {
+     "w": "nak",
+     "mula": 62.0,
+     "tamat": 62.12
+    },
+    {
+     "w": "tambah!",
+     "mula": 62.12,
+     "tamat": 62.42
+    }
+   ]
+  },
+  {
+   "mula": 62.72,
+   "tamat": 66.34,
+   "teks": "Takpa Man, selagi ada kuah kari, selagi tu aku hidup!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Takpa",
+     "mula": 62.72,
+     "tamat": 63.18
+    },
+    {
+     "w": "Man,",
+     "mula": 63.18,
+     "tamat": 63.78
+    },
+    {
+     "w": "selagi",
+     "mula": 63.78,
+     "tamat": 64.14
+    },
+    {
+     "w": "ada",
+     "mula": 64.14,
+     "tamat": 64.34
+    },
+    {
+     "w": "kuah",
+     "mula": 64.34,
+     "tamat": 64.56
+    },
+    {
+     "w": "kari,",
+     "mula": 64.56,
+     "tamat": 65.14
+    },
+    {
+     "w": "selagi",
+     "mula": 65.14,
+     "tamat": 65.58
+    },
+    {
+     "w": "tu",
+     "mula": 65.58,
+     "tamat": 65.84
+    },
+    {
+     "w": "aku",
+     "mula": 65.84,
+     "tamat": 66.04
+    },
+    {
+     "w": "hidup!",
+     "mula": 66.04,
+     "tamat": 66.28
+    }
+   ]
+  },
+  {
+   "mula": 67.14,
+   "tamat": 68.6,
+   "teks": "Hang ni bukan orang Penang dah…",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Hang",
+     "mula": 67.14,
+     "tamat": 67.34
+    },
+    {
+     "w": "ni",
+     "mula": 67.34,
+     "tamat": 67.48
+    },
+    {
+     "w": "bukan",
+     "mula": 67.48,
+     "tamat": 67.72
+    },
+    {
+     "w": "orang",
+     "mula": 67.72,
+     "tamat": 67.92
+    },
+    {
+     "w": "Penang",
+     "mula": 67.92,
+     "tamat": 68.36
+    },
+    {
+     "w": "dah…",
+     "mula": 68.36,
+     "tamat": 68.54
+    }
+   ]
+  },
+  {
+   "mula": 68.88,
+   "tamat": 70.34,
+   "teks": "hang ni nasi kandaq berjalan!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "hang",
+     "mula": 68.88,
+     "tamat": 69.08
+    },
+    {
+     "w": "ni",
+     "mula": 69.08,
+     "tamat": 69.22
+    },
+    {
+     "w": "nasi",
+     "mula": 69.22,
+     "tamat": 69.46
+    },
+    {
+     "w": "kandaq",
+     "mula": 69.46,
+     "tamat": 69.76
+    },
+    {
+     "w": "berjalan!",
+     "mula": 69.76,
+     "tamat": 70.28
+    }
+   ]
+  },
+  {
+   "mula": 70.76,
+   "tamat": 72.08,
+   "teks": "Inilah orang Pulau Pinang!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Inilah",
+     "mula": 70.76,
+     "tamat": 71.24
+    },
+    {
+     "w": "orang",
+     "mula": 71.24,
+     "tamat": 71.44
+    },
+    {
+     "w": "Pulau",
+     "mula": 71.44,
+     "tamat": 71.66
+    },
+    {
+     "w": "Pinang!",
+     "mula": 71.66,
+     "tamat": 72.02
+    }
+   ]
+  },
+  {
+   "mula": 72.36,
+   "tamat": 75.14,
+   "teks": "Kalau dah jumpa nasi kandaq, memang susah nak berhenti!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Kalau",
+     "mula": 72.36,
+     "tamat": 72.6
+    },
+    {
+     "w": "dah",
+     "mula": 72.6,
+     "tamat": 72.76
+    },
+    {
+     "w": "jumpa",
+     "mula": 72.76,
+     "tamat": 73.16
+    },
+    {
+     "w": "nasi",
+     "mula": 73.16,
+     "tamat": 73.4
+    },
+    {
+     "w": "kandaq,",
+     "mula": 73.4,
+     "tamat": 73.86
+    },
+    {
+     "w": "memang",
+     "mula": 73.86,
+     "tamat": 74.34
+    },
+    {
+     "w": "susah",
+     "mula": 74.34,
+     "tamat": 74.64
+    },
+    {
+     "w": "nak",
+     "mula": 74.64,
+     "tamat": 74.76
+    },
+    {
+     "w": "berhenti!",
+     "mula": 74.76,
+     "tamat": 75.08
+    }
+   ]
+  },
+  {
+   "mula": 75.48,
+   "tamat": 77.04,
+   "teks": "ORANG PENANG, HANGPA SETUJU TAK?! 😂",
+   "watak": "A+B",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "ORANG",
+     "mula": 75.48,
+     "tamat": 75.68
+    },
+    {
+     "w": "PENANG,",
+     "mula": 75.68,
+     "tamat": 76.2
+    },
+    {
+     "w": "HANGPA",
+     "mula": 76.2,
+     "tamat": 76.44
+    },
+    {
+     "w": "SETUJU",
+     "mula": 76.44,
+     "tamat": 76.84
+    },
+    {
+     "w": "TAK?!",
+     "mula": 76.84,
+     "tamat": 76.98
+    },
+    {
+     "w": "😂",
+     "mula": 76.98,
+     "tamat": 76.98
+    }
+   ]
+  }
+ ],
+ "cakap": [
+  {
+   "watak": "A",
+   "mula": 4.56,
+   "tamat": 15.7
+  },
+  {
+   "watak": "B",
+   "mula": 16.06,
+   "tamat": 17.38
+  },
+  {
+   "watak": "A",
+   "mula": 17.88,
+   "tamat": 19.04
+  },
+  {
+   "watak": "B",
+   "mula": 19.56,
+   "tamat": 21.32
+  },
+  {
+   "watak": "B",
+   "mula": 21.82,
+   "tamat": 30.24
+  },
+  {
+   "watak": "A",
+   "mula": 30.58,
+   "tamat": 31.32
+  },
+  {
+   "watak": "B",
+   "mula": 31.6,
+   "tamat": 32.0
+  },
+  {
+   "watak": "A",
+   "mula": 32.32,
+   "tamat": 33.4
+  },
+  {
+   "watak": "A",
+   "mula": 34.48,
+   "tamat": 45.56
+  },
+  {
+   "watak": "A",
+   "mula": 46.66,
+   "tamat": 50.58
+  },
+  {
+   "watak": "B",
+   "mula": 50.86,
+   "tamat": 53.22
+  },
+  {
+   "watak": "A",
+   "mula": 53.58,
+   "tamat": 56.82
+  },
+  {
+   "watak": "B",
+   "mula": 57.12,
+   "tamat": 62.48
+  },
+  {
+   "watak": "A",
+   "mula": 62.72,
+   "tamat": 66.34
+  },
+  {
+   "watak": "B",
+   "mula": 67.14,
+   "tamat": 70.34
+  },
+  {
+   "watak": "A",
+   "mula": 75.48,
+   "tamat": 77.04
+  },
+  {
+   "watak": "B",
+   "mula": 75.48,
+   "tamat": 77.04
+  }
+ ],
+ "overlay": [
+  {
+   "jenis": "tajuk",
+   "mula": 0.0,
+   "tamat": 4.41,
+   "baris": [
+    "POV:",
+    "APA JADI KALAU KAU",
+    "ORANG PULAU PINANG? 😂"
+   ],
+   "masa": [
+    0.91,
+    1.79,
+    2.77
+   ],
+   "saiz": [
+    104,
+    80,
+    100
+   ],
+   "warna": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFD23F"
+   ]
+  },
+  {
+   "jenis": "kamus",
+   "kepala": "📖 KAMUS PENANG",
+   "kata": "PEHE",
+   "maksud": "paha 🦵",
+   "mula": 9.89,
+   "tamat": 11.62,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kepala": "📖 KAMUS PENANG",
+   "kata": "LA NI",
+   "maksud": "sekarang ⏰",
+   "mula": 16.58,
+   "tamat": 17.71,
+   "y": 230,
+   "rot": -3
+  },
+  {
+   "jenis": "kamus",
+   "kepala": "📖 KAMUS PENANG",
+   "kata": "MARI SAT",
+   "maksud": "mai sini kejap ✋",
+   "mula": 25.61,
+   "tamat": 26.13,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kepala": "📖 KAMUS PENANG",
+   "kata": "KEYEL",
+   "maksud": "gaya cakap KL 🏙️",
+   "mula": 27.29,
+   "tamat": 29.02,
+   "y": 230,
+   "rot": -3
+  },
+  {
+   "jenis": "kamus",
+   "kepala": "📖 KAMUS PENANG",
+   "kata": "KENA",
+   "maksud": "makan 🍛",
+   "mula": 35.8,
+   "tamat": 37.53,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kepala": "📖 KAMUS PENANG",
+   "kata": "AWAT",
+   "maksud": "kenapa ❓",
+   "mula": 52.31,
+   "tamat": 53.41,
+   "y": 230,
+   "rot": -3
+  },
+  {
+   "jenis": "kamus",
+   "kepala": "📖 KAMUS PENANG",
+   "kata": "PASAI",
+   "maksud": "sebab ☝️",
+   "mula": 53.97,
+   "tamat": 55.7,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 2",
+   "sub": "KENA NASI KANDAq TIGA KALI! 🍛",
+   "mula": 34.33,
+   "tamat": 35.78,
+   "y": 330
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 3",
+   "sub": "NASI KANDAq TAK BOLEH DILUPAKAN!",
+   "mula": 50.71,
+   "tamat": 52.16,
+   "y": 330
+  },
+  {
+   "jenis": "pop",
+   "mula": 39.79,
+   "tamat": 40.26,
+   "teks": "☀️ PAGI",
+   "x": 540,
+   "y": 420,
+   "warna": "#FFD23F",
+   "rot": -5
+  },
+  {
+   "jenis": "pop",
+   "mula": 40.25,
+   "tamat": 41.34,
+   "teks": "🌤️ TENGAH HARI",
+   "x": 540,
+   "y": 420,
+   "warna": "#FF9800",
+   "rot": 4
+  },
+  {
+   "jenis": "pop",
+   "mula": 41.33,
+   "tamat": 41.83,
+   "teks": "🌙 MALAM",
+   "x": 540,
+   "y": 420,
+   "warna": "#90CAF9",
+   "rot": -3
+  },
+  {
+   "jenis": "besar",
+   "mula": 70.71,
+   "tamat": 75.33,
+   "baris": [
+    "PENANG TAK BOLEH",
+    "DIPISAHKAN DENGAN",
+    "NASI KANDAq! 🍛"
+   ]
+  },
+  {
+   "jenis": "besar",
+   "mula": 75.43,
+   "tamat": 77.14,
+   "baris": [
+    "ORANG PENANG,",
+    "HANGPA SETUJU TAK?! 😂"
+   ]
+  },
+  {
+   "jenis": "akhir",
+   "mula": 77.14,
+   "tamat": 78.04,
+   "baris": [
+    "NEGERI NEXT?",
+    "KOMEN KAT BAWAH 👇"
+   ],
+   "nota": "Gurauan mesra. Pistol prop kartun, tampar slapstick. Tiada niat menghina mana-mana pihak.",
+   "latar": true
+  }
+ ],
+ "scene": [
+  {
+   "id": "SH01",
+   "tajuk": "Tajuk POV",
+   "mula": 0.0,
+   "tamat": 4.41,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Kopitiam klasik: meja marmar, dinding jubin hijau, kipas siling berpusing",
+   "gerakan": "Dinda mengeluh, Kanda silang tangan",
+   "ekspresi": "Sedih / garang",
+   "dialog": "N: POV: / N: Apa jadi kalau kau orang Pulau Pinang?",
+   "sudut": "Lebar",
+   "gerak_kamera": "Tolak masuk perlahan",
+   "teknik": "2D flat, Paralaks",
+   "sfx": "whoosh",
+   "sari_kata": "—",
+   "cap_suara": "0.96–3.54 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH02",
+   "tajuk": "Renjit skit",
+   "mula": 4.41,
+   "tamat": 6.89,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Dinda mengadu",
+   "gerakan": "Tangan cubit 'sikit'",
+   "ekspresi": "Sedih, merayu",
+   "dialog": "A: Renjit skit bro renjit skit,",
+   "sudut": "Dekat Dinda",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Tangan berjari",
+   "sfx": "-",
+   "sari_kata": "Renjit skit bro renjit skit,",
+   "cap_suara": "4.56–6.70 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH03",
+   "tajuk": "Adik lu adik gue",
+   "mula": 6.89,
+   "tamat": 9.45,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Dua orang di meja",
+   "gerakan": "Dinda bertangan terbuka",
+   "ekspresi": "Merayu / sinis",
+   "dialog": "A: Man adik lu macam adik gue gak Man",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "-",
+   "sari_kata": "Man adik lu macam adik gue gak Man",
+   "cap_suara": "7.04–9.26 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH04",
+   "tajuk": "Cubit pehe",
+   "mula": 9.45,
+   "tamat": 11.95,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Cubit paha kanan, kiri",
+   "gerakan": "Tangan cubit paha",
+   "ekspresi": "Sakit, air mata",
+   "dialog": "A: cubit pehe kanan pehe kiri terasa.",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Percikan sakit",
+   "sfx": "pop",
+   "sari_kata": "cubit pehe kanan pehe kiri terasa.",
+   "cap_suara": "9.60–11.66 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH05",
+   "tajuk": "Dinda pi belasah",
+   "mula": 11.95,
+   "tamat": 14.94,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Dinda bangun bersemangat",
+   "gerakan": "Bangun, tunjuk otot",
+   "ekspresi": "Marah bersemangat",
+   "dialog": "A: Takpa kanda takpa / A: sekarang ni juga dinda pi belasah dia!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Otot",
+   "sfx": "braam",
+   "sari_kata": "Takpa kanda takpa sekarang ni juga dinda pi belasah dia!",
+   "cap_suara": "12.10–15.70 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH06",
+   "tajuk": "Dua pistol DUM!",
+   "mula": 14.94,
+   "tamat": 15.95,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Sisipan meja: dua pistol prop jatuh atas meja marmar",
+   "gerakan": "-",
+   "ekspresi": "-",
+   "dialog": "(tiada dialog)",
+   "sudut": "Sangat dekat meja",
+   "gerak_kamera": "Hentakan setiap DUM",
+   "teknik": "2D flat, Bingkai hentakan",
+   "sfx": "DUM x2",
+   "sari_kata": "—",
+   "cap_suara": "—",
+   "nota_sunting": "Pistol ialah prop kartun (hujung oren), tidak digunakan; tampar gaya slapstick tanpa kecederaan.",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH07",
+   "tajuk": "Tampar 1",
+   "mula": 15.95,
+   "tamat": 17.73,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Kanda bangun dan tampar (slapstick)",
+   "gerakan": "Hayun tangan terbuka",
+   "ekspresi": "Bengis / terkejut",
+   "dialog": "B: La ni aku suruh hang pi buat apa?!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Gegar pada tampar",
+   "teknik": "2D flat, PAK!, bintang",
+   "sfx": "tampar",
+   "sari_kata": "La ni aku suruh hang pi buat apa?!",
+   "cap_suara": "16.06–17.38 s",
+   "nota_sunting": "Pistol ialah prop kartun (hujung oren), tidak digunakan; tampar gaya slapstick tanpa kecederaan.",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH08",
+   "tajuk": "Pi bincang la kanda",
+   "mula": 17.73,
+   "tamat": 19.41,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Pipi merah bekas tangan",
+   "gerakan": "Usap pipi",
+   "ekspresi": "Sedih, air mata",
+   "dialog": "A: Pi bincang la kanda!",
+   "sudut": "Dekat Dinda",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "-",
+   "sari_kata": "Pi bincang la kanda!",
+   "cap_suara": "17.88–19.04 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH09",
+   "tajuk": "Bawok semuo ni",
+   "mula": 19.41,
+   "tamat": 21.67,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Kanda tunjuk pistol atas meja",
+   "gerakan": "Tunjuk ke bawah",
+   "ekspresi": "Marah, urat",
+   "dialog": "B: Habis hang bawok semuo ni pi buat apa?!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "-",
+   "sari_kata": "Habis hang bawok semuo ni pi buat apa?!",
+   "cap_suara": "19.56–21.32 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH10",
+   "tajuk": "Hakim sendiri",
+   "mula": 21.67,
+   "tamat": 24.6,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "KANDA-MAN"
+   ],
+   "visual": "Kanda membebel",
+   "gerakan": "Goyang jari",
+   "ekspresi": "Marah",
+   "dialog": "B: Hang jangan dok pandai-pandai buat hakim sendiri, / B: hang paham tak?! Blahh!",
+   "sudut": "Dekat Kanda",
+   "gerak_kamera": "Gegar kecil",
+   "teknik": "2D flat, Ton merah berdenyut",
+   "sfx": "-",
+   "sari_kata": "Hang jangan dok pandai-pandai buat hakim sendiri, hang paham tak?! Blahh!",
+   "cap_suara": "21.82–25.36 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH11",
+   "tajuk": "Blahh! / Mari sat",
+   "mula": 24.6,
+   "tamat": 26.15,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Dinda beredar, kemudian berpatah balik",
+   "gerakan": "Jalan pergi, pusing, jalan balik",
+   "ekspresi": "Sedih → takut",
+   "dialog": "B: Eeh mari sat!",
+   "sudut": "Lebar",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Kitaran jalan",
+   "sfx": "record scratch",
+   "sari_kata": "Eeh mari sat!",
+   "cap_suara": "25.34–26.04 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH12",
+   "tajuk": "Tampar 2 / Keyel",
+   "mula": 26.15,
+   "tamat": 29.13,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Tampar kali kedua, Dinda pening",
+   "gerakan": "Hayun tangan",
+   "ekspresi": "Pening",
+   "dialog": "B: Hang jangan dok cakap Keyel dengan aku lain kali, paham!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Gegar",
+   "teknik": "2D flat, PAK!, bintang berpusing",
+   "sfx": "tampar",
+   "sari_kata": "Hang jangan dok cakap Keyel dengan aku lain kali, paham!",
+   "cap_suara": "26.30–28.94 s",
+   "nota_sunting": "Pistol ialah prop kartun (hujung oren), tidak digunakan; tampar gaya slapstick tanpa kecederaan.",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH13",
+   "tajuk": "Mak hang beranak mana",
+   "mula": 29.13,
+   "tamat": 30.43,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Kanda membongkok dekat muka Dinda",
+   "gerakan": "Condong ke depan",
+   "ekspresi": "Mengancam / takut",
+   "dialog": "B: Mak hang beranak dekat mana?",
+   "sudut": "Dua muka dekat",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "-",
+   "sari_kata": "Mak hang beranak dekat mana?",
+   "cap_suara": "29.28–30.24 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH14",
+   "tajuk": "Nibong Tebel",
+   "mula": 30.43,
+   "tamat": 31.45,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Suara kecil",
+   "gerakan": "Kaku",
+   "ekspresi": "Takut, peluh",
+   "dialog": "A: Nibong Tebel.",
+   "sudut": "Dekat Dinda",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "-",
+   "sari_kata": "Nibong Tebel.",
+   "cap_suara": "30.58–31.32 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH15",
+   "tajuk": "KAT MANA?! / NIBONG TEBEL!",
+   "mula": 31.45,
+   "tamat": 34.33,
+   "babak": "B1 · Jangan Dok Pandai Buat Hal",
+   "lokasi": "LOK-KOPITIAM-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Garis laju merah → oren",
+   "gerakan": "Jerit",
+   "ekspresi": "Bengis / terkejut",
+   "dialog": "B: KAT MANA?! / A: NIBONG TEBEL!",
+   "sudut": "Sangat dekat",
+   "gerak_kamera": "Zum mengejut",
+   "teknik": "2D flat, Garis laju",
+   "sfx": "record scratch",
+   "sari_kata": "KAT MANA?! NIBONG TEBEL!",
+   "cap_suara": "31.60–33.40 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH16",
+   "tajuk": "Kena nasi kandaq",
+   "mula": 34.33,
+   "tamat": 38.15,
+   "babak": "B2 · Kena Nasi Kandaq 3 Kali",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Kedai nasi kandar, kaunter kari",
+   "gerakan": "Jalan bawa pinggan",
+   "ekspresi": "Gembira",
+   "dialog": "A: Hari ni aku dah kena nasi kandaq, / A: aku bukan takat kena sekali.",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Kitaran jalan",
+   "sfx": "whoosh",
+   "sari_kata": "Hari ni aku dah kena nasi kandaq, aku bukan takat kena sekali.",
+   "cap_suara": "34.48–37.86 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH17",
+   "tajuk": "3 kali: pagi, tengahhari, malam",
+   "mula": 38.15,
+   "tamat": 41.85,
+   "babak": "B2 · Kena Nasi Kandaq 3 Kali",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Tingkap bertukar pagi → tengah hari → malam, pinggan makin besar",
+   "gerakan": "Tunjuk 3 jari, suap",
+   "ekspresi": "Gembira",
+   "dialog": "A: Aku kena 3 kali pagi tengahhari sampai malam,",
+   "sudut": "Dekat → sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Tangan 3 jari, peralihan masa",
+   "sfx": "pop",
+   "sari_kata": "Aku kena 3 kali pagi tengahhari sampai malam,",
+   "cap_suara": "38.30–41.70 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH18",
+   "tajuk": "Perut penuh kari",
+   "mula": 41.85,
+   "tamat": 43.87,
+   "babak": "B2 · Kena Nasi Kandaq 3 Kali",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Sisipan pinggan, kuah banjir melimpah",
+   "gerakan": "-",
+   "ekspresi": "-",
+   "dialog": "A: gila perut penuh dengan kari.",
+   "sudut": "Sangat dekat",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Kuah mengalir",
+   "sfx": "slide",
+   "sari_kata": "gila perut penuh dengan kari.",
+   "cap_suara": "42.00–43.72 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH19",
+   "tajuk": "Memang suntiiik!",
+   "mula": 43.87,
+   "tamat": 46.51,
+   "babak": "B2 · Kena Nasi Kandaq 3 Kali",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Bersandar kenyang",
+   "gerakan": "Usap perut",
+   "ekspresi": "Puas",
+   "dialog": "A: Memang suntiiiiik!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Perut besar",
+   "sfx": "ting",
+   "sari_kata": "Memang suntiiiiik!",
+   "cap_suara": "44.02–45.56 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH20",
+   "tajuk": "Tangan kuning",
+   "mula": 46.51,
+   "tamat": 50.71,
+   "babak": "B2 · Kena Nasi Kandaq 3 Kali",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Tangan kuning bercahaya, latar sinaran emas",
+   "gerakan": "Angkat tangan seperti trofi",
+   "ekspresi": "Bangga, mata bintang",
+   "dialog": "A: Hang tengok tangan aku ni… / A: kuning oooo! / A: Syuntiiiiik nasi kandaq!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Cahaya dramatik",
+   "sfx": "glissando",
+   "sari_kata": "Hang tengok tangan aku ni… kuning oooo! Syuntiiiiik nasi kandaq!",
+   "cap_suara": "46.66–50.58 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH21",
+   "tajuk": "Awat tangan kuning?",
+   "mula": 50.71,
+   "tamat": 53.43,
+   "babak": "B3 · Nasi Kandaq Tak Boleh Dilupakan",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Kanda masuk terkejut",
+   "gerakan": "Tunjuk tangan",
+   "ekspresi": "Terkejut",
+   "dialog": "B: Awat hang ni? / B: Tangan hang awat kuning macam tu?!",
+   "sudut": "Lebar",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "whoosh",
+   "sari_kata": "Awat hang ni? Tangan hang awat kuning macam tu?!",
+   "cap_suara": "50.86–53.22 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH22",
+   "tajuk": "Pasai nasi kandaq",
+   "mula": 53.43,
+   "tamat": 56.97,
+   "babak": "B3 · Nasi Kandaq Tak Boleh Dilupakan",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Bangga dengan pinggan",
+   "gerakan": "Pegang pinggan, ibu jari",
+   "ekspresi": "Bangga",
+   "dialog": "A: Ni semua pasai nasi kandaq la! Kari dia padu sungguh!",
+   "sudut": "Dekat Dinda",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "-",
+   "sari_kata": "Ni semua pasai nasi kandaq la! Kari dia padu sungguh!",
+   "cap_suara": "53.58–56.82 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH23",
+   "tajuk": "Lupa dunia",
+   "mula": 56.97,
+   "tamat": 60.03,
+   "babak": "B3 · Nasi Kandaq Tak Boleh Dilupakan",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Mata hati pada pinggan",
+   "gerakan": "Tunjuk",
+   "ekspresi": "Angau",
+   "dialog": "B: Hang ni kalau nampak nasi kandaq, terus lupa dunia!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Hati terapung",
+   "sfx": "-",
+   "sari_kata": "Hang ni kalau nampak nasi kandaq, terus lupa dunia!",
+   "cap_suara": "57.12–59.84 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH24",
+   "tajuk": "Tong minyak",
+   "mula": 60.03,
+   "tamat": 62.57,
+   "babak": "B3 · Nasi Kandaq Tak Boleh Dilupakan",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Perut mengembang macam belon",
+   "gerakan": "Angkat pinggan minta tambah",
+   "ekspresi": "Gembira",
+   "dialog": "B: Perut dah macam tong minyak pun masih nak tambah!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Picit-regang perut",
+   "sfx": "boing",
+   "sari_kata": "Perut dah macam tong minyak pun masih nak tambah!",
+   "cap_suara": "60.18–62.48 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH25",
+   "tajuk": "Selagi ada kuah kari",
+   "mula": 62.57,
+   "tamat": 66.99,
+   "babak": "B3 · Nasi Kandaq Tak Boleh Dilupakan",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Peluk pinggan; Kanda tepuk dahi",
+   "gerakan": "Peluk, tepuk dahi",
+   "ekspresi": "Bahagia / pasrah",
+   "dialog": "A: Takpa Man, selagi ada kuah kari, selagi tu aku hidup!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Hati terapung",
+   "sfx": "-",
+   "sari_kata": "Takpa Man, selagi ada kuah kari, selagi tu aku hidup!",
+   "cap_suara": "62.72–66.34 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH26",
+   "tajuk": "Nasi kandaq berjalan",
+   "mula": 66.99,
+   "tamat": 70.61,
+   "babak": "B3 · Nasi Kandaq Tak Boleh Dilupakan",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Dinda berjalan dengan pinggan gergasi",
+   "gerakan": "Geleng kepala, berjalan",
+   "ekspresi": "Pasrah / gembira",
+   "dialog": "B: Hang ni bukan orang Penang dah… / B: hang ni nasi kandaq berjalan!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Kitaran jalan",
+   "sfx": "langkah",
+   "sari_kata": "Hang ni bukan orang Penang dah… hang ni nasi kandaq berjalan!",
+   "cap_suara": "67.14–70.34 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH27",
+   "tajuk": "Inilah orang Pulau Pinang",
+   "mula": 70.61,
+   "tamat": 75.33,
+   "babak": "Penutup",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA"
+   ],
+   "visual": "Zum ke pinggan nasi kandar penuh kuah, teks besar",
+   "gerakan": "-",
+   "ekspresi": "-",
+   "dialog": "N: Inilah orang Pulau Pinang! / N: Kalau dah jumpa nasi kandaq, memang susah nak berhenti!",
+   "sudut": "Sangat dekat",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D flat, Cahaya",
+   "sfx": "-",
+   "sari_kata": "Inilah orang Pulau Pinang! Kalau dah jumpa nasi kandaq, memang susah nak berhenti!",
+   "cap_suara": "70.76–75.14 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH28",
+   "tajuk": "Hangpa setuju tak?!",
+   "mula": 75.33,
+   "tamat": 78.04,
+   "babak": "Penutup",
+   "lokasi": "LOK-NASI-KANDAR-PENANG",
+   "watak": [
+    "DINDA",
+    "KANDA-MAN"
+   ],
+   "visual": "Konfeti, kad akhir",
+   "gerakan": "Bersorak",
+   "ekspresi": "Gembira",
+   "dialog": "A+B: ORANG PENANG, HANGPA SETUJU TAK?! 😂",
+   "sudut": "Sedang",
+   "gerak_kamera": "Tarik keluar",
+   "teknik": "2D flat, Konfeti",
+   "sfx": "fanfare",
+   "sari_kata": "—",
+   "cap_suara": "75.48–77.04 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  }
+ ],
+ "kata_kunci": {
+  "tampar1": 16.23,
+  "tampar2": 26.23,
+  "pistol1": 15.06,
+  "pistol2": 15.58,
+  "katmana": 31.6,
+  "nibong": 32.32,
+  "blah": 24.72,
+  "mari": 25.64,
+  "tong": 60.84,
+  "kuning": 47.98,
+  "syuntik": 49.18,
+  "berjalan": 69.76,
+  "pagi": 39.82,
+  "tengah": 40.28,
+  "malam": 41.36,
+  "kanan": 10.22,
+  "kiri": 10.92
+ }
+}

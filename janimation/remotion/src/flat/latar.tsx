@@ -319,3 +319,111 @@ export const PulutMangga: React.FC<{ t: number; k: number; makan: number }> = ({
     {[0, 1, 2].map((i) => { const ph = (t * 0.8 + i * 0.33) % 1; return <path key={i} d={`M ${-120 + i * 100} ${-90 - ph * 120} q 20 -20 0 -40 q -20 -20 0 -40`} stroke="#FFFFFF" strokeWidth={10} fill="none" strokeLinecap="round" opacity={0.8 * (1 - ph)} />; })}
   </g>
 );
+
+// ---------- Pulau Pinang: kopitiam & kedai nasi kandar ----------
+export const Kopitiam: React.FC<{ t: number }> = ({ t }) => (
+  <g>
+    <rect x={-1400} y={-600} width={4000} height={1930} fill="#F2E6C8" />
+    <rect x={-1400} y={1000} width={4000} height={330} fill="#2E8B73" />
+    {[...Array(60)].map((_, i) => <rect key={i} x={-1400 + i * 70} y={1000} width={3} height={330} fill="#FFFFFF" opacity={0.35} />)}
+    {[0, 1, 2, 3].map((i) => <rect key={i} x={-1400} y={1000 + i * 82} width={4000} height={3} fill="#FFFFFF" opacity={0.35} />)}
+    <rect x={-1400} y={990} width={4000} height={14} fill="#1F6B57" />
+    {[[-520, 0], [60, 1], [1000, 2], [1560, 3]].map(([x, i]) => (<g key={i}>
+      <path d={`M ${x - 150} 900 V 470 A 150 150 0 0 1 ${x + 150} 470 V 900 Z`} fill="#FFF3C4" />
+      <path d={`M ${x - 150} 900 V 470 A 150 150 0 0 1 ${x + 150} 470 V 900 Z`} fill="none" stroke="#7A4E2D" strokeWidth={18} />
+      <rect x={x - 228} y={440} width={78} height={460} fill="#2F7F7A" /><rect x={x + 150} y={440} width={78} height={460} fill="#2F7F7A" />
+      {[0, 1, 2, 3, 4, 5].map((j) => <rect key={j} x={x - 220} y={456 + j * 74} width={62} height={10} fill="#25635F" />)}
+      {[0, 1, 2, 3, 4, 5].map((j) => <rect key={j} x={x + 158} y={456 + j * 74} width={62} height={10} fill="#25635F" />)}
+    </g>))}
+    <rect x={380} y={760} width={320} height={16} fill="#7A4E2D" />
+    {[0, 1, 2, 3, 4].map((i) => <g key={i}><rect x={398 + i * 62} y={690} width={44} height={70} rx={8} fill="#FFFFFF" opacity={0.7} /><rect x={396 + i * 62} y={680} width={48} height={16} rx={4} fill={["#E53935", "#FBC02D", "#43A047", "#E53935", "#1E88E5"][i]} />
+      <rect x={404 + i * 62} y={712} width={32} height={44} rx={6} fill={["#8D6E63", "#FFB74D", "#A1887F", "#F48FB1", "#FFE082"][i]} /></g>)}
+    <circle cx={540} cy={560} r={58} fill="#FFFFFF" stroke="#7A4E2D" strokeWidth={10} /><path d={`M 540 560 L 540 522 M 540 560 L ${540 + Math.cos(t) * 30} ${560 + Math.sin(t) * 30}`} stroke="#333" strokeWidth={6} strokeLinecap="round" />
+    <rect x={-1400} y={-600} width={4000} height={720} fill="#5D4037" /><rect x={-1400} y={110} width={4000} height={18} fill="#3E2723" />
+    <g transform="translate(540,190)"><rect x={-6} y={-80} width={12} height={80} fill="#333" /><circle r={22} fill="#455A64" />
+      {[0, 1, 2].map((i) => <ellipse key={i} rx={160} ry={18} fill="#6D4C41" transform={`rotate(${t * 400 + i * 120}) translate(90,0)`} opacity={0.85} />)}</g>
+  </g>
+);
+export const MejaMarmar: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+  <g transform={`translate(${x},0)`}>
+    <path d={`M -30 ${y} L -14 ${y - 300} L 14 ${y - 300} L 30 ${y} Z`} fill="#37474F" /><ellipse cx={0} cy={y} rx={90} ry={16} fill="#263238" />
+    <ellipse cx={0} cy={y - 318} rx={200} ry={40} fill="#ECEFF1" /><path d={`M -200 ${y - 318} A 200 40 0 0 0 200 ${y - 318} L 200 ${y - 300} A 200 40 0 0 1 -200 ${y - 300} Z`} fill="#B0BEC5" />
+    <path d={`M -120 ${y - 330} q 40 -10 80 6 q 30 10 70 -4 M -60 ${y - 306} q 50 -14 110 2`} stroke="#CFD8DC" strokeWidth={4} fill="none" />
+  </g>
+);
+export const CawanKopi: React.FC<{ x: number; y: number; lw: number }> = ({ x, y, lw }) => (<g>
+  <ellipse cx={x} cy={y} rx={46} ry={10} fill="#FFFFFF" stroke={OL} strokeWidth={lw * 0.8} />
+  <path d={`M ${x - 26} ${y - 48} L ${x + 26} ${y - 48} L ${x + 20} ${y - 4} L ${x - 20} ${y - 4} Z`} fill="#FFFFFF" stroke={OL} strokeWidth={lw} />
+  <path d={`M ${x + 24} ${y - 38} q 22 4 4 26`} stroke={OL} strokeWidth={lw} fill="none" /><ellipse cx={x} cy={y - 46} rx={22} ry={5} fill="#4E342E" />
+  <rect x={x - 25} y={y - 34} width={50} height={8} fill="#2E7D32" />
+</g>);
+/** Pistol prop kartun (hujung oren = prop, bukan senjata sebenar). */
+export const Pistol: React.FC<{ x: number; y: number; rot?: number; s?: number; lw: number }> = ({ x, y, rot = 0, s = 1, lw }) => (
+  <g transform={`translate(${x},${y}) rotate(${rot}) scale(${s})`}>
+    <path d="M -70 -46 L 80 -46 L 80 -18 L -70 -18 Z" fill="#546E7A" stroke={OL} strokeWidth={lw} strokeLinejoin="round" />
+    <rect x={80} y={-44} width={16} height={24} fill="#FF7043" stroke={OL} strokeWidth={lw} />
+    <path d="M -64 -18 L -26 -18 L -14 30 L -52 30 Z" fill="#6D4C41" stroke={OL} strokeWidth={lw} strokeLinejoin="round" />
+    <path d="M -22 -18 q 4 22 26 18 L 10 -18" fill="none" stroke={OL} strokeWidth={lw} />
+    <rect x={-60} y={-42} width={120} height={6} fill="#FFFFFF" opacity={0.3} />
+  </g>
+);
+/** Pinggan nasi kandar: nasi + kuah campur banjir. banjir 0..1 = kuah melimpah. */
+export const NasiKandar: React.FC<{ x: number; y: number; s?: number; banjir?: number; lw: number; t: number }> = ({ x, y, s = 1, banjir = 0.3, lw, t }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`}>
+    {banjir > 0.6 && <path d={`M -110 4 C -150 20 ${-170 - banjir * 60} 30 ${-160 - banjir * 80} 50 C -120 60 120 62 ${160 + banjir * 80} 48 C ${170 + banjir * 60} 30 150 16 110 4 Z`} fill="#C0702A" opacity={0.9} />}
+    <ellipse cx={0} cy={0} rx={120} ry={30} fill="#FFFFFF" stroke={OL} strokeWidth={lw} />
+    <path d="M -70 -4 C -70 -54 70 -60 74 -4 Z" fill="#FFF8E7" stroke={OL} strokeWidth={lw * 0.8} />
+    <path d={`M ${-86 - banjir * 20} 6 C -80 -30 -20 -${30 + banjir * 10} 30 -26 C 70 -20 ${90 + banjir * 20} -6 ${96 + banjir * 18} 8 C 40 18 -40 18 ${-86 - banjir * 20} 6 Z`} fill="#C8742C" opacity={0.92} />
+    <path d="M -40 -16 q 20 -8 50 -4" stroke="#E0A05A" strokeWidth={6} fill="none" opacity={0.8} />
+    <path d="M 30 -30 C 30 -60 80 -60 86 -38 L 104 -46 L 108 -36 L 92 -30 C 84 -16 40 -14 30 -30 Z" fill="#B5651D" stroke={OL} strokeWidth={lw * 0.8} />
+    <ellipse cx={-38} cy={-30} rx={24} ry={14} fill="#FFFFFF" stroke={OL} strokeWidth={lw * 0.7} /><circle cx={-36} cy={-31} r={8} fill="#FFB300" />
+    {[0, 1].map((i) => { const ph = (t * 0.8 + i * 0.5) % 1; return <path key={i} d={`M ${-10 + i * 30} ${-60 - ph * 70} q 12 -12 0 -24 q -12 -12 0 -24`} stroke="#FFFFFF" strokeWidth={7} fill="none" strokeLinecap="round" opacity={0.7 * (1 - ph)} />; })}
+  </g>
+);
+export const KedaiNasiKandar: React.FC<{ t: number; langit: string; bulan?: number }> = ({ t, langit, bulan = 0 }) => (
+  <g>
+    <rect x={-1400} y={-600} width={4000} height={1930} fill="#F5F1E6" />
+    {[...Array(60)].map((_, i) => <rect key={i} x={-1400 + i * 64} y={-600} width={2} height={1930} fill="#E2DCCB" />)}
+    {[...Array(30)].map((_, i) => <rect key={i} x={-1400} y={-600 + i * 64} width={4000} height={2} fill="#E2DCCB" />)}
+    <rect x={-1400} y={880} width={4000} height={40} fill="#1565C0" />
+    <rect x={-80} y={560} width={260} height={290} fill={langit} stroke="#8D6E63" strokeWidth={16} />
+    {bulan > 0 ? <circle cx={100} cy={640} r={34} fill="#FFF9C4" opacity={bulan} /> : <circle cx={110} cy={650} r={38} fill="#FFD54F" />}
+    <path d="M 50 560 V 850 M -80 705 H 180" stroke="#8D6E63" strokeWidth={10} />
+    {[[180, "#E53935"], [460, "#FB8C00"], [740, "#43A047"], [1020, "#8E24AA"]].map(([x, c], i) => <g key={i}>
+      <rect x={(x as number) - 120} y={360} width={240} height={150} rx={14} fill="#FFFFFF" stroke={c as string} strokeWidth={10} />
+      <circle cx={(x as number) - 50} cy={435} r={42} fill="#FFF3E0" /><path d={`M ${(x as number) - 86} 440 Q ${(x as number) - 50} 400 ${(x as number) - 14} 440 Z`} fill={c as string} opacity={0.8} />
+      <rect x={(x as number) + 10} y={410} width={86} height={14} rx={7} fill={c as string} /><rect x={(x as number) + 10} y={440} width={60} height={14} rx={7} fill={c as string} opacity={0.6} /></g>)}
+    {[...Array(8)].map((_, i) => { const x = -300 + i * 230, sw = Math.sin(t * 1.4 + i) * 3; return <g key={i}><path d={`M ${x} 120 L ${x + sw} 220`} stroke="#444" strokeWidth={3} /><circle cx={x + sw} cy={236} r={18} fill="#FFE9A8" /><circle cx={x + sw} cy={236} r={40} fill="#FFE9A8" opacity={0.25} /></g>; })}
+    <rect x={-1400} y={-600} width={4000} height={720} fill="#455A64" />
+  </g>
+);
+/** Kaunter nasi kandar dengan dulang kari (lapisan tengah). */
+export const KaunterKari: React.FC<{ y: number; t: number }> = ({ y, t }) => {
+  const kari = [["#C62828", 1], ["#F9A825", 0], ["#6D4C41", 1], ["#E65100", 0], ["#558B2F", 1], ["#C62828", 0], ["#F9A825", 1], ["#6D4C41", 0]];
+  return (<g>
+    <rect x={-1400} y={y - 20} width={4000} height={40} fill="#B0BEC5" />
+    {kari.map(([c, ay], i) => { const x = -480 + i * 230; return <g key={i}>
+      <ellipse cx={x} cy={y - 24} rx={96} ry={26} fill="#90A4AE" /><ellipse cx={x} cy={y - 30} rx={84} ry={20} fill={c as string} />
+      {ay ? [[-30, -36], [10, -40], [40, -32]].map(([dx, dy], j) => <path key={j} d={`M ${x + dx} ${y + dy} c -6 -20 26 -26 28 -8 l 10 -4 l 2 8 l -10 4 c -2 12 -26 14 -30 0 z`} fill="#A0522D" />) : <ellipse cx={x + 20} cy={y - 34} rx={22} ry={8} fill="#FFF3E0" opacity={0.7} />}
+      <path d={`M ${x + 50} ${y - 40} l 40 -80`} stroke="#9E9E9E" strokeWidth={8} strokeLinecap="round" /></g>; })}
+    <rect x={-1400} y={y + 20} width={4000} height={300} fill="#CFD8DC" /><rect x={-1400} y={y + 20} width={4000} height={120} fill="#BFE3F5" opacity={0.55} />
+    <rect x={-1400} y={y + 20} width={4000} height={10} fill="#FFFFFF" opacity={0.8} />
+  </g>);
+};
+export const MejaBesi: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+  <g transform={`translate(${x},0)`}>
+    <rect x={-160} y={y - 300} width={12} height={300} fill="#90A4AE" /><rect x={148} y={y - 300} width={12} height={300} fill="#90A4AE" />
+    <path d={`M -200 ${y - 300} L 200 ${y - 300} L 180 ${y - 344} L -180 ${y - 344} Z`} fill="#ECEFF1" /><rect x={-200} y={y - 300} width={400} height={22} fill="#B0BEC5" />
+  </g>
+);
+export const TeksImpak: React.FC<{ x: number; y: number; teks: string; k: number; c?: string; s?: number }> = ({ x, y, teks, k, c = "#E53935", s = 1 }) => k <= 0 || k >= 1 ? null : (
+  <g transform={`translate(${x},${y}) scale(${s * (0.6 + 0.6 * Math.min(1, k * 4))}) rotate(-8)`} opacity={k > 0.75 ? (1 - k) * 4 : 1}>
+    <path d={star(0, 0, 190, 110, 12)} fill="#FFEB3B" stroke="#1A1220" strokeWidth={8} strokeLinejoin="round" />
+    <text x={0} y={36} fontFamily="Anton" fontSize={110} fill={c} stroke="#1A1220" strokeWidth={8} paintOrder="stroke" textAnchor="middle">{teks}</text>
+  </g>);
+export const Cahaya: React.FC<{ x: number; y: number; t: number; k: number; R?: number; c?: string }> = ({ x, y, t, k, R = 520, c = "#FFE082" }) => k <= 0 ? null : (
+  <g opacity={k}><circle cx={x} cy={y} r={R * 0.35} fill={c} opacity={0.45} />
+    {[...Array(14)].map((_, i) => <path key={i} d={`M ${x} ${y} L ${x + R} ${y - 34} L ${x + R} ${y + 34} Z`} fill={c} opacity={0.45} transform={`rotate(${i * (360 / 14) + t * 30},${x},${y})`} />)}</g>);
+export const Hati: React.FC<{ x: number; y: number; t: number; on: number }> = ({ x, y, t, on }) => on <= 0 ? null : (
+  <g opacity={on}>{[0, 1, 2, 3].map((i) => { const ph = (t * 0.7 + i * 0.25) % 1, hx = x + Math.sin(t * 3 + i * 2) * 50 + (i - 1.5) * 50, hy = y - ph * 220, sz = 18 + 10 * (i % 2);
+    return <path key={i} d={`M ${hx} ${hy + sz} C ${hx - sz * 1.6} ${hy} ${hx - sz * 0.6} ${hy - sz * 1.1} ${hx} ${hy - sz * 0.3} C ${hx + sz * 0.6} ${hy - sz * 1.1} ${hx + sz * 1.6} ${hy} ${hx} ${hy + sz} Z`} fill="#FF3D6E" opacity={1 - ph} />; })}</g>);

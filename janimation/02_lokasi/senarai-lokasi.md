@@ -312,3 +312,17 @@ biru, oren dan ungu, meja kayu dengan longgok tomato, kobis, lobak, pisang dan c
 LOK-GEDUNG-PERLIS: ilustrasi vektor rata bangunan hospital ("gedung") putih berjalur biru dengan deretan
 tingkap kaca, papan tanda biru berhuruf H, pintu masuk kaca, pokok rendang, langit cerah.
 ```
+
+### LOK-KOPITIAM-PENANG
+```
+LOK-KOPITIAM-PENANG: ilustrasi vektor rata kopitiam klasik Pulau Pinang, dinding krim dengan jubin hijau
+separuh bawah, tingkap melengkung berdaun tingkap kayu hijau kebiruan, rak balang kuih, jam dinding,
+kipas siling berpusing, meja bulat marmar putih berkaki besi, kerusi kayu coklat, cawan kopi O.
+```
+
+### LOK-NASI-KANDAR-PENANG
+```
+LOK-NASI-KANDAR-PENANG: ilustrasi vektor rata kedai nasi kandar meriah, dinding jubin putih berjalur biru,
+papan menu bergambar, lampu mentol tergantung, kaunter kaca dengan dulang kari merah, kuning, coklat dan
+hijau serta ayam goreng, tingkap menunjukkan langit (pagi / tengah hari / malam), meja besi, lantai jubin.
+```

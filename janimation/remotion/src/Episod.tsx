@@ -121,7 +121,7 @@ export const Overlays: React.FC<{ list: Ov[]; T: number; fps: number; flat?: boo
       if (o.jenis === "kamus") { const k = sp(T, o.mula, fps, 10), out = interpolate(T, [o.tamat - 0.2, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
         return (<div key={i} style={{ position: "absolute", top: o.y ?? 250, left: 0, width: 1080, display: "flex", justifyContent: "center", opacity: out }}>
           <div style={{ transform: `scale(${k}) rotate(${o.rot ?? -3}deg)`, background: "#FFFDF3", borderRadius: 26, boxShadow: "0 10px 0 rgba(26,18,32,.85)", border: "6px solid #1A1220", overflow: "hidden", minWidth: 560 }}>
-            <div style={{ background: "#2E7D32", color: "#FFF59D", fontFamily: F_, fontSize: 40, padding: "6px 26px", letterSpacing: 2 }}>📖 KAMUS PERLIH</div>
+            <div style={{ background: "#2E7D32", color: "#FFF59D", fontFamily: F_, fontSize: 40, padding: "6px 26px", letterSpacing: 2 }}>{o.kepala || "📖 KAMUS PERLIH"}</div>
             <div style={{ padding: "6px 34px 16px", textAlign: "center" }}>
               <div style={{ fontFamily: F_, fontSize: 120, lineHeight: 1.05, color: "#E53935" }}>{o.kata}</div>
               <div style={{ fontFamily: F_, fontSize: 56, color: "#1A1220" }}>= {o.maksud}</div>

@@ -130,7 +130,8 @@ Untuk suara ElevenLabs, minta teks tepat yang ditaip pengguna supaya sari kata s
   Kanvas watak dilukis oleh pustaka yang sama; Remotion mengawal audio, sari kata karaoke (perlukan `kata` dalam
   `sari_kata`), teks tajuk/CTA beranimasi spring. Lesen Remotion: percuma untuk individu/syarikat kecil.
 - **Animasi 2D flat** (`enjin: "remotion-2d"`, **GAYA TETAP semua episod baharu**; watak/latar baharu ditambah ke kit ini): kit SVG `remotion/src/flat/kit.tsx`
-  (watak vektor pandangan 3/4, garis luar bersih sekata, IK lengan, mulut lip-sync, kelip mata),
+  (watak vektor pandangan 3/4, garis luar bersih sekata, IK lengan, tangan berjari — genggam/buka/tunjuk/ibu jari/
+  cubit/3 jari/tampar, mulut lip-sync, kelip mata),
   `flat/latar.tsx` (latar rata berlapis + kesan) dan `flat/Teks.tsx` (sari kata Anton, cebisan ≤4 perkataan,
   perkataan semasa kuning-oren). Koreografi per episod `remotion/src/flat/EPxxx.tsx` (daftar dalam `EpisodFlat.tsx`):
   kamera 2D berlapis (paralaks + kabur latar bila zum). Render pantas tanpa GL.

@@ -39,10 +39,14 @@ def _model_dir(arg: str | None) -> Path:
     return Path(found[-1])
 
 
+NOMBOR = {"0": "kosong", "1": "satu", "2": "dua", "3": "tiga", "4": "empat", "5": "lima", "6": "enam", "7": "tujuh", "8": "lapan", "9": "sembilan", "10": "sepuluh"}
+
+
 def _norm(w: str) -> str:
-    """Perkataan paparan → huruf yang disebut (huruf kecil a-z, ulangan >2 diringkaskan)."""
+    """Perkataan paparan → huruf yang disebut (huruf kecil a-z, nombor → perkataan BM, ulangan >2 diringkaskan)."""
     w = unicodedata.normalize("NFKD", w).encode("ascii", "ignore").decode().lower()
     w = re.sub(r"[^a-z0-9]", "", w)
+    w = NOMBOR.get(w, w)
     return re.sub(r"(.)\1{2,}", r"\1\1", w)
 
 

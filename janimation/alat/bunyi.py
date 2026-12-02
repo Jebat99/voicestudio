@@ -291,3 +291,11 @@ def shutter(amp=.35):
     a = noise_band(.03, 3) * env_exp(int(.03 * SR), 120); b = noise_band(.05, 3, seed=2) * env_exp(int(.05 * SR), 80)
     out = np.zeros(int(.12 * SR)); out[:len(a)] += a; out[int(.06 * SR):int(.06 * SR) + len(b)] += b
     return amp * out / (np.abs(out).max() + 1e-9)
+
+
+def tampar(amp=.5):
+    """Tamparan kartun: letupan hingar tajam + dentum rendah pendek."""
+    n = int(.25 * SR); y = np.random.RandomState(4).randn(n) * env_exp(n, 60)
+    y = y - np.convolve(y, np.ones(8) / 8, mode="same")  # buang frekuensi rendah → bunyi "pak"
+    t = t_(.25); y += .6 * np.sin(2 * np.pi * 120 * t) * env_exp(n, 30)
+    return amp * y / (np.abs(y).max() + 1e-9)

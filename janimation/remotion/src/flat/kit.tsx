@@ -16,9 +16,9 @@ export type Rupa = {
 export type Muka = {
   eyes?: "normal" | "shock" | "half" | "closed" | "happy" | "angry" | "star" | "sad" | "swirl" | "love";
   brow?: "up" | "angry" | "sad" | "flat"; mouth?: "smile" | "frown" | "flat" | "o" | "grin" | "smirk";
-  talk?: number; blush?: number; sweat?: number; tears?: number; green?: number; vein?: number; look?: [number, number]; pipi?: number;
+  talk?: number; blush?: number; sweat?: number; tears?: number; green?: number; vein?: number; look?: [number, number]; pipi?: number; kacamata?: number;
 };
-type Hand = "fist" | "open" | "point" | "thumb" | "glass" | "snap" | "beg" | "kasut" | "tampar" | "tiga" | "cubit";
+type Hand = "fist" | "open" | "point" | "thumb" | "glass" | "snap" | "beg" | "kasut" | "tampar" | "tiga" | "cubit" | "dua";
 export type Pose = {
   sit?: number; lean?: number; head?: number; bob?: number; walk?: number;
   near?: [number, number]; far?: [number, number]; nearT?: [number, number]; farT?: [number, number];
@@ -74,6 +74,7 @@ const Tangan: React.FC<{ at: number[]; dir: number; kind: Hand; skin: string; lw
       {cap(ray(19, 10, kind === "open" ? 62 : 20, 27), 12.5)}{palm}</>);
   }
   if (kind === "point") return local(<>{cap([[13, 34], [14, 80]], 11.5)}{palm}{knuck}{thumbFold}</>);
+  if (kind === "dua") return local(<>{[[-4, 40], [10, 36]].map(([bx, L], i) => cap(ray(bx, 34, (i ? 10 : -6), L), 11.5, i))}{palm}{cap([[19, 6], [-10, 30]], 13)}</>);
   if (kind === "tiga") return local(<>{[[-12, 34], [-1, 40], [10, 36]].map(([bx, L], i) => cap(ray(bx, 34, (i - 1) * 6, L), 11.5, i))}{palm}{cap([[19, 6], [-6, 30]], 13)}</>);
   if (kind === "cubit") return local(<>{cap([[13, 34], [22, 58], [12, 70]], 11)}{cap([[20, 8], [28, 42], [15, 68]], 12)}{palm}{knuck}</>);
   if (kind === "thumb") return local(<>{palm}{knuck}{cap([[16, 14], [16 + up[0] * 36, 14 + up[1] * 36]], 13.5)}</>);
@@ -126,7 +127,14 @@ export const sparkle = (x: number, y: number, R: number) => `M ${x} ${y - R} Q $
 
 let uid = 0;
 /** Kepala (pusat 0,0), menghadap kanan 3/4. Boleh dipakai sendiri (jiran di tingkap). */
-export const Kepala: React.FC<{ r: Rupa; face: Muka; lw: number; t: number; phase?: number }> = ({ r, face, lw, t, phase = 0 }) => {
+export const Kepala: React.FC<{ r: Rupa; face: Muka; lw: number; t: number; phase?: number; belakang?: boolean }> = ({ r, face, lw, t, phase = 0, belakang }) => {
+  if (belakang) { const sk = r.skin, sk2 = shade(r.skin, -0.14), hairC = r.hair; // kepala dari belakang: tiada muka
+    return (<g>
+      <ellipse cx={-96} cy={14} rx={19} ry={27} fill={sk} stroke={OL} strokeWidth={lw} /><ellipse cx={104} cy={14} rx={19} ry={27} fill={sk} stroke={OL} strokeWidth={lw} />
+      <ellipse cx={4} cy={-4} rx={104} ry={120} fill={sk} stroke={OL} strokeWidth={lw} /><ellipse cx={4} cy={90} rx={60} ry={24} fill={sk2} opacity={0.6} />
+      <path d="M -102 34 C -112 -80 -60 -136 4 -138 C 70 -138 118 -80 110 34 C 84 58 -78 58 -102 34 Z" fill={r.style === "tudung" ? r.tudung || "#7E57C2" : hairC} stroke={OL} strokeWidth={lw} />
+      <path d="M -50 -100 C -10 -122 40 -120 70 -96" stroke={shade(hairC, 0.3)} strokeWidth={8} fill="none" strokeLinecap="round" />
+    </g>); }
   const id = `k${uid++}`;
   const sk = r.skin, sk2 = shade(r.skin, -0.14), hairC = r.hair;
   const blink = ((t + phase) % 3.7) < 0.1 && (!face.eyes || face.eyes === "normal" || face.eyes === "half");
@@ -218,6 +226,10 @@ export const Kepala: React.FC<{ r: Rupa; face: Muka; lw: number; t: number; phas
       <path d="M 86 12 C 106 14 108 40 88 42" fill={sk} stroke={OL} strokeWidth={lw} strokeLinecap="round" />
       {r.misai && <path d="M 30 50 Q 52 40 80 50 Q 56 60 30 50 Z" fill="#E0E0E0" stroke={OL} strokeWidth={lw * 0.7} />}
       {mouth}
+      {face.kacamata ? <g transform={`translate(0,${-(1 - clamp(face.kacamata)) * 360})`}>
+        <path d="M -30 -22 H 100 M -30 -22 L -50 -30" stroke="#111" strokeWidth={8} strokeLinecap="round" />
+        <path d="M -24 -22 H 36 C 36 18 -20 26 -24 -22 Z" fill="#141414" stroke="#111" strokeWidth={4} /><path d="M 46 -22 H 96 C 96 14 50 20 46 -22 Z" fill="#141414" stroke="#111" strokeWidth={4} />
+        <path d="M -12 -16 L 6 -16 M 54 -16 L 66 -16" stroke="#FFFFFF" strokeWidth={5} opacity={0.6} strokeLinecap="round" /></g> : null}
       {face.blush ? <g opacity={face.blush * 0.8}><ellipse cx={-14} cy={44} rx={22} ry={11} fill="#FF7E8E" /><ellipse cx={84} cy={46} rx={13} ry={9} fill="#FF7E8E" /></g> : null}
       {face.tears ? <g opacity={clamp(face.tears)}>{[6, 64].map((x, i) => <path key={i} d={`M ${x - 9} 26 Q ${x - 14 + Math.sin(t * 20 + i) * 4} 90 ${x - 8} 170 L ${x + 8} 170 Q ${x + 12 + Math.sin(t * 20 + i) * 4} 90 ${x + 9} 26 Z`} fill="#7EC8F2" stroke={OL} strokeWidth={lw * 0.6} />)}</g> : null}
       {face.sweat ? <g opacity={clamp(face.sweat)}>{[0, 1].map((i) => { const y = -70 + ((t * 1.6 + i * 0.5) % 1) * 90;
@@ -240,7 +252,7 @@ const Kasut: React.FC<{ at: number[]; c: string; lw: number }> = ({ at, c, lw })
 );
 
 /** Watak penuh. (x,y) = titik kaki di lantai; flip -1 = menghadap kiri. */
-export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?: 1 | -1; pose?: Pose; face?: Muka; t: number; phase?: number; shadow?: boolean }> = ({ r, x, y, s = 1, flip = 1, pose = {}, face = {}, t, phase = 0, shadow = true }) => {
+export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?: 1 | -1; pose?: Pose; face?: Muka; t: number; phase?: number; shadow?: boolean; sx?: number; belakang?: boolean }> = ({ r, x, y, s = 1, flip = 1, pose = {}, face = {}, t, phase = 0, shadow = true, sx = 1, belakang }) => {
   const zoom = useContext(Zoom);
   const lw = 4.6 / (s * zoom);
   const st = clamp(pose.sit || 0), hipH = 330 - 80 * st, lean = pose.lean || 0, bob = pose.bob || 0;
@@ -275,7 +287,7 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
   const TORSO = "M -66 14 C -74 -60 -84 -140 -82 -186 C -80 -212 -60 -222 -36 -224 L 44 -224 C 74 -222 92 -206 92 -180 C 90 -120 80 -50 72 14 Z";
   const tid = `t${uid++}`;
   return (
-    <g transform={`translate(${x},${y - bob}) scale(${s * flip},${s})`}>
+    <g transform={`translate(${x},${y - bob}) scale(${s * flip * sx},${s})`}>
       {shadow && <ellipse cx={st * 70} cy={0} rx={120 + st * 40} ry={18} fill="#000" opacity={0.13} />}
       <g transform={`translate(0,${-hipH})`}>
         <Limb pts={fl} w={52} c={shade(r.pants, -0.18)} lw={lw} /><Kasut at={fl[2]} c={shade(r.shoe, -0.1)} lw={lw} />
@@ -300,14 +312,16 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
             <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill={r.shirt} stroke={OL} strokeWidth={lw} />
             <ellipse cx={cx - rx * 0.45} cy={cy} rx={rx * 0.5} ry={ry * 0.95} fill="#000" opacity={0.1} />
             <ellipse cx={cx + rx * 0.35} cy={cy - ry * 0.4} rx={rx * 0.25} ry={ry * 0.18} fill="#FFFFFF" opacity={0.25} /></g>); })() : null}
+          {!belakang && <>
           <path d="M -10 -224 Q 14 -196 40 -224" stroke={r.jersey ? r.shirt2 : shade(r.shirt, 0.18)} strokeWidth={r.jersey ? 12 : 8} fill="none" />
           <path d="M -12 -222 Q 14 -194 42 -222" stroke={OL} strokeWidth={lw} fill="none" />
+          </>}
           {r.beg && <path d="M 64 -214 C 70 -150 66 -90 58 -40" stroke={shade(r.beg, -0.2)} strokeWidth={16} fill="none" strokeLinecap="round" />}
           {r.kamera && <g><path d="M -14 -220 Q 20 -150 50 -218" stroke="#333" strokeWidth={5} fill="none" /><rect x={-10} y={-160} width={62} height={44} rx={8} fill="#37474F" stroke={OL} strokeWidth={lw} /><circle cx={21} cy={-138} r={14} fill="#90A4AE" stroke={OL} strokeWidth={lw * 0.8} /><circle cx={21} cy={-138} r={6} fill="#263238" /></g>}
           {r.tuala && <path d="M 70 -226 C 96 -230 104 -200 96 -150 L 92 -100 L 62 -100 L 66 -170 C 66 -200 50 -222 70 -226 Z" fill="#FAFAFA" stroke={OL} strokeWidth={lw} />}
           {r.tuala && <path d="M 64 -118 L 94 -118" stroke="#E53935" strokeWidth={7} />}
           {r.chain && <><path d="M -12 -218 Q 14 -160 44 -218" stroke="#F2C230" strokeWidth={7} fill="none" /><circle cx={15} cy={-170} r={11} fill="#F2C230" stroke={OL} strokeWidth={lw * 0.8} /></>}
-          <g transform={`translate(16,-246) rotate(${pose.head || 0})`}><g transform="translate(8,-112)"><Kepala r={r} face={face} lw={lw} t={t} phase={phase} /></g></g>
+          <g transform={`translate(16,-246) rotate(${pose.head || 0})`}><g transform="translate(8,-112)"><Kepala r={r} face={face} lw={lw} t={t} phase={phase} belakang={belakang} /></g></g>
           {drawArm(N, SH_N, pose.nearHand || "fist", false)}
         </g>
       </g>

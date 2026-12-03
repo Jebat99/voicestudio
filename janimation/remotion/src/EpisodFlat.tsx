@@ -5,9 +5,10 @@ import { SarikataFlat } from "./flat/Teks";
 import { EP009Flat } from "./flat/EP009";
 import { EP010Flat } from "./flat/EP010";
 import { EP011Flat } from "./flat/EP011";
+import { EP012Flat } from "./flat/EP012";
 
 // Episod 2D "flat": watak & latar vektor SVG (src/flat/), sari kata gaya TikTok (Anton) seiring masa perkataan.
-const ADEGAN: Record<string, React.FC<any>> = { "EP009_kau-orang-selangor": EP009Flat, "EP010_loghat-perlis": EP010Flat, "EP011_loghat-penang": EP011Flat };
+const ADEGAN: Record<string, React.FC<any>> = { "EP009_kau-orang-selangor": EP009Flat, "EP010_loghat-perlis": EP010Flat, "EP011_loghat-penang": EP011Flat, "EP012_hensem-umt": EP012Flat };
 
 export const EpisodFlat: React.FC<{ ep: string }> = ({ ep }) => {
   const frame = useCurrentFrame();

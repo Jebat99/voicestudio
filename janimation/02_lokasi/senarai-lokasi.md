@@ -326,3 +326,10 @@ LOK-NASI-KANDAR-PENANG: ilustrasi vektor rata kedai nasi kandar meriah, dinding 
 papan menu bergambar, lampu mentol tergantung, kaunter kaca dengan dulang kari merah, kuning, coklat dan
 hijau serta ayam goreng, tingkap menunjukkan langit (pagi / tengah hari / malam), meja besi, lantai jubin.
 ```
+
+### LOK-PANTAI-UMT
+```
+LOK-PANTAI-UMT: ilustrasi vektor rata pantai kampus di Terengganu waktu siang, laut biru berombak dengan
+buih putih, pulau kecil di kaki langit, pasir keemasan, pokok kelapa, payung pantai berjalur kuning-putih,
+kerusi pantai kayu berkain merah-putih, burung camar terbang, langit cerah berawan gebu.
+```

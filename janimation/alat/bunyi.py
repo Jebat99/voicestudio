@@ -299,3 +299,11 @@ def tampar(amp=.5):
     y = y - np.convolve(y, np.ones(8) / 8, mode="same")  # buang frekuensi rendah → bunyi "pak"
     t = t_(.25); y += .6 * np.sin(2 * np.pi * 120 * t) * env_exp(n, 30)
     return amp * y / (np.abs(y).max() + 1e-9)
+
+
+def dram_roll(d=1.0, amp=.3):
+    """Gulungan dram (snare laju makin kuat)."""
+    out = np.zeros(int(d * SR)); n = int(d * 28)
+    for i in range(n):
+        a = amp * (0.3 + 0.7 * i / n); y = noise_band(.05, 2, seed=i % 7) * env_exp(int(.05 * SR), 70) * a; j = int(i / 28 * SR); out[j:j + len(y)] += y[: len(out) - j]
+    return out

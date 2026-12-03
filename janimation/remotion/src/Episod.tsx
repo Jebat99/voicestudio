@@ -118,6 +118,24 @@ export const Overlays: React.FC<{ list: Ov[]; T: number; fps: number; flat?: boo
   return (
   <>
     {list.filter((o) => T >= o.mula && T < o.tamat).map((o, i) => {
+      if (o.jenis === "kad-nama") { const k = sp(T, o.mula, fps, 11), out = interpolate(T, [o.tamat - 0.2, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        const shine = ((T - o.mula) * 1.4) % 1.6;
+        return (<div key={i} style={{ position: "absolute", top: o.y ?? 240, left: 0, width: 1080, display: "flex", justifyContent: "center", opacity: out }}>
+          <div style={{ position: "relative", transform: `translateX(${(1 - k) * -900}px) rotate(${(o.rot ?? -3) * k}deg)`, display: "flex", alignItems: "center", gap: 22, background: `linear-gradient(135deg, ${o.warna}, #1A1220 160%)`,
+            borderRadius: 30, border: "6px solid #1A1220", boxShadow: "0 12px 0 rgba(26,18,32,.85)", padding: "16px 40px 16px 20px", overflow: "hidden" }}>
+            <div style={{ width: 150, height: 150, borderRadius: 999, background: "#FFFFFF", border: "6px solid #1A1220", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: F_, fontSize: 92, color: "#1A1220" }}>#{o.no}</div>
+            <div style={{ display: "flex", flexDirection: "column" }}>
+              <div style={{ fontFamily: F_, fontSize: 40, color: "#FFF59D", letterSpacing: 2, ...ts_(4) }}>{o.atas}</div>
+              <div style={{ fontFamily: F_, fontSize: 128, lineHeight: 1, color: "#FFFFFF", ...ts_(14) }}>{o.nama}</div>
+            </div>
+            <div style={{ fontSize: 96, marginLeft: 6 }}>{o.medal}</div>
+            <div style={{ position: "absolute", top: -40, bottom: -40, width: 90, left: `${shine * 100 - 20}%`, background: "rgba(255,255,255,.35)", transform: "skewX(-20deg)" }} />
+          </div>
+        </div>); }
+      if (o.jenis === "cop") { const s0 = interpolate(T, [o.mula, o.mula + 0.14], [2.4, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }), out = interpolate(T, [o.tamat - 0.2, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        return (<div key={i} style={{ position: "absolute", top: o.y ?? 860, left: 0, width: 1080, display: "flex", justifyContent: "center", opacity: Math.min(out, interpolate(T, [o.mula, o.mula + 0.08], [0, 1], { extrapolateRight: "clamp" })) }}>
+          <div style={{ transform: `scale(${s0}) rotate(${o.rot ?? -12}deg)`, fontFamily: F_, fontSize: 88, color: o.warna || "#E53935", border: `10px solid ${o.warna || "#E53935"}`, borderRadius: 22, padding: "2px 30px", background: "rgba(255,255,255,.85)", letterSpacing: 3 }}>{o.teks}</div>
+        </div>); }
       if (o.jenis === "kamus") { const k = sp(T, o.mula, fps, 10), out = interpolate(T, [o.tamat - 0.2, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
         return (<div key={i} style={{ position: "absolute", top: o.y ?? 250, left: 0, width: 1080, display: "flex", justifyContent: "center", opacity: out }}>
           <div style={{ transform: `scale(${k}) rotate(${o.rot ?? -3}deg)`, background: "#FFFDF3", borderRadius: 26, boxShadow: "0 10px 0 rgba(26,18,32,.85)", border: "6px solid #1A1220", overflow: "hidden", minWidth: 560 }}>

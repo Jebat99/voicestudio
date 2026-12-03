@@ -1,0 +1,1235 @@
+{
+ "episod": {
+  "kod": "EP012",
+  "tajuk": "5 Nama Lelaki Terhensem di Universiti Malaysia Terengganu 😂🔥",
+  "format": "B — Apa Jadi Kalau? (senarai komedi, 2D flat)",
+  "audio": "suara/narasi.wav",
+  "audio_campuran": "suara/campuran.wav",
+  "audio_asal": "suara/narasi_asal.mp3",
+  "durasi_audio": 43.34,
+  "enjin": "remotion-2d"
+ },
+ "label": {
+  "A": {
+   "bg": "#00897B",
+   "fg": "#FFFFFF",
+   "label": "😎 ABANG UMT"
+  }
+ },
+ "sari_kata": [
+  {
+   "mula": 0.14,
+   "tamat": 3.16,
+   "teks": "5 nama lelaki terhensem Universiti Malaysia Terengganu!",
+   "watak": "A",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "5",
+     "mula": 0.14,
+     "tamat": 0.5
+    },
+    {
+     "w": "nama",
+     "mula": 0.5,
+     "tamat": 0.72
+    },
+    {
+     "w": "lelaki",
+     "mula": 0.72,
+     "tamat": 1.08
+    },
+    {
+     "w": "terhensem",
+     "mula": 1.08,
+     "tamat": 1.88
+    },
+    {
+     "w": "Universiti",
+     "mula": 1.88,
+     "tamat": 2.32
+    },
+    {
+     "w": "Malaysia",
+     "mula": 2.32,
+     "tamat": 2.66
+    },
+    {
+     "w": "Terengganu!",
+     "mula": 2.66,
+     "tamat": 3.1
+    }
+   ]
+  },
+  {
+   "mula": 3.7,
+   "tamat": 4.98,
+   "teks": "Maaaat Minaaah!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Maaaat",
+     "mula": 3.7,
+     "tamat": 4.28
+    },
+    {
+     "w": "Minaaah!",
+     "mula": 4.28,
+     "tamat": 4.92
+    }
+   ]
+  },
+  {
+   "mula": 5.32,
+   "tamat": 9.8,
+   "teks": "Aku nak share dekat korang lime nama lelaki terhensem di Universiti Malaysia Terengganu!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Aku",
+     "mula": 5.32,
+     "tamat": 5.52
+    },
+    {
+     "w": "nak",
+     "mula": 5.52,
+     "tamat": 5.72
+    },
+    {
+     "w": "share",
+     "mula": 5.72,
+     "tamat": 5.96
+    },
+    {
+     "w": "dekat",
+     "mula": 5.96,
+     "tamat": 6.18
+    },
+    {
+     "w": "korang",
+     "mula": 6.18,
+     "tamat": 6.7
+    },
+    {
+     "w": "lime",
+     "mula": 6.7,
+     "tamat": 7.1
+    },
+    {
+     "w": "nama",
+     "mula": 7.1,
+     "tamat": 7.34
+    },
+    {
+     "w": "lelaki",
+     "mula": 7.34,
+     "tamat": 7.68
+    },
+    {
+     "w": "terhensem",
+     "mula": 7.68,
+     "tamat": 8.44
+    },
+    {
+     "w": "di",
+     "mula": 8.44,
+     "tamat": 8.58
+    },
+    {
+     "w": "Universiti",
+     "mula": 8.58,
+     "tamat": 8.98
+    },
+    {
+     "w": "Malaysia",
+     "mula": 8.98,
+     "tamat": 9.32
+    },
+    {
+     "w": "Terengganu!",
+     "mula": 9.32,
+     "tamat": 9.74
+    }
+   ]
+  },
+  {
+   "mula": 10.24,
+   "tamat": 11.58,
+   "teks": "Yang pertama, Whymi!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Yang",
+     "mula": 10.24,
+     "tamat": 10.42
+    },
+    {
+     "w": "pertama,",
+     "mula": 10.42,
+     "tamat": 10.76
+    },
+    {
+     "w": "Whymi!",
+     "mula": 11.18,
+     "tamat": 11.52
+    }
+   ]
+  },
+  {
+   "mula": 12.06,
+   "tamat": 15.0,
+   "teks": "Siapa yang bernama Whymi, kaulah yang paling hensem!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Siapa",
+     "mula": 12.06,
+     "tamat": 12.52
+    },
+    {
+     "w": "yang",
+     "mula": 12.52,
+     "tamat": 12.64
+    },
+    {
+     "w": "bernama",
+     "mula": 12.64,
+     "tamat": 13.0
+    },
+    {
+     "w": "Whymi,",
+     "mula": 13.0,
+     "tamat": 13.6
+    },
+    {
+     "w": "kaulah",
+     "mula": 13.6,
+     "tamat": 14.08
+    },
+    {
+     "w": "yang",
+     "mula": 14.08,
+     "tamat": 14.24
+    },
+    {
+     "w": "paling",
+     "mula": 14.24,
+     "tamat": 14.48
+    },
+    {
+     "w": "hensem!",
+     "mula": 14.48,
+     "tamat": 14.94
+    }
+   ]
+  },
+  {
+   "mula": 15.82,
+   "tamat": 17.3,
+   "teks": "Yang kedua adalah Hakimi!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Yang",
+     "mula": 15.82,
+     "tamat": 16.0
+    },
+    {
+     "w": "kedua",
+     "mula": 16.0,
+     "tamat": 16.44
+    },
+    {
+     "w": "adalah",
+     "mula": 16.44,
+     "tamat": 16.82
+    },
+    {
+     "w": "Hakimi!",
+     "mula": 16.82,
+     "tamat": 17.24
+    }
+   ]
+  },
+  {
+   "mula": 17.76,
+   "tamat": 21.04,
+   "teks": "Siapa yang bernama Hakimi, kaulah yang paling hensem nombor dua!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Siapa",
+     "mula": 17.76,
+     "tamat": 18.2
+    },
+    {
+     "w": "yang",
+     "mula": 18.2,
+     "tamat": 18.34
+    },
+    {
+     "w": "bernama",
+     "mula": 18.34,
+     "tamat": 18.66
+    },
+    {
+     "w": "Hakimi,",
+     "mula": 18.66,
+     "tamat": 19.34
+    },
+    {
+     "w": "kaulah",
+     "mula": 19.34,
+     "tamat": 19.8
+    },
+    {
+     "w": "yang",
+     "mula": 19.8,
+     "tamat": 19.94
+    },
+    {
+     "w": "paling",
+     "mula": 19.94,
+     "tamat": 20.2
+    },
+    {
+     "w": "hensem",
+     "mula": 20.2,
+     "tamat": 20.58
+    },
+    {
+     "w": "nombor",
+     "mula": 20.58,
+     "tamat": 20.82
+    },
+    {
+     "w": "dua!",
+     "mula": 20.82,
+     "tamat": 20.98
+    }
+   ]
+  },
+  {
+   "mula": 21.58,
+   "tamat": 22.94,
+   "teks": "Yang ketiga adalah Wan!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Yang",
+     "mula": 21.58,
+     "tamat": 21.78
+    },
+    {
+     "w": "ketiga",
+     "mula": 21.78,
+     "tamat": 22.22
+    },
+    {
+     "w": "adalah",
+     "mula": 22.22,
+     "tamat": 22.64
+    },
+    {
+     "w": "Wan!",
+     "mula": 22.64,
+     "tamat": 22.88
+    }
+   ]
+  },
+  {
+   "mula": 23.32,
+   "tamat": 26.26,
+   "teks": "Siapa yang bernama Wan, kau paling hensem di UMT!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Siapa",
+     "mula": 23.32,
+     "tamat": 23.76
+    },
+    {
+     "w": "yang",
+     "mula": 23.76,
+     "tamat": 23.9
+    },
+    {
+     "w": "bernama",
+     "mula": 23.9,
+     "tamat": 24.3
+    },
+    {
+     "w": "Wan,",
+     "mula": 24.3,
+     "tamat": 24.72
+    },
+    {
+     "w": "kau",
+     "mula": 24.72,
+     "tamat": 24.98
+    },
+    {
+     "w": "paling",
+     "mula": 24.98,
+     "tamat": 25.28
+    },
+    {
+     "w": "hensem",
+     "mula": 25.28,
+     "tamat": 25.78
+    },
+    {
+     "w": "di",
+     "mula": 25.78,
+     "tamat": 25.92
+    },
+    {
+     "w": "UMT!",
+     "mula": 25.92,
+     "tamat": 26.2
+    }
+   ]
+  },
+  {
+   "mula": 26.84,
+   "tamat": 28.4,
+   "teks": "Yang keempat adalah Ahmad!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Yang",
+     "mula": 26.84,
+     "tamat": 27.04
+    },
+    {
+     "w": "keempat",
+     "mula": 27.04,
+     "tamat": 27.54
+    },
+    {
+     "w": "adalah",
+     "mula": 27.54,
+     "tamat": 27.96
+    },
+    {
+     "w": "Ahmad!",
+     "mula": 27.96,
+     "tamat": 28.34
+    }
+   ]
+  },
+  {
+   "mula": 28.68,
+   "tamat": 31.54,
+   "teks": "Siapa yang bernama Ahmad, kaulah yang paling hensem!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Siapa",
+     "mula": 28.68,
+     "tamat": 29.14
+    },
+    {
+     "w": "yang",
+     "mula": 29.14,
+     "tamat": 29.28
+    },
+    {
+     "w": "bernama",
+     "mula": 29.28,
+     "tamat": 29.64
+    },
+    {
+     "w": "Ahmad,",
+     "mula": 29.64,
+     "tamat": 30.2
+    },
+    {
+     "w": "kaulah",
+     "mula": 30.2,
+     "tamat": 30.66
+    },
+    {
+     "w": "yang",
+     "mula": 30.66,
+     "tamat": 30.8
+    },
+    {
+     "w": "paling",
+     "mula": 30.8,
+     "tamat": 31.04
+    },
+    {
+     "w": "hensem!",
+     "mula": 31.04,
+     "tamat": 31.48
+    }
+   ]
+  },
+  {
+   "mula": 31.88,
+   "tamat": 33.66,
+   "teks": "Dan yang terakhir adalah Syazwan!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Dan",
+     "mula": 31.88,
+     "tamat": 32.06
+    },
+    {
+     "w": "yang",
+     "mula": 32.06,
+     "tamat": 32.2
+    },
+    {
+     "w": "terakhir",
+     "mula": 32.2,
+     "tamat": 32.68
+    },
+    {
+     "w": "adalah",
+     "mula": 32.68,
+     "tamat": 33.06
+    },
+    {
+     "w": "Syazwan!",
+     "mula": 33.06,
+     "tamat": 33.6
+    }
+   ]
+  },
+  {
+   "mula": 34.02,
+   "tamat": 36.8,
+   "teks": "Siapa yang nama Syazwan, kaulah yang paling hensem!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Siapa",
+     "mula": 34.02,
+     "tamat": 34.46
+    },
+    {
+     "w": "yang",
+     "mula": 34.46,
+     "tamat": 34.6
+    },
+    {
+     "w": "nama",
+     "mula": 34.6,
+     "tamat": 34.82
+    },
+    {
+     "w": "Syazwan,",
+     "mula": 34.82,
+     "tamat": 35.46
+    },
+    {
+     "w": "kaulah",
+     "mula": 35.46,
+     "tamat": 35.9
+    },
+    {
+     "w": "yang",
+     "mula": 35.9,
+     "tamat": 36.06
+    },
+    {
+     "w": "paling",
+     "mula": 36.06,
+     "tamat": 36.28
+    },
+    {
+     "w": "hensem!",
+     "mula": 36.28,
+     "tamat": 36.74
+    }
+   ]
+  },
+  {
+   "mula": 37.18,
+   "tamat": 40.34,
+   "teks": "Jadi, kalau nama korang ada dalam senarai ni, tahniah!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Jadi,",
+     "mula": 37.18,
+     "tamat": 37.7
+    },
+    {
+     "w": "kalau",
+     "mula": 37.7,
+     "tamat": 37.98
+    },
+    {
+     "w": "nama",
+     "mula": 37.98,
+     "tamat": 38.26
+    },
+    {
+     "w": "korang",
+     "mula": 38.26,
+     "tamat": 38.6
+    },
+    {
+     "w": "ada",
+     "mula": 38.6,
+     "tamat": 38.86
+    },
+    {
+     "w": "dalam",
+     "mula": 38.86,
+     "tamat": 39.08
+    },
+    {
+     "w": "senarai",
+     "mula": 39.08,
+     "tamat": 39.46
+    },
+    {
+     "w": "ni,",
+     "mula": 39.46,
+     "tamat": 39.82
+    },
+    {
+     "w": "tahniah!",
+     "mula": 39.82,
+     "tamat": 40.28
+    }
+   ]
+  },
+  {
+   "mula": 40.62,
+   "tamat": 43.14,
+   "teks": "Korang memang lelaki paling hensem di UMT!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Korang",
+     "mula": 40.62,
+     "tamat": 40.98
+    },
+    {
+     "w": "memang",
+     "mula": 40.98,
+     "tamat": 41.42
+    },
+    {
+     "w": "lelaki",
+     "mula": 41.42,
+     "tamat": 41.86
+    },
+    {
+     "w": "paling",
+     "mula": 41.86,
+     "tamat": 42.2
+    },
+    {
+     "w": "hensem",
+     "mula": 42.2,
+     "tamat": 42.66
+    },
+    {
+     "w": "di",
+     "mula": 42.66,
+     "tamat": 42.8
+    },
+    {
+     "w": "UMT!",
+     "mula": 42.8,
+     "tamat": 43.08
+    }
+   ]
+  }
+ ],
+ "cakap": [
+  {
+   "watak": "A",
+   "mula": 0.14,
+   "tamat": 3.16
+  },
+  {
+   "watak": "A",
+   "mula": 3.7,
+   "tamat": 11.58
+  },
+  {
+   "watak": "A",
+   "mula": 12.06,
+   "tamat": 15.0
+  },
+  {
+   "watak": "A",
+   "mula": 15.82,
+   "tamat": 17.3
+  },
+  {
+   "watak": "A",
+   "mula": 17.76,
+   "tamat": 21.04
+  },
+  {
+   "watak": "A",
+   "mula": 21.58,
+   "tamat": 26.26
+  },
+  {
+   "watak": "A",
+   "mula": 26.84,
+   "tamat": 43.14
+  }
+ ],
+ "overlay": [
+  {
+   "jenis": "tajuk",
+   "mula": 0.0,
+   "tamat": 3.45,
+   "baris": [
+    "5 NAMA LELAKI",
+    "TERHENSEM 🔥",
+    "UNIVERSITI MALAYSIA",
+    "TERENGGANU! 😂"
+   ],
+   "masa": [
+    0.09,
+    1.03,
+    1.83,
+    2.61
+   ],
+   "saiz": [
+    96,
+    132,
+    76,
+    96
+   ],
+   "warna": [
+    "#FFFFFF",
+    "#FFD23F",
+    "#FFFFFF",
+    "#FF7043"
+   ]
+  },
+  {
+   "jenis": "pop",
+   "mula": 6.65,
+   "tamat": 7.8,
+   "teks": "5 NAMA! 🖐️",
+   "x": 540,
+   "y": 360,
+   "warna": "#FFD23F",
+   "rot": -5
+  },
+  {
+   "jenis": "kad-nama",
+   "no": 1,
+   "nama": "WHYMI",
+   "medal": "🥇",
+   "warna": "#F9A825",
+   "atas": "YANG PERTAMA",
+   "mula": 11.12,
+   "tamat": 15.68,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "cop",
+   "teks": "HENSEM ✅",
+   "mula": 14.46,
+   "tamat": 15.68,
+   "y": 470,
+   "rot": -6,
+   "warna": "#E53935"
+  },
+  {
+   "jenis": "kad-nama",
+   "no": 2,
+   "nama": "HAKIMI",
+   "medal": "🥈",
+   "warna": "#78909C",
+   "atas": "YANG KEDUA",
+   "mula": 16.76,
+   "tamat": 21.44,
+   "y": 230,
+   "rot": -3
+  },
+  {
+   "jenis": "cop",
+   "teks": "HENSEM NO.2 😅",
+   "mula": 20.18,
+   "tamat": 21.44,
+   "y": 470,
+   "rot": -10,
+   "warna": "#FB8C00"
+  },
+  {
+   "jenis": "kad-nama",
+   "no": 3,
+   "nama": "WAN",
+   "medal": "🥉",
+   "warna": "#A1673A",
+   "atas": "YANG KETIGA",
+   "mula": 22.58,
+   "tamat": 26.7,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "cop",
+   "teks": "HENSEM DI UMT 🏝️",
+   "mula": 25.26,
+   "tamat": 26.7,
+   "y": 470,
+   "rot": -6,
+   "warna": "#E53935"
+  },
+  {
+   "jenis": "kad-nama",
+   "no": 4,
+   "nama": "AHMAD",
+   "medal": "🏅",
+   "warna": "#7E57C2",
+   "atas": "YANG KEEMPAT",
+   "mula": 27.9,
+   "tamat": 31.74,
+   "y": 230,
+   "rot": -3
+  },
+  {
+   "jenis": "cop",
+   "teks": "HENSEM 😎",
+   "mula": 31.02,
+   "tamat": 31.74,
+   "y": 470,
+   "rot": -10,
+   "warna": "#E53935"
+  },
+  {
+   "jenis": "kad-nama",
+   "no": 5,
+   "nama": "SYAZWAN",
+   "medal": "🏆",
+   "warna": "#E53935",
+   "atas": "YANG TERAKHIR",
+   "mula": 33.0,
+   "tamat": 37.03,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "cop",
+   "teks": "PALING HENSEM 👑",
+   "mula": 36.26,
+   "tamat": 37.03,
+   "y": 470,
+   "rot": -6,
+   "warna": "#E53935"
+  },
+  {
+   "jenis": "pop",
+   "mula": 39.77,
+   "tamat": 40.47,
+   "teks": "TAHNIAH! 🎉",
+   "x": 540,
+   "y": 330,
+   "warna": "#FFD23F",
+   "rot": -4
+  },
+  {
+   "jenis": "akhir",
+   "mula": 43.19,
+   "tamat": 44.14,
+   "baris": [
+    "TAMAT 😂",
+    "NAMA KAU ADA? KOMEN! 👇"
+   ],
+   "nota": "Gurauan mesra. Semua nama untuk lawak semata-mata.",
+   "latar": true
+  }
+ ],
+ "scene": [
+  {
+   "id": "SH01",
+   "tajuk": "Hook: membelakangkan kamera",
+   "mula": 0.0,
+   "tamat": 3.45,
+   "babak": "Hook",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Pantai kampus, ombak, pulau di kaki langit; abang berdiri membelakangkan kamera",
+   "gerakan": "Berdiri menghadap laut",
+   "ekspresi": "-",
+   "dialog": "A: 5 nama lelaki terhensem Universiti Malaysia Terengganu!",
+   "sudut": "Lebar dari belakang",
+   "gerak_kamera": "Tolak masuk perlahan",
+   "teknik": "2D flat, Tajuk ikut perkataan",
+   "sfx": "",
+   "sari_kata": "—",
+   "cap_suara": "0.14–3.16 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH02",
+   "tajuk": "Maaaat Minaaah!",
+   "mula": 3.45,
+   "tamat": 5.17,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Berpusing menghadap kamera; Mat & Minah muncul di belakang",
+   "gerakan": "Pusing (picit-regang), lambai dua tangan",
+   "ekspresi": "Teruja",
+   "dialog": "A: Maaaat Minaaah!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Zum masuk",
+   "teknik": "2D flat, Pusingan picit-regang",
+   "sfx": "",
+   "sari_kata": "Maaaat Minaaah!",
+   "cap_suara": "3.70–4.98 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH03",
+   "tajuk": "Aku nak share",
+   "mula": 5.17,
+   "tamat": 10.1,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Duduk bersahaja di kerusi pantai bawah payung",
+   "gerakan": "Duduk, sandar, tunjuk 5 jari pada 'lime'",
+   "ekspresi": "Bersahaja, sinis",
+   "dialog": "A: Aku nak share dekat korang lime nama lelaki terhensem di Universiti Malaysia Terengganu!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Tolak masuk perlahan",
+   "teknik": "2D flat, -",
+   "sfx": "",
+   "sari_kata": "Aku nak share dekat korang lime nama lelaki terhensem di Universiti Malaysia Terengganu!",
+   "cap_suara": "5.32–9.80 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH04",
+   "tajuk": "#1 Whymi",
+   "mula": 10.1,
+   "tamat": 11.91,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Kad ranking #1 WHYMI 🥇 meluncur masuk",
+   "gerakan": "Tunjuk ke atas lalu tangan terbuka",
+   "ekspresi": "Terkejut → mata bintang",
+   "dialog": "A: Yang pertama, Whymi!",
+   "sudut": "Dekat",
+   "gerak_kamera": "Zum hentakan pada nama",
+   "teknik": "2D flat, Kad nama + kilauan",
+   "sfx": "",
+   "sari_kata": "Yang pertama, Whymi!",
+   "cap_suara": "10.24–11.58 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH05",
+   "tajuk": "Siapa bernama Whymi",
+   "mula": 11.91,
+   "tamat": 15.68,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Tunjuk ke kamera; cop HENSEM pada perkataan 'hensem'",
+   "gerakan": "Tunjuk ke penonton",
+   "ekspresi": "Yakin, senyum",
+   "dialog": "A: Siapa yang bernama Whymi, kaulah yang paling hensem!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Cop + kilauan",
+   "sfx": "",
+   "sari_kata": "Siapa yang bernama Whymi, kaulah yang paling hensem!",
+   "cap_suara": "12.06–15.00 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH06",
+   "tajuk": "#2 Hakimi",
+   "mula": 15.68,
+   "tamat": 17.61,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Kad ranking #2 HAKIMI 🥈 meluncur masuk",
+   "gerakan": "Tunjuk ke atas lalu tangan terbuka",
+   "ekspresi": "Terkejut → mata bintang",
+   "dialog": "A: Yang kedua adalah Hakimi!",
+   "sudut": "Dekat",
+   "gerak_kamera": "Zum hentakan pada nama",
+   "teknik": "2D flat, Kad nama + kilauan",
+   "sfx": "",
+   "sari_kata": "Yang kedua adalah Hakimi!",
+   "cap_suara": "15.82–17.30 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH07",
+   "tajuk": "Siapa bernama Hakimi",
+   "mula": 17.61,
+   "tamat": 21.44,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Tunjuk ke kamera; cop HENSEM pada perkataan 'hensem'; 2 jari pada 'nombor dua'",
+   "gerakan": "Tunjuk ke penonton",
+   "ekspresi": "Yakin, senyum",
+   "dialog": "A: Siapa yang bernama Hakimi, kaulah yang paling hensem nombor dua!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Cop + kilauan",
+   "sfx": "",
+   "sari_kata": "Siapa yang bernama Hakimi, kaulah yang paling hensem nombor dua!",
+   "cap_suara": "17.76–21.04 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH08",
+   "tajuk": "#3 Wan",
+   "mula": 21.44,
+   "tamat": 23.17,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Kad ranking #3 WAN 🥉 meluncur masuk",
+   "gerakan": "Tunjuk ke atas lalu tangan terbuka",
+   "ekspresi": "Terkejut → mata bintang",
+   "dialog": "A: Yang ketiga adalah Wan!",
+   "sudut": "Dekat",
+   "gerak_kamera": "Zum hentakan pada nama",
+   "teknik": "2D flat, Kad nama + kilauan",
+   "sfx": "",
+   "sari_kata": "Yang ketiga adalah Wan!",
+   "cap_suara": "21.58–22.94 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH09",
+   "tajuk": "Siapa bernama Wan",
+   "mula": 23.17,
+   "tamat": 26.7,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Tunjuk ke kamera; cop HENSEM pada perkataan 'hensem'",
+   "gerakan": "Tunjuk ke penonton",
+   "ekspresi": "Yakin, senyum",
+   "dialog": "A: Siapa yang bernama Wan, kau paling hensem di UMT!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Cop + kilauan",
+   "sfx": "",
+   "sari_kata": "Siapa yang bernama Wan, kau paling hensem di UMT!",
+   "cap_suara": "23.32–26.26 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH10",
+   "tajuk": "#4 Ahmad",
+   "mula": 26.7,
+   "tamat": 28.53,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Kad ranking #4 AHMAD 🏅 meluncur masuk; cermin mata hitam jatuh ke muka",
+   "gerakan": "Tunjuk ke atas lalu tangan terbuka",
+   "ekspresi": "Terkejut → mata bintang",
+   "dialog": "A: Yang keempat adalah Ahmad!",
+   "sudut": "Dekat",
+   "gerak_kamera": "Zum hentakan pada nama",
+   "teknik": "2D flat, Kad nama + kilauan",
+   "sfx": "",
+   "sari_kata": "Yang keempat adalah Ahmad!",
+   "cap_suara": "26.84–28.40 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH11",
+   "tajuk": "Siapa bernama Ahmad",
+   "mula": 28.53,
+   "tamat": 31.74,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Tunjuk ke kamera; cop HENSEM pada perkataan 'hensem'",
+   "gerakan": "Tunjuk ke penonton",
+   "ekspresi": "Yakin, senyum",
+   "dialog": "A: Siapa yang bernama Ahmad, kaulah yang paling hensem!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Cop + kilauan",
+   "sfx": "",
+   "sari_kata": "Siapa yang bernama Ahmad, kaulah yang paling hensem!",
+   "cap_suara": "28.68–31.54 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH12",
+   "tajuk": "#5 Syazwan",
+   "mula": 31.74,
+   "tamat": 33.87,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Kad ranking #5 SYAZWAN 🏆 meluncur masuk; lampu malap + sorotan, konfeti",
+   "gerakan": "Tunjuk ke atas lalu tangan terbuka",
+   "ekspresi": "Terkejut → mata bintang",
+   "dialog": "A: Dan yang terakhir adalah Syazwan!",
+   "sudut": "Dekat",
+   "gerak_kamera": "Zum hentakan pada nama",
+   "teknik": "2D flat, Kad nama + kilauan",
+   "sfx": "",
+   "sari_kata": "Dan yang terakhir adalah Syazwan!",
+   "cap_suara": "31.88–33.66 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH13",
+   "tajuk": "Siapa bernama Syazwan",
+   "mula": 33.87,
+   "tamat": 37.03,
+   "babak": "Pengumuman",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Tunjuk ke kamera; cop HENSEM pada perkataan 'hensem'",
+   "gerakan": "Tunjuk ke penonton",
+   "ekspresi": "Yakin, senyum",
+   "dialog": "A: Siapa yang nama Syazwan, kaulah yang paling hensem!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Cop + kilauan",
+   "sfx": "",
+   "sari_kata": "Siapa yang nama Syazwan, kaulah yang paling hensem!",
+   "cap_suara": "34.02–36.80 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH14",
+   "tajuk": "Tahniah!",
+   "mula": 37.03,
+   "tamat": 40.47,
+   "babak": "Penutup",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Bangun dari kerusi, tepuk tangan; konfeti pada 'tahniah'",
+   "gerakan": "Bangun, tepuk tangan",
+   "ekspresi": "Gembira",
+   "dialog": "A: Jadi, kalau nama korang ada dalam senarai ni, tahniah!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Konfeti",
+   "sfx": "",
+   "sari_kata": "Jadi, kalau nama korang ada dalam senarai ni, tahniah!",
+   "cap_suara": "37.18–40.34 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH15",
+   "tajuk": "Paling hensem di UMT",
+   "mula": 40.47,
+   "tamat": 44.14,
+   "babak": "Penutup",
+   "lokasi": "LOK-PANTAI-UMT",
+   "watak": [
+    "ABANG-UMT"
+   ],
+   "visual": "Ibu jari ke kamera, kilauan senyum; kad akhir TAMAT",
+   "gerakan": "Ibu jari",
+   "ekspresi": "Bangga",
+   "dialog": "A: Korang memang lelaki paling hensem di UMT!",
+   "sudut": "Dekat",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D flat, Kad akhir",
+   "sfx": "",
+   "sari_kata": "Korang memang lelaki paling hensem di UMT!",
+   "cap_suara": "40.62–43.14 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  }
+ ],
+ "kata_kunci": {
+  "mat": 3.7,
+  "minah": 4.28,
+  "lime": 6.7,
+  "dua": 20.82,
+  "tahniah": 39.82,
+  "ahmad_kacamata": 27.96,
+  "nama": [
+   11.18,
+   16.82,
+   22.64,
+   27.96,
+   33.06
+  ],
+  "hensem": [
+   14.48,
+   20.2,
+   25.28,
+   31.04,
+   36.28
+  ]
+ }
+}

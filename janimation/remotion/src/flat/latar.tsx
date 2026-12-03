@@ -427,3 +427,41 @@ export const Cahaya: React.FC<{ x: number; y: number; t: number; k: number; R?: 
 export const Hati: React.FC<{ x: number; y: number; t: number; on: number }> = ({ x, y, t, on }) => on <= 0 ? null : (
   <g opacity={on}>{[0, 1, 2, 3].map((i) => { const ph = (t * 0.7 + i * 0.25) % 1, hx = x + Math.sin(t * 3 + i * 2) * 50 + (i - 1.5) * 50, hy = y - ph * 220, sz = 18 + 10 * (i % 2);
     return <path key={i} d={`M ${hx} ${hy + sz} C ${hx - sz * 1.6} ${hy} ${hx - sz * 0.6} ${hy - sz * 1.1} ${hx} ${hy - sz * 0.3} C ${hx + sz * 0.6} ${hy - sz * 1.1} ${hx + sz * 1.6} ${hy} ${hx} ${hy + sz} Z`} fill="#FF3D6E" opacity={1 - ph} />; })}</g>);
+
+// ---------- Terengganu: pantai kampus ----------
+/** Laut + pulau di kaki langit (hor) dan pasir dari pantai (shore). */
+export const Pantai: React.FC<{ hor: number; shore: number; t: number }> = ({ hor, shore, t }) => (
+  <g>
+    <path d={`M 120 ${hor} C 160 ${hor - 60} 240 ${hor - 80} 300 ${hor - 40} C 330 ${hor - 70} 380 ${hor - 60} 420 ${hor} Z`} fill="#7FA8B8" />
+    <path d={`M 1300 ${hor} C 1330 ${hor - 40} 1420 ${hor - 50} 1460 ${hor} Z`} fill="#8DB3C2" />
+    <rect x={-1400} y={hor} width={4000} height={shore - hor + 40} fill="#2F9FD8" />
+    <rect x={-1400} y={hor} width={4000} height={(shore - hor) * 0.35} fill="#5BC0EB" opacity={0.6} />
+    {[...Array(26)].map((_, i) => { const y = hor + 12 + ((i * 37) % (shore - hor - 30)), x = -1200 + ((i * 263 + t * 30 * (i % 2 ? 1 : -1)) % 3600);
+      return <rect key={i} x={x} y={y} width={60 + (i % 4) * 30} height={5} rx={3} fill="#FFFFFF" opacity={0.45} />; })}
+    <path d={`M -1400 ${shore + 10 + Math.sin(t * 1.6) * 8} ${[...Array(41)].map((_, i) => `Q ${-1400 + i * 100 + 50} ${shore - 10 + Math.sin(t * 1.6 + i) * 10} ${-1400 + (i + 1) * 100} ${shore + 10 + Math.sin(t * 1.6) * 8}`).join(" ")} V ${shore + 300} H -1400 Z`} fill="#FFFFFF" opacity={0.9} />
+    <path d={`M -1400 ${shore + 30 + Math.sin(t * 1.6) * 8} H 2600 V ${shore + 2600} H -1400 Z`} fill="#F4DDA5" />
+    <rect x={-1400} y={shore + 30} width={4000} height={40} fill="#E8CC8A" opacity={0.6} />
+    {[...Array(70)].map((_, i) => <circle key={i} cx={-1300 + (i * 173) % 3800} cy={shore + 90 + ((i * 97) % 900)} r={3 + (i % 3)} fill="#D9B978" />)}
+  </g>
+);
+export const KerusiPantai: React.FC<{ x: number; y: number; flip?: number }> = ({ x, y, flip = 1 }) => (
+  <g transform={`translate(${x},${y}) scale(${flip},1)`}>
+    <path d="M -80 0 L 40 -250 M 110 0 L -10 -250" stroke="#8D6E63" strokeWidth={16} strokeLinecap="round" />
+    <path d="M -110 -228 L -60 -470 L -24 -462 L -70 -222 Z" fill="#8D6E63" />
+    <path d="M -100 -240 L 120 -240 L 130 -210 L -96 -210 Z" fill="#8D6E63" />
+    {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M ${-96 + i * 8} ${-236 - i * 38} L ${-70 + i * 8} ${-236 - i * 38} L ${-76 + i * 8} ${-198 - i * 38} L ${-102 + i * 8} ${-198 - i * 38} Z`} fill={i % 2 ? "#FFFFFF" : "#E53935"} />)}
+  </g>
+);
+export const PayungPantai: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => (
+  <g transform={`translate(${x},${y}) rotate(${-6 + Math.sin(t) * 1.5})`}>
+    <rect x={-6} y={-560} width={12} height={560} fill="#ECEFF1" />
+    {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M 0 -580 L ${-300 + i * 100} -470 Q ${-250 + i * 100} -490 ${-200 + i * 100} -470 Z`} fill={i % 2 ? "#FFFFFF" : "#FFB300"} />)}
+  </g>
+);
+export const Camar: React.FC<{ t: number; n?: number }> = ({ t, n = 4 }) => (
+  <g>{[...Array(n)].map((_, i) => { const x = ((t * (60 + i * 15) + i * 340) % 1800) - 400, y = 300 + i * 70 + Math.sin(t * 2 + i) * 20, f = Math.sin(t * 9 + i) * 12;
+    return <path key={i} d={`M ${x - 26} ${y - f} Q ${x - 12} ${y - 14} ${x} ${y} Q ${x + 12} ${y - 14} ${x + 26} ${y - f}`} stroke="#37474F" strokeWidth={5} fill="none" strokeLinecap="round" />; })}</g>
+);
+export const Lampu: React.FC<{ x: number; y: number; k: number; w?: number }> = ({ x, y, k, w = 300 }) => k <= 0 ? null : (
+  <g opacity={k}><path d={`M ${x - 40} -400 L ${x + 40} -400 L ${x + w} ${y} L ${x - w} ${y} Z`} fill="#FFF8D6" opacity={0.35} /><ellipse cx={x} cy={y} rx={w} ry={50} fill="#FFF8D6" opacity={0.45} /></g>
+);

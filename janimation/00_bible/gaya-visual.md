@@ -2,7 +2,11 @@
 
 ## Identiti gaya
 
-> **Gaya tetap (pengguna, 2026-12-01): 2D flat vektor seperti EP009 v3** — dihasilkan dengan kit
+> **Gaya tetap terkini (pengguna, 2026-12-04): 2D ANIME CEL-SHADE** — lakaran #3 dalam `05_aset/rujukan/gaya-pilihan/`
+> (`gaya.html`, gaya `anime`): garis coklat gelap nipis, bayang cel 2 tona bertepi keras di bawah-kanan, mata anime
+> besar berkilat (iris coklat berkecerunan, 2 kilauan, bulu mata atas tebal), rambut berjejeri, sinar cahaya & suar lensa.
+>
+> Gaya sebelum ini (arkib, EP009–EP012): **2D flat vektor seperti EP009 v3** — dihasilkan dengan kit
 > `remotion/src/flat/` (enjin `remotion-2d`). Watak vektor pandangan 3/4 bergaris luar bersih sekata, warna
 > rata dengan satu ton bayang, mata putih bujur, hidung bulat kecil; latar ilustrasi rata tanpa garis luar,
 > berlapis (paralaks) dan kabur lembut bila kamera zum; sari kata Anton huruf besar dengan bayang lembut.

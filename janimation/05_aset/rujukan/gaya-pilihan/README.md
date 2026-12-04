@@ -16,4 +16,4 @@ boleh memilih gaya tetap saluran TikTok. Lakaran: `senarai-gaya.jpg`.
 | 9 | Pixel art retro | Babak dirender 135×240 lalu dibesarkan tanpa pelicinan |
 
 Jana semula: `NODE_PATH=$(npm root -g) node snap.cjs` (dalam folder ini; keluarkan `g_*.png`).
-Selepas pengguna memilih, gaya terpilih dikemas kini dalam `CLAUDE.md` (Standard Produksi → Gaya) dan kit Remotion.
+**Pilihan pengguna (2026-12-04): #3 Anime cel-shade** — direkodkan dalam `CLAUDE.md` (Standard Produksi → Gaya) dan `00_bible/gaya-visual.md`.

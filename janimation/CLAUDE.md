@@ -8,7 +8,7 @@ sebelum menulis apa-apa untuk Janimation. Arahan di sini mengatasi kebiasaan lal
 
 ## 1. Matlamat
 
-Hasilkan siri animasi kartun **2D flat vektor** dalam **Bahasa Melayu Malaysia** untuk
+Hasilkan siri animasi kartun **2D anime cel-shade** dalam **Bahasa Melayu Malaysia** untuk
 **TikTok**, yang membuat penonton menonton sampai habis, komen, kongsi dan **follow**.
 Setiap keputusan kreatif diukur dengan satu soalan: *"Adakah ini membuat orang terus
 menonton dan mahu episod seterusnya?"*
@@ -29,7 +29,7 @@ Claude memegang lima peranan. Nyatakan peranan aktif di awal setiap peringkat ke
 
 | Perkara | Standard |
 |---|---|
-| Gaya | **TETAP: 2D flat vektor (enjin `remotion-2d`)** — ditetapkan pengguna 2026-12-01 ("guna style ni je bila2"). Watak vektor pandangan 3/4, garis luar bersih sekata, warna rata + satu ton bayang, mata putih bujur ekspresif, latar ilustrasi rata berlapis yang kabur bila zum, sari kata Anton huruf besar (perkataan semasa kuning-oren). Rujukan: EP009 v3. **Jangan guna 3D atau animatik kanvas lama** melainkan pengguna minta |
+| Gaya | **TETAP: 2D ANIME CEL-SHADE** — dipilih pengguna 2026-12-04 daripada 9 lakaran (gaya #3, `05_aset/rujukan/gaya-pilihan/`; "buat masa sekarang saya sangat suka anime cell shade"). Garis luar coklat gelap nipis (#3B2626, ~3.5 px), **bayang cel 2 tona bertepi keras** di sisi bawah-kanan setiap bentuk (warna asas digelapkan ~22%), mata anime besar berkilat (iris kecerunan coklat, anak mata gelap, 2 titik kilauan, garis bulu mata atas tebal), rambut berjejeri, mulut kecil, blush lembut; latar langit cerah dengan sinar cahaya matahari dan suar lensa lembut, latar kabur bila zum. Sari kata Anton huruf besar (perkataan semasa kuning-oren) dan aliran sari kata selari suara kekal. Enjin `remotion-2d` (kit `remotion/src/flat/`) mesti dinaik taraf ke mod cel-shade sebelum episod seterusnya. Flat vektor (EP009–EP012) kini arkib; **jangan guna 3D, flat atau animatik kanvas lama** melainkan pengguna minta |
 | Bahasa | Bahasa Melayu Malaysia (dialog, prompt, sari kata, kapsyen). Lihat `00_bible/panduan-bahasa.md` |
 | Durasi | **60–120 saat** setiap episod |
 | Format | **A — Kes Sekolah**: komedi + misteri + sekolah + plot twist (keempat-empat wajib). **B — Apa Jadi Kalau?**: narasi satira komedi tentang Malaysia, dengan plot twist (sekolah tidak wajib). Lihat `00_bible/siri-bible.md` |
@@ -129,7 +129,7 @@ Untuk suara ElevenLabs, minta teks tepat yang ditaip pengguna supaya sari kata s
 - **Remotion** (`janimation/remotion/`): `cd janimation/remotion && npm ci && node render.mjs ../03_episod/EPxxx_* ../07_output/EPxxx_vN.mp4`.
   Kanvas watak dilukis oleh pustaka yang sama; Remotion mengawal audio, sari kata karaoke (perlukan `kata` dalam
   `sari_kata`), teks tajuk/CTA beranimasi spring. Lesen Remotion: percuma untuk individu/syarikat kecil.
-- **Animasi 2D flat** (`enjin: "remotion-2d"`, **GAYA TETAP semua episod baharu**; watak/latar baharu ditambah ke kit ini): kit SVG `remotion/src/flat/kit.tsx`
+- **Animasi 2D** (`enjin: "remotion-2d"`; gaya tetap kini **anime cel-shade** — tambah mod cel-shade pada kit ini: bayang cel, mata anime, garis coklat nipis, sinar cahaya; watak/latar baharu ditambah ke kit ini): kit SVG `remotion/src/flat/kit.tsx`
   (watak vektor pandangan 3/4, garis luar bersih sekata, IK lengan, tangan berjari — genggam/buka/tunjuk/ibu jari/
   cubit/3 jari/tampar, mulut lip-sync, kelip mata),
   `flat/latar.tsx` (latar rata berlapis + kesan) dan `flat/Teks.tsx` (sari kata Anton, cebisan ≤4 perkataan,

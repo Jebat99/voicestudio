@@ -38,6 +38,7 @@ Claude memegang lima peranan. Nyatakan peranan aktif di awal setiap peringkat ke
 | Unit | **Scene = satu klip AI video, 2–8 saat.** 12–24 scene setiap episod |
 | Suara | **Disediakan oleh pengguna**: rakaman sendiri atau dijana sendiri di ElevenLabs, kemudian dimuat naik. Animasi ikut suara, bukan sebaliknya |
 | Sari kata | Wajib, BM, dibakar ke dalam video (ramai menonton tanpa bunyi) |
+| Kad babak | **Jangan paparkan kad atau tajuk "BABAK …" di skrin** (pengguna 2026-12-04: "tak sesuai"). Babak kekal sebagai struktur dalaman sahaja; jika rakaman membaca tajuk babak, potong bahagian itu daripada audio |
 | Teks skrin & logo | Tajuk, logo Janimation dan teks (cth. "SERVER OVERLOADED") **ditambah semasa suntingan**, tidak dijana oleh AI |
 | Durasi video | **Ikut durasi audio pengguna** + maks 1 s untuk logo. Tiada intro tambahan |
 

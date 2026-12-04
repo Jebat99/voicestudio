@@ -13,4 +13,5 @@
 | Penutup | Freeze frame wajah Bella → skrin hitam "ADAKAH BELLA AKAN TERBONGKAR?" / "EPISOD 3: TOPENG DIA DAH TERBUKA" → kad FOLLOW berlogo **pendek** (seiring suara "Jangan lupa follow Janimation") |
 | Penambahbaikan animasi | Bentuk badan lelaki/perempuan, garis lipatan baju, tali pinggang, leher anime, goyang hidup (idle), peralihan pose diadun, kamera "mendarat" licin setiap syot |
 | Watak baharu | AMIR (kawan berhud hijau dari EP013), RAKAN-KUMPULAN (imbas kembali) |
-| Durasi | 74.7 s (suara 74.3 s + 0.4 s) |
+| Paparan | **Tiada kad atau tajuk "BABAK"** di skrin (permintaan pengguna 2026-12-04); babak hanya untuk struktur dalaman |
+| Durasi | 72.7 s (suara 72.4 s + 0.4 s) |

@@ -16,7 +16,7 @@
 
 ---
 
-### SH01 — Senyum sinis (1.9 s · 00:00.0–00:01.9)
+### SH01 — Senyum sinis (1.2 s · 00:00.0–00:01.2)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -44,7 +44,7 @@ lantai papan kayu; kekal sama sepanjang siri empat episod.
 [PENCAHAYAAN] Cahaya petang jingga atau cahaya malam biru keunguan, bayang panjang dan tajam, vignet
 gelap di tepi bingkai, kontras tinggi, kabus nipis.
 
-[TEKNIKAL] Menegak 9:16, 1.9 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 1.2 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -53,7 +53,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 0.12–1.82 s · SFX:  · Sari kata: — · 
+**Suntingan:** suara 0.16–2.00 s · SFX:  · Sari kata: Kalau aku nak Haziq jadi milik aku, · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -61,7 +61,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH02 — Gambar Haziq & Mira (2.4 s · 00:01.9–00:04.3)
+### SH02 — Gambar Haziq & Mira (1.2 s · 00:01.2–00:02.4)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -89,7 +89,7 @@ lantai papan kayu; kekal sama sepanjang siri empat episod.
 [PENCAHAYAAN] Cahaya petang jingga atau cahaya malam biru keunguan, bayang panjang dan tajam, vignet
 gelap di tepi bingkai, kontras tinggi, kabus nipis.
 
-[TEKNIKAL] Menegak 9:16, 2.4 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 1.2 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -98,7 +98,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 2.10–3.96 s · SFX:  · Sari kata: Kalau aku nak Haziq jadi milik aku, · 
+**Suntingan:** suara — · SFX:  · Sari kata: — · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -106,7 +106,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH03 — Mira dari jauh (3.1 s · 00:04.3–00:07.5)
+### SH03 — Mira dari jauh (3.1 s · 00:02.4–00:05.5)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -147,7 +147,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 4.50–7.26 s · SFX:  · Sari kata: aku kena pastikan Mira tak ada dalam hidup dia. · 
+**Suntingan:** suara 2.54–5.32 s · SFX:  · Sari kata: aku kena pastikan Mira tak ada dalam hidup dia. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -155,7 +155,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH04 — Bisikan (OTS) (3.7 s · 00:07.5–00:11.2)
+### SH04 — Bisikan (OTS) (3.7 s · 00:05.5–00:09.2)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -196,7 +196,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 7.58–10.96 s · SFX:  · Sari kata: Eh Haziq! Aku rasa kau patut tahu sesuatu tentang Mira. · 
+**Suntingan:** suara 5.64–9.00 s · SFX:  · Sari kata: Eh Haziq! Aku rasa kau patut tahu sesuatu tentang Mira. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -204,7 +204,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH05 — Apa dia? (1.2 s · 00:11.2–00:12.4)
+### SH05 — Apa dia? (1.2 s · 00:09.2–00:10.4)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -240,7 +240,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 11.28–11.64 s · SFX:  · Sari kata: Apa dia? · 
+**Suntingan:** suara 9.34–9.68 s · SFX:  · Sari kata: Apa dia? · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -248,7 +248,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH06 — Tak sampai hati (3.0 s · 00:12.4–00:15.4)
+### SH06 — Tak sampai hati (3.0 s · 00:10.4–00:13.5)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -285,7 +285,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 12.52–15.08 s · SFX:  · Sari kata: Sebenarnya aku tak sampai hati nak cerita… · 
+**Suntingan:** suara 10.56–13.12 s · SFX:  · Sari kata: Sebenarnya aku tak sampai hati nak cerita… · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -293,7 +293,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH07 — Kau berhak tahu (2.5 s · 00:15.4–00:17.9)
+### SH07 — Kau berhak tahu (2.5 s · 00:13.5–00:16.0)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -334,7 +334,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 15.50–17.66 s · SFX:  · Sari kata: tapi aku rasa kau berhak tahu. · 
+**Suntingan:** suara 13.56–15.74 s · SFX:  · Sari kata: tapi aku rasa kau berhak tahu. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -342,7 +342,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH08 — Imbas kembali versi Bella (2.8 s · 00:17.9–00:20.7)
+### SH08 — Imbas kembali versi Bella (2.8 s · 00:16.0–00:18.8)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -378,7 +378,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 18.04–20.54 s · SFX:  · Sari kata: Aku nampak Mira keluar dengan lelaki lain semalam. · 
+**Suntingan:** suara 16.10–18.60 s · SFX:  · Sari kata: Aku nampak Mira keluar dengan lelaki lain semalam. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -386,7 +386,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH09 — Tak nak masuk campur (1.4 s · 00:20.7–00:22.2)
+### SH09 — Tak nak masuk campur (1.4 s · 00:18.8–00:20.2)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -422,7 +422,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 20.86–24.90 s · SFX:  · Sari kata: Aku tak nak masuk campur, tapi aku rasa kau kena berhati-hati. · 
+**Suntingan:** suara 18.92–22.92 s · SFX:  · Sari kata: Aku tak nak masuk campur, tapi aku rasa kau kena berhati-hati. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -430,7 +430,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH10 — Haziq genggam telefon (3.0 s · 00:22.2–00:25.1)
+### SH10 — Haziq genggam telefon (2.9 s · 00:20.2–00:23.1)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -456,7 +456,7 @@ lantai papan kayu; kekal sama sepanjang siri empat episod.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 3.0 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 2.9 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -473,7 +473,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH11 — Seriuslah? (1.8 s · 00:25.1–00:26.9)
+### SH11 — Seriuslah? (1.8 s · 00:23.1–00:24.9)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -508,7 +508,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 25.26–26.64 s · SFX:  · Sari kata: Seriuslah? Kau pasti? · 
+**Suntingan:** suara 23.28–24.70 s · SFX:  · Sari kata: Seriuslah? Kau pasti? · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -516,7 +516,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH12 — Tak nak kau terluka (1.8 s · 00:26.9–00:28.7)
+### SH12 — Tak nak kau terluka (1.8 s · 00:24.9–00:26.7)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -552,7 +552,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 27.04–28.58 s · SFX:  · Sari kata: Aku tak nak kau terluka, Haziq. · 
+**Suntingan:** suara 25.08–26.64 s · SFX:  · Sari kata: Aku tak nak kau terluka, Haziq. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -560,7 +560,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH13 — Sayang sebagai kawan (3.1 s · 00:28.7–00:31.8)
+### SH13 — Sayang sebagai kawan (3.1 s · 00:26.7–00:29.8)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -600,7 +600,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 28.82–31.66 s · SFX:  · Sari kata: Aku cakap ni sebab aku sayangkan kau sebagai kawan. · 
+**Suntingan:** suara 26.88–29.72 s · SFX:  · Sari kata: Aku cakap ni sebab aku sayangkan kau sebagai kawan. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -608,7 +608,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH14 — Kenapa tak balas mesej? (2.8 s · 00:31.8–00:34.5)
+### SH14 — Kenapa tak balas mesej? (2.8 s · 00:29.8–00:32.6)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -652,7 +652,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 31.94–34.32 s · SFX:  · Sari kata: Haziq, kenapa awak tiba-tiba tak balas mesej saya? · 
+**Suntingan:** suara 29.98–32.36 s · SFX:  · Sari kata: Haziq, kenapa awak tiba-tiba tak balas mesej saya? · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -660,7 +660,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH15 — Kau ingat aku tak tahu? (2.8 s · 00:34.5–00:37.3)
+### SH15 — Kau ingat aku tak tahu? (2.8 s · 00:32.6–00:35.4)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -695,7 +695,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 34.70–37.20 s · SFX:  · Sari kata: Kau ingat aku tak tahu kau keluar dengan lelaki lain semalam? · 
+**Suntingan:** suara 32.74–35.24 s · SFX:  · Sari kata: Kau ingat aku tak tahu kau keluar dengan lelaki lain semalam? · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -703,7 +703,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH16 — Apa?! (2.3 s · 00:37.3–00:39.6)
+### SH16 — Apa?! (2.3 s · 00:35.4–00:37.7)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -738,7 +738,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 37.48–39.32 s · SFX:  · Sari kata: Apa?! Dia kawan kumpulan saya! · 
+**Suntingan:** suara 35.52–37.38 s · SFX:  · Sari kata: Apa?! Dia kawan kumpulan saya! · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -746,7 +746,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH17 — Tak payah menipu (2.1 s · 00:39.6–00:41.7)
+### SH17 — Tak payah menipu (2.1 s · 00:37.7–00:39.8)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -790,7 +790,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 39.78–41.46 s · SFX:  · Sari kata: Mira, tak payahlah nak menipu. · 
+**Suntingan:** suara 37.84–39.50 s · SFX:  · Sari kata: Mira, tak payahlah nak menipu. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -798,7 +798,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH18 — Salahkan orang lain (4.0 s · 00:41.7–00:45.7)
+### SH18 — Salahkan orang lain (4.0 s · 00:39.8–00:43.7)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -842,7 +842,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 41.86–45.52 s · SFX:  · Sari kata: Aku sendiri dah cuba lindungi kau, tapi kau masih nak salahkan orang lain. · 
+**Suntingan:** suara 39.90–43.56 s · SFX:  · Sari kata: Aku sendiri dah cuba lindungi kau, tapi kau masih nak salahkan orang lain. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -850,7 +850,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH19 — Bella! Kenapa?! (1.5 s · 00:45.7–00:47.2)
+### SH19 — Bella! Kenapa?! (1.5 s · 00:43.7–00:45.2)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -885,7 +885,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 45.84–48.10 s · SFX:  · Sari kata: Bella! Kenapa kau buat macam ni dekat aku?! · 
+**Suntingan:** suara 43.88–46.18 s · SFX:  · Sari kata: Bella! Kenapa kau buat macam ni dekat aku?! · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -893,7 +893,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH20 — Senyum sinis seketika (1.6 s · 00:47.2–00:48.8)
+### SH20 — Senyum sinis seketika (1.7 s · 00:45.2–00:46.9)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -920,7 +920,7 @@ lantai papan kayu; kekal sama sepanjang siri empat episod.
 
 [PENCAHAYAAN] Cahaya matahari pagi yang terang dan hangat, bayang lembut, warna kuning dan biru ceria.
 
-[TEKNIKAL] Menegak 9:16, 1.6 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 1.7 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -937,7 +937,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH21 — Sudahlah Haziq (3.9 s · 00:48.8–00:52.7)
+### SH21 — Sudahlah Haziq (3.8 s · 00:46.9–00:50.7)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -969,7 +969,7 @@ lantai papan kayu; kekal sama sepanjang siri empat episod.
 [PENCAHAYAAN] Cahaya petang jingga atau cahaya malam biru keunguan, bayang panjang dan tajam, vignet
 gelap di tepi bingkai, kontras tinggi, kabus nipis.
 
-[TEKNIKAL] Menegak 9:16, 3.9 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 3.8 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: ya, tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -978,7 +978,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 48.98–52.44 s · SFX:  · Sari kata: Sudahlah Haziq. Jangan buang masa dengan orang yang tak hargai kau. · 
+**Suntingan:** suara 47.06–50.50 s · SFX:  · Sari kata: Sudahlah Haziq. Jangan buang masa dengan orang yang tak hargai kau. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -986,7 +986,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH22 — Pegang tangan (1.8 s · 00:52.7–00:54.5)
+### SH22 — Pegang tangan (1.8 s · 00:50.7–00:52.6)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -1027,7 +1027,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 52.80–54.40 s · SFX:  · Sari kata: Aku sentiasa ada untuk kau. · 
+**Suntingan:** suara 50.86–52.46 s · SFX:  · Sari kata: Aku sentiasa ada untuk kau. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -1035,7 +1035,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH23 — Terima kasih Bella (2.6 s · 00:54.5–00:57.1)
+### SH23 — Terima kasih Bella (2.6 s · 00:52.6–00:55.1)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -1071,7 +1071,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 54.62–56.94 s · SFX:  · Sari kata: Terima kasih Bella. Nasib baik ada kau. · 
+**Suntingan:** suara 52.68–54.96 s · SFX:  · Sari kata: Terima kasih Bella. Nasib baik ada kau. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -1079,7 +1079,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH24 — Amir dari jauh (3.7 s · 00:57.1–01:00.8)
+### SH24 — Amir dari jauh (3.7 s · 00:55.1–00:58.8)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -1124,7 +1124,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 57.22–60.64 s · SFX:  · Sari kata: Dari jauh, Amir melihat mereka sambil memegang telefon. · 
+**Suntingan:** suara 55.26–58.70 s · SFX:  · Sari kata: Dari jauh, Amir melihat mereka sambil memegang telefon. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -1132,7 +1132,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH25 — Aku tahu apa Bella buat (3.0 s · 01:00.8–01:03.8)
+### SH25 — Aku tahu apa Bella buat (3.1 s · 00:58.8–01:01.9)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -1159,7 +1159,7 @@ lantai papan kayu; kekal sama sepanjang siri empat episod.
 [PENCAHAYAAN] Cahaya petang jingga atau cahaya malam biru keunguan, bayang panjang dan tajam, vignet
 gelap di tepi bingkai, kontras tinggi, kabus nipis.
 
-[TEKNIKAL] Menegak 9:16, 3.0 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
+[TEKNIKAL] Menegak 9:16, 3.1 saat (jana 5 saat, potong semasa suntingan), subjek di tengah bingkai, bahagian bawah dan kanan bingkai kosong daripada butiran penting, mulut bercakap: tidak (narasi luar skrin), tiada teks atau huruf dalam visual.
 
 [NEGATIF] Elakkan: gaya 3D, realistik, fotografi, claymation, gaya Barat atau Disney,
 teks, huruf, logo, tera air, sari kata dalam visual, jari berlebihan atau cacat, anggota
@@ -1168,7 +1168,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 60.94–63.74 s · SFX:  · Sari kata: Eh, kejap… aku rasa aku tahu apa yang Bella buat. · 
+**Suntingan:** suara 58.98–61.80 s · SFX:  · Sari kata: Eh, kejap… aku rasa aku tahu apa yang Bella buat. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -1176,7 +1176,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH26 — Rakaman di telefon Amir (3.0 s · 01:03.8–01:06.8)
+### SH26 — Rakaman di telefon Amir (3.0 s · 01:01.9–01:04.9)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -1212,7 +1212,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 63.98–66.74 s · SFX:  · Sari kata: Amir membuka telefon dan melihat satu rakaman. · 
+**Suntingan:** suara 62.04–64.78 s · SFX:  · Sari kata: Amir membuka telefon dan melihat satu rakaman. · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -1220,7 +1220,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH27 — Habislah kau Bella (3.1 s · 01:06.8–01:10.0)
+### SH27 — Habislah kau Bella (3.1 s · 01:04.9–01:08.0)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -1256,7 +1256,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 66.96–69.80 s · SFX:  · Sari kata: Kalau Haziq tengok video ni, habislah kau Bella! · 
+**Suntingan:** suara 65.02–67.84 s · SFX:  · Sari kata: Kalau Haziq tengok video ni, habislah kau Bella! · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -1264,7 +1264,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH28 — Freeze frame Bella (2.4 s · 01:10.0–01:12.4)
+### SH28 — Freeze frame Bella (2.4 s · 01:08.0–01:10.4)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -1301,7 +1301,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 70.16–72.20 s · SFX:  · Sari kata: Apakah yang Amir nampak sebenarnya? · 
+**Suntingan:** suara 68.20–70.22 s · SFX:  · Sari kata: Apakah yang Amir nampak sebenarnya? · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|
@@ -1309,7 +1309,7 @@ belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 
 ---
 
-### SH29 — Follow Janimation (2.3 s · 01:12.4–01:14.7)
+### SH29 — Follow Janimation (2.3 s · 01:10.4–01:12.7)
 
 ```
 [GAYA] Animasi kartun 2D gaya anime moden, garisan luar bersih berwarna coklat kehitaman,
@@ -1346,7 +1346,7 @@ watak tambahan yang tidak diminta, kabur bergerak berlebihan, bingkai berkelip, 
 belakang berubah di tengah klip, kualiti rendah, pecah piksel.
 ```
 
-**Suntingan:** suara 72.50–74.28 s · SFX:  · Sari kata: Jangan lupa follow Janimation! · 
+**Suntingan:** suara 70.54–72.32 s · SFX:  · Sari kata: — · 
 
 | Versi | Alat | Keputusan | Catatan |
 |---|---|---|---|

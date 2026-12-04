@@ -26,7 +26,7 @@ export const EP014Flat: React.FC<{ T: number; data: any; talk: (who: string, T: 
   const S = data.scene as any[]; const sh = S.find((x) => Treal < x.tamat) || S[S.length - 1]; const id = sh.id;
   const subs = data.sari_kata as any[];
   const W = (li: number, wi = 0) => subs[li].kata[wi].mula;
-  const FREEZE = W(25, 1); // freeze frame wajah Bella
+  const FREEZE = W(24, 1); // freeze frame wajah Bella
   const T = id === "SH28" && Treal >= FREEZE ? FREEZE : Treal;
   const lt = T - sh.mula, d = sh.tamat - sh.mula, k = clamp(lt / d);
   const tb = talk("B", T), th = talk("H", T), tm = talk("M", T), ta = talk("A", T);
@@ -63,7 +63,7 @@ export const EP014Flat: React.FC<{ T: number; data: any; talk: (who: string, T: 
       <rect x={-276} y={-576} width={552} height={1152} fill="#6A1B4D" opacity={0.12 * prog(lt, 1.2, 2.2)} />
     </g>); }
   if (id === "SH03") { M.show = true; M.x = mix(1150, 900, eio(k)); M.y = 1430; M.s = 0.72; M.pose = { walk: T * 8, nearT: [86, -120], farT: [64, -112], nearHand: "open", farHand: "open" }; M.face = { eyes: "happy", mouth: "smile" };
-    const w = ease(W(2, 6) - 0.3, W(2, 6) + 0.4); B.face = w < 0.5 ? { eyes: "half", brow: "angry", mouth: "smirk", look: [1, 0] } : { eyes: "normal", brow: "sad", mouth: "frown", look: [0.8, 0] };
+    const w = ease(W(1, 6) - 0.3, W(1, 6) + 0.4); B.face = w < 0.5 ? { eyes: "half", brow: "angry", mouth: "smirk", look: [1, 0] } : { eyes: "normal", brow: "sad", mouth: "frown", look: [0.8, 0] };
     cam = { x: mix(560, 640, eio(k)), y: 1070, z: 1.45 }; }
   if (id === "SH04") { const lean = ease(sh.mula, sh.mula + 0.6); B.pose.lean = 14 * lean; H.back = true; H.x = 900; H.y = 1960; H.s = 1.3; H.sit = 0;
     B.face = { talk: tb, eyes: "normal", brow: "sad", mouth: "smile", look: [0.6, 0] }; const hb = hd(B); B.pose.nearT = tg(B, hb[0] + 80, hb[1] + 110); B.pose.nearHand = "open";
@@ -83,7 +83,7 @@ export const EP014Flat: React.FC<{ T: number; data: any; talk: (who: string, T: 
   if (id === "SH11") { H.pose.nearT = tg(H, H.x - 120, 1080); H.pose.nearHand = "telefon"; H.face = { talk: th, eyes: "half", brow: "sad", mouth: "flat", look: [-0.8, 0] }; cam = closeOn(H, 2.1, 140); }
   if (id === "SH12") { B.face = { talk: tb, eyes: "normal", brow: "up", mouth: "smile", blush: 0.6, look: [0.7, -0.1] }; const hb = hd(B);
     sparks.push([hb[0] + 150, hb[1] - 120, (T * 0.9) % 1, "#FFFFFF"], [hb[0] - 140, hb[1] - 60, (T * 0.9 + 0.5) % 1, "#FFD1E3"]); cam = closeOn(B, mix(2.1, 2.3, eio(k)), 140); }
-  if (id === "SH13") { const smug = ease(W(11, 6) - 0.1, W(11, 6) + 0.3) * (1 - ease(sh.tamat - 0.5, sh.tamat - 0.1));
+  if (id === "SH13") { const smug = ease(W(10, 6) - 0.1, W(10, 6) + 0.3) * (1 - ease(sh.tamat - 0.5, sh.tamat - 0.1));
     B.pose.head = mix(8, 0, smug); B.face = smug > 0.5 ? { talk: tb, eyes: "half", brow: "angry", mouth: "smirk", look: [-0.4, 0.2] } : { talk: tb, eyes: "sad", brow: "sad", mouth: "frown", look: [0.2, 0.8] };
     H.pose.nearT = tg(H, H.x - 120, 1100); H.pose.nearHand = "telefon"; H.face = { eyes: "half", brow: "angry", mouth: "flat", look: [0, 0.8] }; H.pose.head = 8;
     cam = { x: 545, y: 1060, z: 1.5 + 0.25 * smug }; }
@@ -95,7 +95,7 @@ export const EP014Flat: React.FC<{ T: number; data: any; talk: (who: string, T: 
     const conf = ease(sh.mula + 0.8, sh.mula + 1.3); M.face = conf < 0.5 ? { talk: tm, eyes: "happy", mouth: "smile", blush: 0.4 } : { talk: tm, eyes: "normal", brow: "sad", mouth: "frown" };
     cam = { x: mix(900, 850, eio(k)), y: 1060, z: 1.45 }; }
   if (id === "SH15") { H.face = { talk: th, eyes: "angry", brow: "angry", mouth: "frown", vein: 0.6 }; H.pose.lean = -4; cam = closeOn(H, mix(1.9, 2.15, eio(k)), 140); shake = 2; }
-  if (id === "SH16") { const ap = W(14, 0), z = eo(prog(T, ap - 0.08, ap + 0.12)); laju = T < ap + 0.6 ? 1 : 0;
+  if (id === "SH16") { const ap = W(13, 0), z = eo(prog(T, ap - 0.08, ap + 0.12)); laju = T < ap + 0.6 ? 1 : 0;
     M.face = { talk: tm, eyes: T < ap + 0.6 ? "shock" : "sad", brow: T < ap + 0.6 ? "up" : "angry", tears: prog(T, ap + 0.4, ap + 1.4) * 0.6 }; M.pose = { nearT: [70, -170], nearHand: "open", farT: [60, -110] };
     cam = closeOn(M, mix(1.7, 2.6, z) * (1 + 0.06 * hit(ap)), 140); shake = hit(ap, 0.4) * 12; }
   if (id === "SH17") { const st = ease(sh.mula, sh.mula + 0.45); B.sit = 1 - st; B.x = mix(430, 760, st); B.flip = 1; B.pose = { near: [mix(20, 110, st), mix(20, 40, st)], far: [mix(20, 90, st), 30], nearHand: "open", farHand: "open" };
@@ -119,7 +119,7 @@ export const EP014Flat: React.FC<{ T: number; data: any; talk: (who: string, T: 
     A.pose = { nearT: [130, -200], nearHand: "telefon" }; A.face = { eyes: "half", brow: "flat", mouth: "flat", look: [0.5, 0.2] };
     cam = { x: mix(565, 700, eio(k)), y: mix(1060, 1180, eio(k)), z: mix(1.5, 0.95, eio(k)) }; malap = 0.15; }
   if (id === "SH25") { A.show = true; A.x = 640; A.y = G + 20; A.s = 1.05; B.show = false; H.show = false; A.pose = { nearT: [130, -200], nearHand: "telefon" };
-    const r = ease(W(22, 2) - 0.2, W(22, 2) + 0.3); A.face = { eyes: r > 0.5 ? "shock" : "half", brow: r > 0.5 ? "up" : "angry", mouth: r > 0.5 ? "o" : "flat", look: [0.5, 0.1] }; cam = closeOn(A, mix(1.9, 2.15, eio(k)), 150); malap = 0.2; vignette = 0.45; }
+    const r = ease(W(21, 2) - 0.2, W(21, 2) + 0.3); A.face = { eyes: r > 0.5 ? "shock" : "half", brow: r > 0.5 ? "up" : "angry", mouth: r > 0.5 ? "o" : "flat", look: [0.5, 0.1] }; cam = closeOn(A, mix(1.9, 2.15, eio(k)), 150); malap = 0.2; vignette = 0.45; }
   if (id === "SH26") { phoneK = eo(prog(lt, 0, 0.45)); const play = prog(lt, 0.6, d);
     phoneIsi = (<g>
       <rect x={-276} y={-576} width={552} height={1152} fill="#000" />

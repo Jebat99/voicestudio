@@ -1,6 +1,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import {
-  AbsoluteFill, Audio, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig,
+  AbsoluteFill, Audio, Img, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
 
 // Watak & latar dilukis oleh pustaka kanvas Janimation (alat/animatik/*.js, 03_episod/<ep>/animatik.js).
@@ -111,13 +111,28 @@ const Berita: React.FC<{ o: Ov; T: number; fps: number }> = ({ o, T, fps }) => {
     </div>
   );
 };
-export const Overlays: React.FC<{ list: Ov[]; T: number; fps: number; flat?: boolean }> = ({ list, T, fps, flat }) => {
+export const Overlays: React.FC<{ list: Ov[]; T: number; fps: number; flat?: boolean; ep?: string }> = ({ list, T, fps, flat, ep }) => {
   // flat: tipografi gaya Anton + bayang lembut (animasi 2D flat); lalai: Inter tebal bergaris hitam.
   const F_ = flat ? "Anton, Inter, 'Noto Color Emoji', sans-serif" : FONT, W_ = flat ? 400 : 900;
   const ts_ = (px: number): React.CSSProperties => flat ? { textShadow: "0 6px 0 rgba(20,14,24,.75), 0 0 26px rgba(0,0,0,.45)", WebkitTextStroke: `${Math.max(3, px * 0.25)}px #1A1220`, paintOrder: "stroke fill" as any } : stroke(px);
   return (
   <>
     {list.filter((o) => T >= o.mula && T < o.tamat).map((o, i) => {
+      if (o.jenis === "teks-hitam") { const bgk = interpolate(T, [o.mula, o.mula + 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        return (<div key={i} style={{ position: "absolute", inset: 0, background: `rgba(6,4,10,${bgk})`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 26 }}>
+          <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 45%, rgba(200,20,40,.28), rgba(0,0,0,0) 60%)", opacity: bgk }} />
+          {o.baris.map((b: any, j: number) => { const t0 = b.masa ?? o.mula; if (T < t0) return null; const k = sp(T, t0, fps, 9), g = T - t0 < 0.25 ? Math.sin(T * 90) * 10 * (1 - (T - t0) / 0.25) : 0;
+            return <div key={j} style={{ fontFamily: F_, fontSize: b.saiz || 120, lineHeight: 1.05, color: b.warna || "#FFFFFF", textAlign: "center", transform: `translateX(${g}px) scale(${k})`, textShadow: `${-g * 0.6}px 0 #FF1744, ${g * 0.6}px 0 #00E5FF, 0 0 30px rgba(255,23,68,.45)`, letterSpacing: 2, padding: "0 40px" }}>{b.teks}</div>; })}
+        </div>); }
+      if (o.jenis === "logo-follow") { const k = sp(T, o.mula, fps, 11), k2 = sp(T, o.mula + 0.35, fps, 10), pulse = 1 + 0.03 * Math.sin((T - o.mula) * 7);
+        return (<div key={i} style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 42%, #3a0a12 0%, #0b0608 62%)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 34, opacity: interpolate(T, [o.mula, o.mula + 0.1], [0, 1], { extrapolateRight: "clamp" }) }}>
+          {[...Array(14)].map((_, j) => { const a = (j / 14) * Math.PI * 2 + (T - o.mula) * 0.6; return <div key={j} style={{ position: "absolute", left: 540 + Math.cos(a) * 470 - 6, top: 800 + Math.sin(a) * 470 - 6, width: 12, height: 12, borderRadius: 99, background: j % 2 ? "#FF1744" : "#FFFFFF", opacity: 0.7 * k }} />; })}
+          <div style={{ width: 700, height: 700, borderRadius: 999, boxShadow: `0 0 ${60 * pulse}px rgba(255,23,68,.85), 0 0 160px rgba(255,23,68,.45)`, transform: `scale(${k * pulse}) rotate(${(1 - k) * -40}deg)`, overflow: "hidden", border: "8px solid #FF1744" }}>
+            {ep && <Img src={staticFile(`${ep}/${o.logo || "logo.png"}`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />}
+          </div>
+          <div style={{ transform: `scale(${k2})`, background: "linear-gradient(180deg,#FF2D55,#D50032)", color: "#fff", fontFamily: F_, fontSize: 84, padding: "14px 54px", borderRadius: 999, border: "6px solid #fff", boxShadow: "0 10px 0 rgba(0,0,0,.5)", letterSpacing: 2 }}>🔔 FOLLOW JANIMATION</div>
+          <div style={{ fontFamily: F_, fontSize: 52, color: "#FFD23F", opacity: k2, textAlign: "center", ...ts_(5) }}>{o.teks}</div>
+        </div>); }
       if (o.jenis === "kad-nama") { const k = sp(T, o.mula, fps, 11), out = interpolate(T, [o.tamat - 0.2, o.tamat], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
         const shine = ((T - o.mula) * 1.4) % 1.6;
         return (<div key={i} style={{ position: "absolute", top: o.y ?? 240, left: 0, width: 1080, display: "flex", justifyContent: "center", opacity: out }}>

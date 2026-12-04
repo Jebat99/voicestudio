@@ -6,9 +6,11 @@ import { EP009Flat } from "./flat/EP009";
 import { EP010Flat } from "./flat/EP010";
 import { EP011Flat } from "./flat/EP011";
 import { EP012Flat } from "./flat/EP012";
+import { EP013Flat } from "./flat/EP013";
+import { setGaya } from "./flat/kit";
 
 // Episod 2D "flat": watak & latar vektor SVG (src/flat/), sari kata gaya TikTok (Anton) seiring masa perkataan.
-const ADEGAN: Record<string, React.FC<any>> = { "EP009_kau-orang-selangor": EP009Flat, "EP010_loghat-perlis": EP010Flat, "EP011_loghat-penang": EP011Flat, "EP012_hensem-umt": EP012Flat };
+const ADEGAN: Record<string, React.FC<any>> = { "EP009_kau-orang-selangor": EP009Flat, "EP010_loghat-perlis": EP010Flat, "EP011_loghat-penang": EP011Flat, "EP012_hensem-umt": EP012Flat, "EP013_kawan-tikam-belakang-1": EP013Flat };
 
 export const EpisodFlat: React.FC<{ ep: string }> = ({ ep }) => {
   const frame = useCurrentFrame();
@@ -32,12 +34,13 @@ export const EpisodFlat: React.FC<{ ep: string }> = ({ ep }) => {
     }
     return 0;
   };
+  setGaya(data?.episod?.gaya === "anime" ? "anime" : "flat"); // gaya ditetapkan per episod (sebelum lukis)
   const Scene = ADEGAN[ep];
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       {data && Scene && <Scene T={T} data={data} talk={talk} />}
       {data && <>
-        <Overlays list={data.overlay || []} T={T} fps={fps} flat />
+        <Overlays list={data.overlay || []} T={T} fps={fps} flat ep={ep} />
         <SarikataFlat subs={data.sari_kata || []} T={T} fps={fps} tags={data.label} />
       </>}
       <Audio src={staticFile(`${ep}/campuran.wav`)} />

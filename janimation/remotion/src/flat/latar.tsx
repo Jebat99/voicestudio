@@ -465,3 +465,65 @@ export const Camar: React.FC<{ t: number; n?: number }> = ({ t, n = 4 }) => (
 export const Lampu: React.FC<{ x: number; y: number; k: number; w?: number }> = ({ x, y, k, w = 300 }) => k <= 0 ? null : (
   <g opacity={k}><path d={`M ${x - 40} -400 L ${x + 40} -400 L ${x + w} ${y} L ${x - w} ${y} Z`} fill="#FFF8D6" opacity={0.35} /><ellipse cx={x} cy={y} rx={w} ry={50} fill="#FFF8D6" opacity={0.45} /></g>
 );
+
+// ---------- Kafe universiti (siri "Dia Bukan Macam Perempuan Lain") ----------
+export const KafeUni: React.FC<{ t: number; malap?: number }> = ({ t, malap = 0 }) => (
+  <g>
+    <rect x={-1400} y={-600} width={4000} height={1930} fill="#F3E3CC" />
+    {[...Array(6)].map((_, i) => { const x = -560 + i * 400; return (<g key={i}>
+      <rect x={x} y={230} width={320} height={700} rx={12} fill="#BFE6FF" />
+      <rect x={x} y={560} width={320} height={370} fill="#CDEFD2" />
+      {[0, 1, 2].map((j) => <circle key={j} cx={x + 50 + j * 110} cy={600 - (j % 2) * 30} r={70} fill={j % 2 ? "#7CC48A" : "#5FB070"} />)}
+      <rect x={x + 30} y={680} width={260} height={250} fill="#E8EEF5" /><rect x={x + 30} y={680} width={260} height={30} fill="#B0C4DE" />
+      {[0, 1, 2, 3].map((j) => <rect key={j} x={x + 50 + j * 62} y={730} width={36} height={50} fill="#9FB6D3" />)}
+      <rect x={x} y={230} width={320} height={700} rx={12} fill="#FFFFFF" opacity={0.18} />
+      <path d={`M ${x + 40} 260 L ${x + 120} 260 L ${x + 20} 900 L ${x - 60} 900 Z`} fill="#FFFFFF" opacity={0.22} />
+      <rect x={x - 14} y={216} width={348} height={728} rx={18} fill="none" stroke="#6D4C41" strokeWidth={26} />
+      <path d={`M ${x + 160} 230 V 930`} stroke="#6D4C41" strokeWidth={14} />
+    </g>); })}
+    <rect x={-1400} y={980} width={4000} height={1600} fill="#B88A5E" />
+    {[...Array(70)].map((_, i) => <rect key={i} x={-1400 + i * 60} y={980} width={4} height={1600} fill="#9C7049" />)}
+    <rect x={-1400} y={970} width={4000} height={18} fill="#8D6440" />
+    <rect x={-1400} y={-600} width={4000} height={760} fill="#5D4037" /><rect x={-1400} y={150} width={4000} height={16} fill="#3E2723" />
+    {[...Array(7)].map((_, i) => { const x = -420 + i * 330, sw = Math.sin(t * 1.2 + i) * 2; return (<g key={i}>
+      <path d={`M ${x} 160 L ${x + sw} 300`} stroke="#3E2723" strokeWidth={4} />
+      <path d={`M ${x + sw - 44} 340 Q ${x + sw} 290 ${x + sw + 44} 340 Z`} fill="#2E2E2E" />
+      <circle cx={x + sw} cy={350} r={18} fill="#FFE9A8" /><circle cx={x + sw} cy={360} r={120} fill="#FFE9A8" opacity={0.18} /></g>); })}
+    {[...Array(5)].map((_, i) => <path key={i} d={`M ${-300 + i * 420} 240 L ${-120 + i * 420} 240 L ${200 + i * 420} 1330 L ${-60 + i * 420} 1330 Z`} fill="#FFF3D6" opacity={0.13} />)}
+    {malap > 0 && <rect x={-1400} y={-600} width={4000} height={2000} fill="#1A1430" opacity={malap} />}
+  </g>
+);
+export const MejaKafe: React.FC<{ x: number; y: number; lw: number }> = ({ x, y, lw }) => (
+  <g transform={`translate(${x},0)`}>
+    <rect x={-10} y={y - 300} width={20} height={300} fill="#3E2723" /><ellipse cx={0} cy={y} rx={80} ry={14} fill="#3E2723" />
+    <ellipse cx={0} cy={y - 312} rx={190} ry={36} fill="#FFFFFF" /><path d={`M -190 ${y - 312} A 190 36 0 0 0 190 ${y - 312} L 190 ${y - 296} A 190 36 0 0 1 -190 ${y - 296} Z`} fill="#CFC2B4" />
+    {[-90, 70].map((cx, i) => <g key={i}><path d={`M ${cx - 24} ${y - 400} L ${cx + 24} ${y - 400} L ${cx + 18} ${y - 318} L ${cx - 18} ${y - 318} Z`} fill="#FFFFFF" fillOpacity={0.85} stroke={OL} strokeWidth={lw} />
+      <path d={`M ${cx - 22} ${y - 372} L ${cx + 22} ${y - 372} L ${cx + 18} ${y - 320} L ${cx - 18} ${y - 320} Z`} fill={i ? "#F48FB1" : "#A0673E"} /><rect x={cx + 2} y={y - 436} width={7} height={40} fill="#E53935" /></g>)}
+    <path d={`M 0 ${y - 330} L 40 ${y - 344} L 40 ${y - 320} L 0 ${y - 316} Z`} fill="#FFE0B2" stroke={OL} strokeWidth={lw * 0.8} /><path d={`M 0 ${y - 330} L 40 ${y - 344}`} stroke="#E91E63" strokeWidth={5} />
+  </g>
+);
+/** Sisipan telefon (koordinat skrin): notifikasi mesej boleh dibaca. k: 0..1 telefon naik, n: 0..1 banner turun. */
+export const TelefonMesej: React.FC<{ k: number; n: number; t: number; dari: string; mesej: string[]; masa?: string }> = ({ k, n, t, dari, mesej, masa = "10:24" }) => (
+  <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+    <defs><linearGradient id="wp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#3A1C71" /><stop offset="0.5" stopColor="#D76D77" /><stop offset="1" stopColor="#FFAF7B" /></linearGradient>
+      <radialGradient id="glowp"><stop offset="0" stopColor="#FFFFFF" stopOpacity={0.35} /><stop offset="1" stopColor="#FFFFFF" stopOpacity={0} /></radialGradient></defs>
+    <rect width={1080} height={1920} fill="#0E0A16" opacity={0.55 * k} />
+    <g transform={`translate(540,${960 + (1 - k) * 1300}) rotate(${(1 - k) * 8 - 3})`}>
+      <circle cx={0} cy={0} r={700} fill="url(#glowp)" />
+      <rect x={-300} y={-600} width={600} height={1200} rx={70} fill="#15161C" stroke="#3B2626" strokeWidth={6} />
+      <rect x={-276} y={-576} width={552} height={1152} rx={52} fill="url(#wp)" />
+      <rect x={-70} y={-566} width={140} height={34} rx={17} fill="#0B0B10" />
+      <text x={0} y={-330} fontFamily="Inter" fontWeight={300} fontSize={150} fill="#FFFFFF" textAnchor="middle">{masa}</text>
+      <text x={0} y={-260} fontFamily="Inter" fontWeight={600} fontSize={34} fill="#FFFFFF" opacity={0.85} textAnchor="middle">Isnin</text><text x={0} y={-230} fontSize={1}></text>
+      <g transform={`translate(0,${-170 + (1 - n) * -140}) scale(${0.9 + 0.1 * n})`} opacity={n}>
+        <rect x={-252} y={-10} width={504} height={110 + mesej.length * 50} rx={36} fill="#FFFFFF" opacity={0.95} />
+        <rect x={-228} y={14} width={64} height={64} rx={16} fill="#25D366" /><path d="M -196 30 a 18 16 0 1 1 -10 30 l -10 6 l 4 -12 a 18 16 0 0 1 6 -24 z" fill="#FFFFFF" />
+        <text x={-146} y={44} fontFamily="Inter" fontWeight={800} fontSize={38} fill="#111">{dari}</text>
+        <text x={226} y={44} fontFamily="Inter" fontWeight={500} fontSize={26} fill="#777" textAnchor="end">sekarang</text>
+        {mesej.map((m, i) => <text key={i} x={-146} y={92 + i * 48} fontFamily="Inter" fontWeight={600} fontSize={36} fill="#222">{m}</text>)}
+      </g>
+    </g>
+    <g transform={`translate(${770},${1260 + (1 - k) * 1300})`}><path d="M -60 -120 C 20 -150 90 -100 100 -20 C 110 80 60 200 20 260 L -140 260 C -160 160 -150 40 -60 -120 Z" fill="#F1C6A5" stroke="#3B2626" strokeWidth={6} />
+      <path d="M -30 -90 C 10 -100 40 -80 46 -50" stroke="#D9A07E" strokeWidth={8} fill="none" strokeLinecap="round" /><path d="M -64 -118 L -40 -128" stroke="#F06292" strokeWidth={14} strokeLinecap="round" /></g>
+  </svg>
+);

@@ -15,7 +15,8 @@ fs.mkdirSync(pub, { recursive: true });
 
 const data = JSON.parse(fs.readFileSync(path.join(epDir, "adegan.json"), "utf8"));
 for (const [src, dst] of [[path.join(alat, "lukis.js"), "lukis.js"], [path.join(alat, "latar.js"), "latar.js"], [path.join(epDir, "animatik.js"), "animatik.js"],
-  [path.join(epDir, "adegan.json"), "adegan.json"], [path.join(epDir, data.episod.audio_campuran || data.episod.audio), "campuran.wav"]]) if (fs.existsSync(src)) fs.copyFileSync(src, path.join(pub, dst));
+  [path.join(epDir, "adegan.json"), "adegan.json"], [path.join(epDir, data.episod.audio_campuran || data.episod.audio), "campuran.wav"],
+  [path.resolve(epDir, "../../05_aset/logo/janimation-logo.png"), "logo.png"]]) if (fs.existsSync(src)) fs.copyFileSync(src, path.join(pub, dst));
 const is3D = data.episod.enjin === "remotion-3d", compId = is3D ? "Episod3D" : data.episod.enjin === "remotion-2d" ? "EpisodFlat" : "Episod";
 const chromiumOptions = is3D ? { gl: process.env.REMOTION_GL || "swangle" } : {};
 

@@ -333,3 +333,11 @@ LOK-PANTAI-UMT: ilustrasi vektor rata pantai kampus di Terengganu waktu siang, l
 buih putih, pulau kecil di kaki langit, pasir keemasan, pokok kelapa, payung pantai berjalur kuning-putih,
 kerusi pantai kayu berkain merah-putih, burung camar terbang, langit cerah berawan gebu.
 ```
+
+### LOK-KAFE-UNIVERSITI
+```
+LOK-KAFE-UNIVERSITI: kafe universiti gaya anime cel-shade, dinding krim dengan panel kayu separuh bawah,
+tingkap kaca tinggi berbingkai kayu menampakkan pokok hijau dan bangunan kampus, lampu gantung hitam
+bercahaya hangat, sinar cahaya matahari menyerong, meja bulat putih dengan latte ais dan kek, kerusi kayu,
+lantai papan kayu; kekal sama sepanjang siri empat episod.
+```

@@ -1,0 +1,2207 @@
+{
+ "episod": {
+  "kod": "EP010",
+  "tajuk": "POV: Apa Jadi Kalau Semua Orang Guna Loghat Perlis? 😂",
+  "format": "B — Apa Jadi Kalau? (sketsa POV, 2D flat)",
+  "audio": "suara/narasi.wav",
+  "audio_campuran": "suara/campuran.wav",
+  "audio_asal": "suara/narasi_asal.mp3",
+  "durasi_audio": 72.38,
+  "enjin": "remotion-2d"
+ },
+ "label": {
+  "A": {
+   "bg": "#1E88E5",
+   "fg": "#FFFFFF",
+   "label": "🧳 PELANCONG"
+  },
+  "P": {
+   "bg": "#2E7D32",
+   "fg": "#FFF59D",
+   "label": "🌾 ORANG PERLIH"
+  }
+ },
+ "sari_kata": [
+  {
+   "mula": 0.08,
+   "tamat": 0.52,
+   "teks": "POV:",
+   "watak": "N",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "POV:",
+     "mula": 0.08,
+     "tamat": 0.46
+    }
+   ]
+  },
+  {
+   "mula": 0.92,
+   "tamat": 3.32,
+   "teks": "Apa jadi kalau semua orang guna loghat Perlis?",
+   "watak": "N",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "Apa",
+     "mula": 0.92,
+     "tamat": 1.14
+    },
+    {
+     "w": "jadi",
+     "mula": 1.14,
+     "tamat": 1.56
+    },
+    {
+     "w": "kalau",
+     "mula": 1.56,
+     "tamat": 1.8
+    },
+    {
+     "w": "semua",
+     "mula": 1.8,
+     "tamat": 2.1
+    },
+    {
+     "w": "orang",
+     "mula": 2.1,
+     "tamat": 2.36
+    },
+    {
+     "w": "guna",
+     "mula": 2.36,
+     "tamat": 2.6
+    },
+    {
+     "w": "loghat",
+     "mula": 2.6,
+     "tamat": 2.88
+    },
+    {
+     "w": "Perlis?",
+     "mula": 2.88,
+     "tamat": 3.26
+    }
+   ]
+  },
+  {
+   "mula": 4.5,
+   "tamat": 5.78,
+   "teks": "UII KETIAQ!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "UII",
+     "mula": 4.5,
+     "tamat": 4.94
+    },
+    {
+     "w": "KETIAQ!",
+     "mula": 4.94,
+     "tamat": 5.72
+    }
+   ]
+  },
+  {
+   "mula": 6.22,
+   "tamat": 9.96,
+   "teks": "Bayangkan kau datang ke Perlis dan cuba bersembang dengan orang tempatan.",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Bayangkan",
+     "mula": 6.22,
+     "tamat": 6.96
+    },
+    {
+     "w": "kau",
+     "mula": 6.96,
+     "tamat": 7.12
+    },
+    {
+     "w": "datang",
+     "mula": 7.12,
+     "tamat": 7.44
+    },
+    {
+     "w": "ke",
+     "mula": 7.44,
+     "tamat": 7.56
+    },
+    {
+     "w": "Perlis",
+     "mula": 7.56,
+     "tamat": 7.98
+    },
+    {
+     "w": "dan",
+     "mula": 7.98,
+     "tamat": 8.2
+    },
+    {
+     "w": "cuba",
+     "mula": 8.2,
+     "tamat": 8.64
+    },
+    {
+     "w": "bersembang",
+     "mula": 8.64,
+     "tamat": 9.12
+    },
+    {
+     "w": "dengan",
+     "mula": 9.12,
+     "tamat": 9.3
+    },
+    {
+     "w": "orang",
+     "mula": 9.3,
+     "tamat": 9.48
+    },
+    {
+     "w": "tempatan.",
+     "mula": 9.48,
+     "tamat": 9.9
+    }
+   ]
+  },
+  {
+   "mula": 10.24,
+   "tamat": 11.84,
+   "teks": "Tapi satu pun kau tak faham!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Tapi",
+     "mula": 10.24,
+     "tamat": 10.54
+    },
+    {
+     "w": "satu",
+     "mula": 10.54,
+     "tamat": 11.06
+    },
+    {
+     "w": "pun",
+     "mula": 11.06,
+     "tamat": 11.24
+    },
+    {
+     "w": "kau",
+     "mula": 11.24,
+     "tamat": 11.36
+    },
+    {
+     "w": "tak",
+     "mula": 11.36,
+     "tamat": 11.5
+    },
+    {
+     "w": "faham!",
+     "mula": 11.5,
+     "tamat": 11.78
+    }
+   ]
+  },
+  {
+   "mula": 12.14,
+   "tamat": 14.82,
+   "teks": "Kami orang perlih, kami tak cakap pi sawah padi,",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Kami",
+     "mula": 12.14,
+     "tamat": 12.5
+    },
+    {
+     "w": "orang",
+     "mula": 12.5,
+     "tamat": 12.76
+    },
+    {
+     "w": "perlih,",
+     "mula": 12.76,
+     "tamat": 13.26
+    },
+    {
+     "w": "kami",
+     "mula": 13.26,
+     "tamat": 13.54
+    },
+    {
+     "w": "tak",
+     "mula": 13.54,
+     "tamat": 13.68
+    },
+    {
+     "w": "cakap",
+     "mula": 13.68,
+     "tamat": 14.08
+    },
+    {
+     "w": "pi",
+     "mula": 14.08,
+     "tamat": 14.22
+    },
+    {
+     "w": "sawah",
+     "mula": 14.22,
+     "tamat": 14.52
+    },
+    {
+     "w": "padi,",
+     "mula": 14.52,
+     "tamat": 14.76
+    }
+   ]
+  },
+  {
+   "mula": 15.22,
+   "tamat": 18.36,
+   "teks": "kami cakap p bendang, woi kami cakap p petak la",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "kami",
+     "mula": 15.22,
+     "tamat": 15.46
+    },
+    {
+     "w": "cakap",
+     "mula": 15.46,
+     "tamat": 15.86
+    },
+    {
+     "w": "p",
+     "mula": 15.86,
+     "tamat": 16.0
+    },
+    {
+     "w": "bendang,",
+     "mula": 16.0,
+     "tamat": 16.78
+    },
+    {
+     "w": "woi",
+     "mula": 16.78,
+     "tamat": 17.1
+    },
+    {
+     "w": "kami",
+     "mula": 17.1,
+     "tamat": 17.32
+    },
+    {
+     "w": "cakap",
+     "mula": 17.32,
+     "tamat": 17.58
+    },
+    {
+     "w": "p",
+     "mula": 17.58,
+     "tamat": 17.72
+    },
+    {
+     "w": "petak",
+     "mula": 17.72,
+     "tamat": 18.2
+    },
+    {
+     "w": "la",
+     "mula": 18.2,
+     "tamat": 18.3
+    }
+   ]
+  },
+  {
+   "mula": 18.94,
+   "tamat": 20.48,
+   "teks": "Weh! Lama tak jumpa!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Weh!",
+     "mula": 18.94,
+     "tamat": 19.52
+    },
+    {
+     "w": "Lama",
+     "mula": 19.52,
+     "tamat": 20.02
+    },
+    {
+     "w": "tak",
+     "mula": 20.02,
+     "tamat": 20.16
+    },
+    {
+     "w": "jumpa!",
+     "mula": 20.16,
+     "tamat": 20.42
+    }
+   ]
+  },
+  {
+   "mula": 20.96,
+   "tamat": 23.78,
+   "teks": "Kami orang perlih, kami tak cakap lama tak nampok,",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Kami",
+     "mula": 20.96,
+     "tamat": 21.32
+    },
+    {
+     "w": "orang",
+     "mula": 21.32,
+     "tamat": 21.54
+    },
+    {
+     "w": "perlih,",
+     "mula": 21.54,
+     "tamat": 22.06
+    },
+    {
+     "w": "kami",
+     "mula": 22.06,
+     "tamat": 22.34
+    },
+    {
+     "w": "tak",
+     "mula": 22.34,
+     "tamat": 22.48
+    },
+    {
+     "w": "cakap",
+     "mula": 22.48,
+     "tamat": 22.86
+    },
+    {
+     "w": "lama",
+     "mula": 22.86,
+     "tamat": 23.12
+    },
+    {
+     "w": "tak",
+     "mula": 23.12,
+     "tamat": 23.24
+    },
+    {
+     "w": "nampok,",
+     "mula": 23.24,
+     "tamat": 23.72
+    }
+   ]
+  },
+  {
+   "mula": 24.06,
+   "tamat": 25.88,
+   "teks": "kami cakap lama tak kelih",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "kami",
+     "mula": 24.06,
+     "tamat": 24.3
+    },
+    {
+     "w": "cakap",
+     "mula": 24.3,
+     "tamat": 24.8
+    },
+    {
+     "w": "lama",
+     "mula": 24.8,
+     "tamat": 25.16
+    },
+    {
+     "w": "tak",
+     "mula": 25.16,
+     "tamat": 25.36
+    },
+    {
+     "w": "kelih",
+     "mula": 25.36,
+     "tamat": 25.82
+    }
+   ]
+  },
+  {
+   "mula": 26.18,
+   "tamat": 28.18,
+   "teks": "Hah? Lama tak kelih? Kelih apa?",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Hah?",
+     "mula": 26.18,
+     "tamat": 26.68
+    },
+    {
+     "w": "Lama",
+     "mula": 26.68,
+     "tamat": 27.0
+    },
+    {
+     "w": "tak",
+     "mula": 27.0,
+     "tamat": 27.14
+    },
+    {
+     "w": "kelih?",
+     "mula": 27.14,
+     "tamat": 27.7
+    },
+    {
+     "w": "Kelih",
+     "mula": 27.7,
+     "tamat": 27.96
+    },
+    {
+     "w": "apa?",
+     "mula": 27.96,
+     "tamat": 28.12
+    }
+   ]
+  },
+  {
+   "mula": 28.54,
+   "tamat": 31.18,
+   "teks": "Kami orang perlih, kami tak cakap nak pi pasor,",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Kami",
+     "mula": 28.54,
+     "tamat": 28.96
+    },
+    {
+     "w": "orang",
+     "mula": 28.96,
+     "tamat": 29.18
+    },
+    {
+     "w": "perlih,",
+     "mula": 29.18,
+     "tamat": 29.7
+    },
+    {
+     "w": "kami",
+     "mula": 29.7,
+     "tamat": 29.96
+    },
+    {
+     "w": "tak",
+     "mula": 29.96,
+     "tamat": 30.1
+    },
+    {
+     "w": "cakap",
+     "mula": 30.1,
+     "tamat": 30.48
+    },
+    {
+     "w": "nak",
+     "mula": 30.48,
+     "tamat": 30.62
+    },
+    {
+     "w": "pi",
+     "mula": 30.62,
+     "tamat": 30.76
+    },
+    {
+     "w": "pasor,",
+     "mula": 30.76,
+     "tamat": 31.12
+    }
+   ]
+  },
+  {
+   "mula": 31.54,
+   "tamat": 33.78,
+   "teks": "kami cakap jom pi nat sat beli sayuq",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "kami",
+     "mula": 31.54,
+     "tamat": 31.76
+    },
+    {
+     "w": "cakap",
+     "mula": 31.76,
+     "tamat": 32.32
+    },
+    {
+     "w": "jom",
+     "mula": 32.32,
+     "tamat": 32.58
+    },
+    {
+     "w": "pi",
+     "mula": 32.58,
+     "tamat": 32.76
+    },
+    {
+     "w": "nat",
+     "mula": 32.76,
+     "tamat": 33.0
+    },
+    {
+     "w": "sat",
+     "mula": 33.0,
+     "tamat": 33.22
+    },
+    {
+     "w": "beli",
+     "mula": 33.22,
+     "tamat": 33.42
+    },
+    {
+     "w": "sayuq",
+     "mula": 33.42,
+     "tamat": 33.72
+    }
+   ]
+  },
+  {
+   "mula": 34.14,
+   "tamat": 37.1,
+   "teks": "Nat? Nat mana pulak? Aku ingat nat dalam game!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Nat?",
+     "mula": 34.14,
+     "tamat": 34.68
+    },
+    {
+     "w": "Nat",
+     "mula": 34.68,
+     "tamat": 34.86
+    },
+    {
+     "w": "mana",
+     "mula": 34.86,
+     "tamat": 35.1
+    },
+    {
+     "w": "pulak?",
+     "mula": 35.1,
+     "tamat": 35.66
+    },
+    {
+     "w": "Aku",
+     "mula": 35.66,
+     "tamat": 35.9
+    },
+    {
+     "w": "ingat",
+     "mula": 35.9,
+     "tamat": 36.28
+    },
+    {
+     "w": "nat",
+     "mula": 36.28,
+     "tamat": 36.48
+    },
+    {
+     "w": "dalam",
+     "mula": 36.48,
+     "tamat": 36.78
+    },
+    {
+     "w": "game!",
+     "mula": 36.78,
+     "tamat": 37.04
+    }
+   ]
+  },
+  {
+   "mula": 37.4,
+   "tamat": 39.52,
+   "teks": "Kami orang perlih kami makan puluit,",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Kami",
+     "mula": 37.4,
+     "tamat": 37.8
+    },
+    {
+     "w": "orang",
+     "mula": 37.8,
+     "tamat": 38.02
+    },
+    {
+     "w": "perlih",
+     "mula": 38.02,
+     "tamat": 38.5
+    },
+    {
+     "w": "kami",
+     "mula": 38.5,
+     "tamat": 38.74
+    },
+    {
+     "w": "makan",
+     "mula": 38.74,
+     "tamat": 39.04
+    },
+    {
+     "w": "puluit,",
+     "mula": 39.04,
+     "tamat": 39.46
+    }
+   ]
+  },
+  {
+   "mula": 39.82,
+   "tamat": 42.18,
+   "teks": "sat nak pakai kasuit ah sakit lutuit",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "sat",
+     "mula": 39.82,
+     "tamat": 40.08
+    },
+    {
+     "w": "nak",
+     "mula": 40.08,
+     "tamat": 40.24
+    },
+    {
+     "w": "pakai",
+     "mula": 40.24,
+     "tamat": 40.5
+    },
+    {
+     "w": "kasuit",
+     "mula": 40.5,
+     "tamat": 41.02
+    },
+    {
+     "w": "ah",
+     "mula": 41.02,
+     "tamat": 41.18
+    },
+    {
+     "w": "sakit",
+     "mula": 41.18,
+     "tamat": 41.6
+    },
+    {
+     "w": "lutuit",
+     "mula": 41.6,
+     "tamat": 42.12
+    }
+   ]
+  },
+  {
+   "mula": 42.4,
+   "tamat": 44.02,
+   "teks": "Weh, kalau sakit nak pergi mana?",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Weh,",
+     "mula": 42.4,
+     "tamat": 42.84
+    },
+    {
+     "w": "kalau",
+     "mula": 42.84,
+     "tamat": 43.08
+    },
+    {
+     "w": "sakit",
+     "mula": 43.08,
+     "tamat": 43.48
+    },
+    {
+     "w": "nak",
+     "mula": 43.48,
+     "tamat": 43.58
+    },
+    {
+     "w": "pergi",
+     "mula": 43.58,
+     "tamat": 43.78
+    },
+    {
+     "w": "mana?",
+     "mula": 43.78,
+     "tamat": 43.96
+    }
+   ]
+  },
+  {
+   "mula": 44.34,
+   "tamat": 45.04,
+   "teks": "Gedung la!",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Gedung",
+     "mula": 44.34,
+     "tamat": 44.9
+    },
+    {
+     "w": "la!",
+     "mula": 44.9,
+     "tamat": 44.98
+    }
+   ]
+  },
+  {
+   "mula": 45.5,
+   "tamat": 46.62,
+   "teks": "Hah?! Gedung apa?!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Hah?!",
+     "mula": 45.5,
+     "tamat": 46.04
+    },
+    {
+     "w": "Gedung",
+     "mula": 46.04,
+     "tamat": 46.36
+    },
+    {
+     "w": "apa?!",
+     "mula": 46.36,
+     "tamat": 46.56
+    }
+   ]
+  },
+  {
+   "mula": 47.6,
+   "tamat": 48.52,
+   "teks": "Hospital la!",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Hospital",
+     "mula": 47.6,
+     "tamat": 48.36
+    },
+    {
+     "w": "la!",
+     "mula": 48.36,
+     "tamat": 48.46
+    }
+   ]
+  },
+  {
+   "mula": 49.14,
+   "tamat": 50.0,
+   "teks": "Kalau orang menjerit?",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Kalau",
+     "mula": 49.14,
+     "tamat": 49.42
+    },
+    {
+     "w": "orang",
+     "mula": 49.42,
+     "tamat": 49.6
+    },
+    {
+     "w": "menjerit?",
+     "mula": 49.6,
+     "tamat": 49.94
+    }
+   ]
+  },
+  {
+   "mula": 50.24,
+   "tamat": 50.96,
+   "teks": "Jerkoh la!",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Jerkoh",
+     "mula": 50.24,
+     "tamat": 50.82
+    },
+    {
+     "w": "la!",
+     "mula": 50.82,
+     "tamat": 50.9
+    }
+   ]
+  },
+  {
+   "mula": 52.62,
+   "tamat": 53.9,
+   "teks": "Kelam? Gelap ke?!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Kelam?",
+     "mula": 52.62,
+     "tamat": 53.0
+    },
+    {
+     "w": "Gelap",
+     "mula": 53.38,
+     "tamat": 53.76
+    },
+    {
+     "w": "ke?!",
+     "mula": 53.76,
+     "tamat": 53.84
+    }
+   ]
+  },
+  {
+   "mula": 54.28,
+   "tamat": 56.24,
+   "teks": "Haah! Kelam tu gelap.",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Haah!",
+     "mula": 54.28,
+     "tamat": 54.98
+    },
+    {
+     "w": "Kelam",
+     "mula": 54.98,
+     "tamat": 55.46
+    },
+    {
+     "w": "tu",
+     "mula": 55.46,
+     "tamat": 55.7
+    },
+    {
+     "w": "gelap.",
+     "mula": 55.7,
+     "tamat": 56.18
+    }
+   ]
+  },
+  {
+   "mula": 56.5,
+   "tamat": 57.88,
+   "teks": "Sunset tu menyatuh.",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Sunset",
+     "mula": 56.5,
+     "tamat": 57.04
+    },
+    {
+     "w": "tu",
+     "mula": 57.04,
+     "tamat": 57.26
+    },
+    {
+     "w": "menyatuh.",
+     "mula": 57.26,
+     "tamat": 57.82
+    }
+   ]
+  },
+  {
+   "mula": 58.16,
+   "tamat": 60.6,
+   "teks": "Mentenaik tu sunrise, matahari naik!",
+   "watak": "P",
+   "kata": [
+    {
+     "w": "Mentenaik",
+     "mula": 58.16,
+     "tamat": 58.74
+    },
+    {
+     "w": "tu",
+     "mula": 58.74,
+     "tamat": 58.96
+    },
+    {
+     "w": "sunrise,",
+     "mula": 58.96,
+     "tamat": 59.7
+    },
+    {
+     "w": "matahari",
+     "mula": 59.7,
+     "tamat": 60.2
+    },
+    {
+     "w": "naik!",
+     "mula": 60.2,
+     "tamat": 60.54
+    }
+   ]
+  },
+  {
+   "mula": 60.84,
+   "tamat": 63.04,
+   "teks": "Pergh! Banyak betul bahasa korang!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Pergh!",
+     "mula": 60.84,
+     "tamat": 61.48
+    },
+    {
+     "w": "Banyak",
+     "mula": 61.48,
+     "tamat": 61.88
+    },
+    {
+     "w": "betul",
+     "mula": 61.88,
+     "tamat": 62.36
+    },
+    {
+     "w": "bahasa",
+     "mula": 62.36,
+     "tamat": 62.68
+    },
+    {
+     "w": "korang!",
+     "mula": 62.68,
+     "tamat": 62.98
+    }
+   ]
+  },
+  {
+   "mula": 64.16,
+   "tamat": 67.3,
+   "teks": "Inilah jadinya kalau satu Malaysia guna loghat Perlis.",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Inilah",
+     "mula": 64.16,
+     "tamat": 64.66
+    },
+    {
+     "w": "jadinya",
+     "mula": 64.66,
+     "tamat": 65.22
+    },
+    {
+     "w": "kalau",
+     "mula": 65.22,
+     "tamat": 65.48
+    },
+    {
+     "w": "satu",
+     "mula": 65.48,
+     "tamat": 65.84
+    },
+    {
+     "w": "Malaysia",
+     "mula": 65.84,
+     "tamat": 66.32
+    },
+    {
+     "w": "guna",
+     "mula": 66.32,
+     "tamat": 66.56
+    },
+    {
+     "w": "loghat",
+     "mula": 66.56,
+     "tamat": 66.84
+    },
+    {
+     "w": "Perlis.",
+     "mula": 66.84,
+     "tamat": 67.24
+    }
+   ]
+  },
+  {
+   "mula": 67.7,
+   "tamat": 70.1,
+   "teks": "Orang luar boleh pening kepala dibuatnya!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Orang",
+     "mula": 67.7,
+     "tamat": 68.0
+    },
+    {
+     "w": "luar",
+     "mula": 68.0,
+     "tamat": 68.32
+    },
+    {
+     "w": "boleh",
+     "mula": 68.32,
+     "tamat": 68.6
+    },
+    {
+     "w": "pening",
+     "mula": 68.6,
+     "tamat": 69.0
+    },
+    {
+     "w": "kepala",
+     "mula": 69.0,
+     "tamat": 69.62
+    },
+    {
+     "w": "dibuatnya!",
+     "mula": 69.62,
+     "tamat": 70.04
+    }
+   ]
+  },
+  {
+   "mula": 70.5,
+   "tamat": 72.14,
+   "teks": "ORANG PERLIH, BETUIH TAK?! 😂",
+   "watak": "A+P",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "ORANG",
+     "mula": 70.5,
+     "tamat": 70.78
+    },
+    {
+     "w": "PERLIH,",
+     "mula": 70.78,
+     "tamat": 71.44
+    },
+    {
+     "w": "BETUIH",
+     "mula": 71.44,
+     "tamat": 71.9
+    },
+    {
+     "w": "TAK?!",
+     "mula": 71.9,
+     "tamat": 72.08
+    },
+    {
+     "w": "😂",
+     "mula": 72.08,
+     "tamat": 72.08
+    }
+   ]
+  }
+ ],
+ "cakap": [
+  {
+   "watak": "A",
+   "mula": 4.5,
+   "tamat": 5.78
+  },
+  {
+   "watak": "P",
+   "mula": 12.14,
+   "tamat": 18.36
+  },
+  {
+   "watak": "A",
+   "mula": 18.94,
+   "tamat": 20.48
+  },
+  {
+   "watak": "P",
+   "mula": 20.96,
+   "tamat": 25.88
+  },
+  {
+   "watak": "A",
+   "mula": 26.18,
+   "tamat": 28.18
+  },
+  {
+   "watak": "P",
+   "mula": 28.54,
+   "tamat": 33.78
+  },
+  {
+   "watak": "A",
+   "mula": 34.14,
+   "tamat": 37.1
+  },
+  {
+   "watak": "P",
+   "mula": 37.4,
+   "tamat": 42.18
+  },
+  {
+   "watak": "A",
+   "mula": 42.4,
+   "tamat": 44.02
+  },
+  {
+   "watak": "P",
+   "mula": 44.34,
+   "tamat": 45.04
+  },
+  {
+   "watak": "A",
+   "mula": 45.5,
+   "tamat": 46.62
+  },
+  {
+   "watak": "P",
+   "mula": 47.6,
+   "tamat": 48.52
+  },
+  {
+   "watak": "A",
+   "mula": 49.14,
+   "tamat": 50.0
+  },
+  {
+   "watak": "P",
+   "mula": 50.24,
+   "tamat": 50.96
+  },
+  {
+   "watak": "A",
+   "mula": 52.62,
+   "tamat": 53.9
+  },
+  {
+   "watak": "P",
+   "mula": 54.28,
+   "tamat": 60.6
+  },
+  {
+   "watak": "A",
+   "mula": 60.84,
+   "tamat": 63.04
+  },
+  {
+   "watak": "A",
+   "mula": 70.5,
+   "tamat": 72.14
+  },
+  {
+   "watak": "P",
+   "mula": 70.5,
+   "tamat": 72.14
+  }
+ ],
+ "overlay": [
+  {
+   "jenis": "tajuk",
+   "mula": 0.0,
+   "tamat": 4.35,
+   "baris": [
+    "POV:",
+    "APA JADI KALAU",
+    "SEMUA ORANG GUNA",
+    "LOGHAT PERLIS? 😂"
+   ],
+   "masa": [
+    0.03,
+    0.87,
+    1.75,
+    2.55
+   ],
+   "saiz": [
+    104,
+    78,
+    78,
+    120
+   ],
+   "warna": [
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFFFFF",
+    "#FFD23F"
+   ]
+  },
+  {
+   "jenis": "kamus",
+   "kata": "KETIAQ",
+   "maksud": "ketiak 🤢",
+   "mula": 4.91,
+   "tamat": 6.0,
+   "y": 730,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "BENDANG",
+   "maksud": "sawah 🌾",
+   "mula": 15.97,
+   "tamat": 17.6,
+   "y": 230,
+   "rot": -3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "PETAK",
+   "maksud": "sawah jugak?! 😵",
+   "mula": 17.69,
+   "tamat": 18.68,
+   "y": 730,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "KELIH",
+   "maksud": "nampak 👀",
+   "mula": 25.33,
+   "tamat": 26.03,
+   "y": 730,
+   "rot": -3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "NAT",
+   "maksud": "pasar 🛒",
+   "mula": 32.73,
+   "tamat": 33.37,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "SAYUQ",
+   "maksud": "sayur 🥬",
+   "mula": 33.39,
+   "tamat": 33.98,
+   "y": 230,
+   "rot": -3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "PULUIT",
+   "maksud": "pulut 🍚",
+   "mula": 39.01,
+   "tamat": 39.66,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "KASUIT",
+   "maksud": "kasut 👟",
+   "mula": 40.47,
+   "tamat": 41.55,
+   "y": 230,
+   "rot": -3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "LUTUIT",
+   "maksud": "lutut 🦵",
+   "mula": 41.57,
+   "tamat": 42.23,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "GEDUNG",
+   "maksud": "hospital 🏥",
+   "mula": 47.57,
+   "tamat": 48.93,
+   "y": 730,
+   "rot": -3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "JERKOH",
+   "maksud": "menjerit 😱",
+   "mula": 50.21,
+   "tamat": 50.85,
+   "y": 730,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "KELAM",
+   "maksud": "gelap 🌑",
+   "mula": 54.95,
+   "tamat": 56.4,
+   "y": 730,
+   "rot": -3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "MENYATUH",
+   "maksud": "sunset 🌇",
+   "mula": 57.23,
+   "tamat": 58.06,
+   "y": 230,
+   "rot": 3
+  },
+  {
+   "jenis": "kamus",
+   "kata": "MENTENAIK",
+   "maksud": "sunrise 🌅",
+   "mula": 58.13,
+   "tamat": 59.86,
+   "y": 230,
+   "rot": -3
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 2",
+   "sub": "LAMA TAK KELIH! 👀",
+   "mula": 18.7,
+   "tamat": 20.15,
+   "y": 330
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 3",
+   "sub": "JOM PI NAT! 🥬",
+   "mula": 28.4,
+   "tamat": 29.85,
+   "y": 330
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 4",
+   "sub": "BAHASA PERLIS MEMANG LAIN! 🏥",
+   "mula": 42.25,
+   "tamat": 43.7,
+   "y": 330
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 5",
+   "sub": "KELAM DAH! 🌇",
+   "mula": 51.5,
+   "tamat": 52.95,
+   "y": 1150
+  },
+  {
+   "jenis": "besar",
+   "mula": 67.7,
+   "tamat": 70.4,
+   "baris": [
+    "AKU DAH",
+    "TAK FAHAM! 😵"
+   ]
+  },
+  {
+   "jenis": "besar",
+   "mula": 70.45,
+   "tamat": 72.24,
+   "baris": [
+    "ORANG PERLIH,",
+    "BETUIH TAK?! 😂"
+   ]
+  },
+  {
+   "jenis": "akhir",
+   "mula": 72.24,
+   "tamat": 73.14,
+   "baris": [
+    "NEGERI NEXT?",
+    "KOMEN KAT BAWAH 👇"
+   ],
+   "nota": "Gurauan mesra. Tiada niat menghina mana-mana pihak.",
+   "latar": true
+  }
+ ],
+ "scene": [
+  {
+   "id": "SH01",
+   "tajuk": "Tajuk POV",
+   "mula": 0.0,
+   "tamat": 4.35,
+   "babak": "B1 · Uii Ketiaq",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Bendang luas, bukit batu kapur; pelancong masuk mengheret beg roda, orang Perlis melambai dua tangan",
+   "gerakan": "Pelancong berjalan masuk, Perlis angkat dua tangan",
+   "ekspresi": "Kagum, ceria",
+   "dialog": "N: POV: / N: Apa jadi kalau semua orang guna loghat Perlis?",
+   "sudut": "Lebar",
+   "gerak_kamera": "Tolak masuk perlahan",
+   "teknik": "2D flat, Paralaks berlapis",
+   "sfx": "whoosh",
+   "sari_kata": "—",
+   "cap_suara": "0.08–3.32 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH02",
+   "tajuk": "UII KETIAQ!",
+   "mula": 4.35,
+   "tamat": 6.02,
+   "babak": "B1 · Uii Ketiaq",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Ketiak terdedah, garis bau",
+   "gerakan": "Pelancong tutup hidung, tersandar ke belakang",
+   "ekspresi": "Muka hijau, mata pejam",
+   "dialog": "A: UII KETIAQ!",
+   "sudut": "Dekat pelancong",
+   "gerak_kamera": "Zum mengejut + gegar",
+   "teknik": "2D flat, Bingkai hentakan",
+   "sfx": "record scratch",
+   "sari_kata": "UII KETIAQ!",
+   "cap_suara": "4.50–5.78 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH03",
+   "tajuk": "Bayangkan…",
+   "mula": 6.02,
+   "tamat": 10.04,
+   "babak": "B1 · Uii Ketiaq",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Berjalan di batas bendang, ambil gambar",
+   "gerakan": "Berjalan, pelancong angkat kamera",
+   "ekspresi": "Teruja",
+   "dialog": "N: Bayangkan kau datang ke Perlis dan cuba bersembang dengan orang tempatan.",
+   "sudut": "Lebar",
+   "gerak_kamera": "Pan kanan",
+   "teknik": "2D flat, Paralaks, denyar kamera",
+   "sfx": "shutter kamera",
+   "sari_kata": "Bayangkan kau datang ke Perlis dan cuba bersembang dengan orang tempatan.",
+   "cap_suara": "6.22–9.96 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH04",
+   "tajuk": "Satu pun tak faham",
+   "mula": 10.04,
+   "tamat": 11.94,
+   "babak": "B1 · Uii Ketiaq",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG"
+   ],
+   "visual": "Tanda soal besar atas kepala",
+   "gerakan": "Garu kepala",
+   "ekspresi": "Terkejut, berpeluh",
+   "dialog": "N: Tapi satu pun kau tak faham!",
+   "sudut": "Dekat pelancong",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Tanda soal melantun",
+   "sfx": "boing",
+   "sari_kata": "Tapi satu pun kau tak faham!",
+   "cap_suara": "10.24–11.84 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH05",
+   "tajuk": "Kami orang perlih",
+   "mula": 11.94,
+   "tamat": 15.05,
+   "babak": "B1 · Uii Ketiaq",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Orang Perlis bangga",
+   "gerakan": "Ibu jari ke dada, kemudian goyang jari 'bukan'",
+   "ekspresi": "Separuh mata, senyum sinis",
+   "dialog": "P: Kami orang perlih, kami tak cakap pi sawah padi,",
+   "sudut": "Dekat Perlis",
+   "gerak_kamera": "Tolak masuk perlahan",
+   "teknik": "2D flat, Kad kamus",
+   "sfx": "pop",
+   "sari_kata": "Kami orang perlih, kami tak cakap pi sawah padi,",
+   "cap_suara": "12.14–14.82 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH06",
+   "tajuk": "P bendang",
+   "mula": 15.05,
+   "tamat": 17.62,
+   "babak": "B1 · Uii Ketiaq",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Tunjuk bendang luas hingga kaki langit",
+   "gerakan": "Menunjuk dengan yakin",
+   "ekspresi": "Gembira",
+   "dialog": "P: kami cakap p bendang, woi kami cakap p petak la",
+   "sudut": "Sedang → lebar",
+   "gerak_kamera": "Tarik keluar + pan",
+   "teknik": "2D flat, Paralaks",
+   "sfx": "boing",
+   "sari_kata": "kami cakap p bendang, woi kami cakap p petak la",
+   "cap_suara": "15.22–18.36 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH07",
+   "tajuk": "PETAK?!",
+   "mula": 17.62,
+   "tamat": 18.7,
+   "babak": "B1 · Uii Ketiaq",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG"
+   ],
+   "visual": "Muka pelancong terpinga-pinga",
+   "gerakan": "Kaku",
+   "ekspresi": "Terkejut, peluh",
+   "dialog": "(tiada dialog)",
+   "sudut": "Sangat dekat",
+   "gerak_kamera": "Zum mengejut",
+   "teknik": "2D flat, Bingkai hentakan",
+   "sfx": "record scratch",
+   "sari_kata": "—",
+   "cap_suara": "—",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH08",
+   "tajuk": "Weh! Lama tak jumpa!",
+   "mula": 18.7,
+   "tamat": 20.75,
+   "babak": "B2 · Lama Tak Kelih",
+   "lokasi": "LOK-KAMPUNG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Jalan kampung, rumah kayu bertiang",
+   "gerakan": "Pelancong berlari sambil melambai",
+   "ekspresi": "Teruja",
+   "dialog": "A: Weh! Lama tak jumpa!",
+   "sudut": "Lebar",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Kitaran jalan",
+   "sfx": "whoosh",
+   "sari_kata": "Weh! Lama tak jumpa!",
+   "cap_suara": "18.94–20.48 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH09",
+   "tajuk": "Lama tak nampok",
+   "mula": 20.75,
+   "tamat": 23.95,
+   "babak": "B2 · Lama Tak Kelih",
+   "lokasi": "LOK-KAMPUNG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Orang Perlis membetulkan",
+   "gerakan": "Goyang jari",
+   "ekspresi": "Sinis",
+   "dialog": "P: Kami orang perlih, kami tak cakap lama tak nampok,",
+   "sudut": "Sedang Perlis",
+   "gerak_kamera": "Pan perlahan",
+   "teknik": "2D flat, Kad kamus",
+   "sfx": "pop",
+   "sari_kata": "Kami orang perlih, kami tak cakap lama tak nampok,",
+   "cap_suara": "20.96–23.78 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH10",
+   "tajuk": "Lama tak KELIH",
+   "mula": 23.95,
+   "tamat": 26.05,
+   "babak": "B2 · Lama Tak Kelih",
+   "lokasi": "LOK-KAMPUNG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Tunjuk mata → muka pelancong",
+   "gerakan": "Tunjuk ke mata",
+   "ekspresi": "Terpinga-pinga",
+   "dialog": "P: kami cakap lama tak kelih",
+   "sudut": "Dekat → sangat dekat",
+   "gerak_kamera": "Zum mengejut pada 'kelih'",
+   "teknik": "2D flat, Bingkai hentakan",
+   "sfx": "record scratch",
+   "sari_kata": "kami cakap lama tak kelih",
+   "cap_suara": "24.06–25.88 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH11",
+   "tajuk": "Kelih apa?",
+   "mula": 26.05,
+   "tamat": 28.4,
+   "babak": "B2 · Lama Tak Kelih",
+   "lokasi": "LOK-KAMPUNG-PERLIS",
+   "watak": [
+    "PELANCONG"
+   ],
+   "visual": "Tanda soal besar",
+   "gerakan": "Garu kepala",
+   "ekspresi": "Keliru",
+   "dialog": "A: Hah? Lama tak kelih? Kelih apa?",
+   "sudut": "Dekat pelancong",
+   "gerak_kamera": "Hentakan pada 'Hah' & 'Kelih'",
+   "teknik": "2D flat, Tanda soal",
+   "sfx": "boing",
+   "sari_kata": "Hah? Lama tak kelih? Kelih apa?",
+   "cap_suara": "26.18–28.18 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH12",
+   "tajuk": "Jom pi nat",
+   "mula": 28.4,
+   "tamat": 31.4,
+   "babak": "B3 · Jom Pi Nat",
+   "lokasi": "LOK-NAT-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Nat meriah: gerai berkanopi, longgok sayur",
+   "gerakan": "Perlis tarik tangan pelancong",
+   "ekspresi": "Ceria / terkejut",
+   "dialog": "P: Kami orang perlih, kami tak cakap nak pi pasor,",
+   "sudut": "Lebar",
+   "gerak_kamera": "Ikut gerakan",
+   "teknik": "2D flat, Kitaran jalan",
+   "sfx": "langkah",
+   "sari_kata": "Kami orang perlih, kami tak cakap nak pi pasor,",
+   "cap_suara": "28.54–31.18 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH13",
+   "tajuk": "Beli sayuq",
+   "mula": 31.4,
+   "tamat": 34.0,
+   "babak": "B3 · Jom Pi Nat",
+   "lokasi": "LOK-NAT-PERLIS",
+   "watak": [
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Gerai sayur, mak cik penjual",
+   "gerakan": "Ambil kobis",
+   "ekspresi": "Gembira",
+   "dialog": "P: kami cakap jom pi nat sat beli sayuq",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Percikan",
+   "sfx": "pop",
+   "sari_kata": "kami cakap jom pi nat sat beli sayuq",
+   "cap_suara": "31.54–33.78 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH14",
+   "tajuk": "Nat dalam game?",
+   "mula": 34.0,
+   "tamat": 37.25,
+   "babak": "B3 · Jom Pi Nat",
+   "lokasi": "LOK-NAT-PERLIS",
+   "watak": [
+    "PELANCONG"
+   ],
+   "visual": "Gelembung fikiran alat kawalan permainan",
+   "gerakan": "Terfikir",
+   "ekspresi": "Keliru → faham salah",
+   "dialog": "A: Nat? Nat mana pulak? Aku ingat nat dalam game!",
+   "sudut": "Dekat pelancong",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Gelembung fikiran",
+   "sfx": "boing",
+   "sari_kata": "Nat? Nat mana pulak? Aku ingat nat dalam game!",
+   "cap_suara": "34.14–37.10 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH15",
+   "tajuk": "Makan puluit",
+   "mula": 37.25,
+   "tamat": 39.68,
+   "babak": "B3 · Jom Pi Nat",
+   "lokasi": "LOK-NAT-PERLIS",
+   "watak": [
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Sisipan dekat pulut + mangga",
+   "gerakan": "Suap ke mulut",
+   "ekspresi": "Gembira",
+   "dialog": "P: Kami orang perlih kami makan puluit,",
+   "sudut": "Dekat → sisipan",
+   "gerak_kamera": "Potong",
+   "teknik": "2D flat, Sisipan",
+   "sfx": "ting",
+   "sari_kata": "Kami orang perlih kami makan puluit,",
+   "cap_suara": "37.40–39.52 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH16",
+   "tajuk": "Sakit lutuit",
+   "mula": 39.68,
+   "tamat": 42.25,
+   "babak": "B3 · Jom Pi Nat",
+   "lokasi": "LOK-NAT-PERLIS",
+   "watak": [
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Pakai kasut sebelah kaki",
+   "gerakan": "Angkat kaki, pegang lutut",
+   "ekspresi": "Sakit, air mata",
+   "dialog": "P: sat nak pakai kasuit ah sakit lutuit",
+   "sudut": "Sedang",
+   "gerak_kamera": "Hentakan pada 'sakit'",
+   "teknik": "2D flat, Percikan sakit",
+   "sfx": "hit",
+   "sari_kata": "sat nak pakai kasuit ah sakit lutuit",
+   "cap_suara": "39.82–42.18 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH17",
+   "tajuk": "Sakit pergi mana?",
+   "mula": 42.25,
+   "tamat": 44.2,
+   "babak": "B4 · Bahasa Lain",
+   "lokasi": "LOK-GEDUNG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Depan gedung (hospital)",
+   "gerakan": "Pelancong tunjuk bangunan",
+   "ekspresi": "Keliru",
+   "dialog": "A: Weh, kalau sakit nak pergi mana?",
+   "sudut": "Lebar",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "whoosh",
+   "sari_kata": "Weh, kalau sakit nak pergi mana?",
+   "cap_suara": "42.40–44.02 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH18",
+   "tajuk": "Gedung la!",
+   "mula": 44.2,
+   "tamat": 45.38,
+   "babak": "B4 · Bahasa Lain",
+   "lokasi": "LOK-GEDUNG-PERLIS",
+   "watak": [
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Jawapan selamba",
+   "gerakan": "Ibu jari ke belakang",
+   "ekspresi": "Separuh mata",
+   "dialog": "P: Gedung la!",
+   "sudut": "Dekat Perlis",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "pop",
+   "sari_kata": "Gedung la!",
+   "cap_suara": "44.34–45.04 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH19",
+   "tajuk": "Gedung apa?!",
+   "mula": 45.38,
+   "tamat": 47.45,
+   "babak": "B4 · Bahasa Lain",
+   "lokasi": "LOK-GEDUNG-PERLIS",
+   "watak": [
+    "PELANCONG"
+   ],
+   "visual": "Tanda soal",
+   "gerakan": "Kaku",
+   "ekspresi": "Terkejut",
+   "dialog": "A: Hah?! Gedung apa?!",
+   "sudut": "Dekat pelancong",
+   "gerak_kamera": "Zum mengejut",
+   "teknik": "2D flat, Bingkai hentakan",
+   "sfx": "record scratch",
+   "sari_kata": "Hah?! Gedung apa?!",
+   "cap_suara": "45.50–46.62 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH20",
+   "tajuk": "Hospital la!",
+   "mula": 47.45,
+   "tamat": 48.95,
+   "babak": "B4 · Bahasa Lain",
+   "lokasi": "LOK-GEDUNG-PERLIS",
+   "watak": [
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Angkat bahu",
+   "gerakan": "Dua tangan terbuka",
+   "ekspresi": "Selamba",
+   "dialog": "P: Hospital la!",
+   "sudut": "Dekat Perlis",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Kad kamus",
+   "sfx": "pop",
+   "sari_kata": "Hospital la!",
+   "cap_suara": "47.60–48.52 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH21",
+   "tajuk": "Kalau menjerit?",
+   "mula": 48.95,
+   "tamat": 50.1,
+   "babak": "B4 · Bahasa Lain",
+   "lokasi": "LOK-GEDUNG-PERLIS",
+   "watak": [
+    "PELANCONG"
+   ],
+   "visual": "Bertanya",
+   "gerakan": "Tangan ke mulut",
+   "ekspresi": "Ingin tahu",
+   "dialog": "A: Kalau orang menjerit?",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, -",
+   "sfx": "-",
+   "sari_kata": "Kalau orang menjerit?",
+   "cap_suara": "49.14–50.00 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH22",
+   "tajuk": "Jerkoh la!",
+   "mula": 50.1,
+   "tamat": 51.5,
+   "babak": "B4 · Bahasa Lain",
+   "lokasi": "LOK-GEDUNG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Kepala menjerit di tingkap gedung",
+   "gerakan": "-",
+   "ekspresi": "Terkejut",
+   "dialog": "P: Jerkoh la!",
+   "sudut": "Sedang → tingkap",
+   "gerak_kamera": "Zum ke bangunan",
+   "teknik": "2D flat, Gegar",
+   "sfx": "jeritan",
+   "sari_kata": "Jerkoh la!",
+   "cap_suara": "50.24–50.96 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH23",
+   "tajuk": "Nak kelam doh ni",
+   "mula": 51.5,
+   "tamat": 52.55,
+   "babak": "B5 · Kelam Dah",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Bendang senja jingga, gelembung kata (baris tiada dalam rakaman)",
+   "gerakan": "Tunjuk matahari",
+   "ekspresi": "Tenang",
+   "dialog": "(tiada dialog)",
+   "sudut": "Lebar",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Gelembung kata",
+   "sfx": "angin",
+   "sari_kata": "—",
+   "cap_suara": "—",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH24",
+   "tajuk": "Kelam? Gelap ke?!",
+   "mula": 52.55,
+   "tamat": 54.15,
+   "babak": "B5 · Kelam Dah",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG"
+   ],
+   "visual": "Cahaya senja",
+   "gerakan": "Kaku",
+   "ekspresi": "Keliru",
+   "dialog": "A: Kelam? Gelap ke?!",
+   "sudut": "Dekat pelancong",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Tanda soal",
+   "sfx": "boing",
+   "sari_kata": "Kelam? Gelap ke?!",
+   "cap_suara": "52.62–53.90 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH25",
+   "tajuk": "Kelam tu gelap",
+   "mula": 54.15,
+   "tamat": 56.42,
+   "babak": "B5 · Kelam Dah",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Pada 'gelap' skrin menjadi gelap seketika",
+   "gerakan": "Angguk",
+   "ekspresi": "Gembira",
+   "dialog": "P: Haah! Kelam tu gelap.",
+   "sudut": "Dekat Perlis",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Lampu padam",
+   "sfx": "whoosh",
+   "sari_kata": "Haah! Kelam tu gelap.",
+   "cap_suara": "54.28–56.24 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH26",
+   "tajuk": "Menyatuh",
+   "mula": 56.42,
+   "tamat": 58.08,
+   "babak": "B5 · Kelam Dah",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Matahari terbenam ke kaki langit",
+   "gerakan": "Tunjuk",
+   "ekspresi": "Kagum",
+   "dialog": "P: Sunset tu menyatuh.",
+   "sudut": "Lebar",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Selang masa",
+   "sfx": "angin",
+   "sari_kata": "Sunset tu menyatuh.",
+   "cap_suara": "56.50–57.88 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH27",
+   "tajuk": "Mentenaik",
+   "mula": 58.08,
+   "tamat": 60.75,
+   "babak": "B5 · Kelam Dah",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Langit malam → subuh → pagi, matahari naik",
+   "gerakan": "Tunjuk ke atas",
+   "ekspresi": "Kagum",
+   "dialog": "P: Mentenaik tu sunrise, matahari naik!",
+   "sudut": "Lebar",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Selang masa",
+   "sfx": "glissando",
+   "sari_kata": "Mentenaik tu sunrise, matahari naik!",
+   "cap_suara": "58.16–60.60 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH28",
+   "tajuk": "Pergh!",
+   "mula": 60.75,
+   "tamat": 63.95,
+   "babak": "B5 · Kelam Dah",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG"
+   ],
+   "visual": "Bintang berpusing atas kepala",
+   "gerakan": "Pegang kepala dua tangan",
+   "ekspresi": "Mata berpusing",
+   "dialog": "A: Pergh! Banyak betul bahasa korang!",
+   "sudut": "Dekat pelancong",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, Pening",
+   "sfx": "boing",
+   "sari_kata": "Pergh! Banyak betul bahasa korang!",
+   "cap_suara": "60.84–63.04 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH29",
+   "tajuk": "Satu Malaysia",
+   "mula": 63.95,
+   "tamat": 67.55,
+   "babak": "Penutup",
+   "lokasi": "LOK-KAMPUNG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Penduduk kampung, gelembung perkataan Perlis timbul",
+   "gerakan": "Bersorak",
+   "ekspresi": "Gembira / pening",
+   "dialog": "N: Inilah jadinya kalau satu Malaysia guna loghat Perlis.",
+   "sudut": "Lebar",
+   "gerak_kamera": "Tarik keluar",
+   "teknik": "2D flat, Gelembung kata",
+   "sfx": "pop",
+   "sari_kata": "Inilah jadinya kalau satu Malaysia guna loghat Perlis.",
+   "cap_suara": "64.16–67.30 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH30",
+   "tajuk": "Pening kepala",
+   "mula": 67.55,
+   "tamat": 70.4,
+   "babak": "Penutup",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "AKU DAH TAK FAHAM!",
+   "gerakan": "Pegang kepala",
+   "ekspresi": "Mata berpusing, air mata",
+   "dialog": "N: Orang luar boleh pening kepala dibuatnya!",
+   "sudut": "Sedang",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D flat, Teks besar",
+   "sfx": "hit",
+   "sari_kata": "Orang luar boleh pening kepala dibuatnya!",
+   "cap_suara": "67.70–70.10 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH31",
+   "tajuk": "Orang Perlih, betuih tak?!",
+   "mula": 70.4,
+   "tamat": 73.14,
+   "babak": "Penutup",
+   "lokasi": "LOK-BENDANG-PERLIS",
+   "watak": [
+    "PELANCONG",
+    "LELAKI-PERLIS"
+   ],
+   "visual": "Konfeti, kad akhir",
+   "gerakan": "Angkat tangan bersorak",
+   "ekspresi": "Gembira",
+   "dialog": "A+P: ORANG PERLIH, BETUIH TAK?! 😂",
+   "sudut": "Sedang",
+   "gerak_kamera": "Tarik keluar",
+   "teknik": "2D flat, Konfeti",
+   "sfx": "fanfare",
+   "sari_kata": "—",
+   "cap_suara": "70.50–72.14 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  }
+ ],
+ "kata_kunci": {
+  "ketiaq": 4.5,
+  "petak": 17.72,
+  "kelih": 25.36,
+  "hah": 26.18,
+  "nat_game": 35.66,
+  "sakit": 41.18,
+  "hah2": 45.5,
+  "jerkoh": 50.82,
+  "gelap": 55.7,
+  "kamera": 8.64
+ },
+ "kamus_masa": [
+  4.94,
+  16.0,
+  17.72,
+  25.36,
+  32.76,
+  33.42,
+  39.04,
+  40.5,
+  41.6,
+  47.6,
+  50.24,
+  54.98,
+  57.26,
+  58.16
+ ]
+}

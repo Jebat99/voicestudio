@@ -1,0 +1,1374 @@
+{
+ "episod": {
+  "kod": "EP009",
+  "tajuk": "POV: Kau Orang Selangor 😂🔥",
+  "format": "B — Apa Jadi Kalau? (sketsa POV, 2D flat)",
+  "audio": "suara/narasi.wav",
+  "audio_campuran": "suara/campuran.wav",
+  "audio_asal": "suara/narasi_asal.mp3",
+  "durasi_audio": 42.92,
+  "enjin": "remotion-2d"
+ },
+ "sari_kata": [
+  {
+   "mula": 1.041,
+   "tamat": 1.481,
+   "teks": "POV:",
+   "watak": "N",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "POV:",
+     "mula": 1.041,
+     "tamat": 1.421
+    }
+   ]
+  },
+  {
+   "mula": 1.961,
+   "tamat": 2.721,
+   "teks": "Kau orang Selangor",
+   "watak": "N",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "Kau",
+     "mula": 1.961,
+     "tamat": 2.081
+    },
+    {
+     "w": "orang",
+     "mula": 2.081,
+     "tamat": 2.281
+    },
+    {
+     "w": "Selangor",
+     "mula": 2.281,
+     "tamat": 2.661
+    }
+   ]
+  },
+  {
+   "mula": 3.162,
+   "tamat": 4.562,
+   "teks": "WEH! Korang Selangor ke?!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "WEH!",
+     "mula": 3.162,
+     "tamat": 3.322
+    },
+    {
+     "w": "Korang",
+     "mula": 3.682,
+     "tamat": 3.982
+    },
+    {
+     "w": "Selangor",
+     "mula": 3.982,
+     "tamat": 4.422
+    },
+    {
+     "w": "ke?!",
+     "mula": 4.422,
+     "tamat": 4.502
+    }
+   ]
+  },
+  {
+   "mula": 4.943,
+   "tamat": 5.683,
+   "teks": "Haah, kenapa?",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Haah,",
+     "mula": 4.943,
+     "tamat": 5.343
+    },
+    {
+     "w": "kenapa?",
+     "mula": 5.343,
+     "tamat": 5.623
+    }
+   ]
+  },
+  {
+   "mula": 6.003,
+   "tamat": 7.244,
+   "teks": "Perh, budak KL……",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Perh,",
+     "mula": 6.003,
+     "tamat": 6.263
+    },
+    {
+     "w": "budak",
+     "mula": 6.263,
+     "tamat": 6.644
+    },
+    {
+     "w": "KL……",
+     "mula": 6.644,
+     "tamat": 7.184
+    }
+   ]
+  },
+  {
+   "mula": 7.504,
+   "tamat": 9.025,
+   "teks": "selalu pergi KLCC ni……",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "selalu",
+     "mula": 7.504,
+     "tamat": 7.904
+    },
+    {
+     "w": "pergi",
+     "mula": 7.904,
+     "tamat": 8.144
+    },
+    {
+     "w": "KLCC",
+     "mula": 8.144,
+     "tamat": 8.885
+    },
+    {
+     "w": "ni……",
+     "mula": 8.885,
+     "tamat": 8.965
+    }
+   ]
+  },
+  {
+   "mula": 9.425,
+   "tamat": 10.746,
+   "teks": "weh kat Selangor TAKDE AIR eh……",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "weh",
+     "mula": 9.425,
+     "tamat": 9.645
+    },
+    {
+     "w": "kat",
+     "mula": 9.645,
+     "tamat": 9.785
+    },
+    {
+     "w": "Selangor",
+     "mula": 9.785,
+     "tamat": 10.105
+    },
+    {
+     "w": "TAKDE",
+     "mula": 10.105,
+     "tamat": 10.326
+    },
+    {
+     "w": "AIR",
+     "mula": 10.326,
+     "tamat": 10.586
+    },
+    {
+     "w": "eh……",
+     "mula": 10.586,
+     "tamat": 10.686
+    }
+   ]
+  },
+  {
+   "mula": 11.026,
+   "tamat": 12.767,
+   "teks": "weh tak mandi, BUSUK do kau!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "weh",
+     "mula": 11.026,
+     "tamat": 11.326
+    },
+    {
+     "w": "tak",
+     "mula": 11.326,
+     "tamat": 11.486
+    },
+    {
+     "w": "mandi,",
+     "mula": 11.486,
+     "tamat": 11.866
+    },
+    {
+     "w": "BUSUK",
+     "mula": 11.866,
+     "tamat": 12.367
+    },
+    {
+     "w": "do",
+     "mula": 12.367,
+     "tamat": 12.527
+    },
+    {
+     "w": "kau!",
+     "mula": 12.527,
+     "tamat": 12.707
+    }
+   ]
+  },
+  {
+   "mula": 13.167,
+   "tamat": 13.847,
+   "teks": "Apa kabar Man?",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Apa",
+     "mula": 13.167,
+     "tamat": 13.347
+    },
+    {
+     "w": "kabar",
+     "mula": 13.347,
+     "tamat": 13.627
+    },
+    {
+     "w": "Man?",
+     "mula": 13.627,
+     "tamat": 13.787
+    }
+   ]
+  },
+  {
+   "mula": 14.288,
+   "tamat": 15.728,
+   "teks": "F*aaak… tak strong dowh,",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "F*aaak…",
+     "mula": 14.288,
+     "tamat": 14.948
+    },
+    {
+     "w": "tak",
+     "mula": 14.948,
+     "tamat": 15.128
+    },
+    {
+     "w": "strong",
+     "mula": 15.128,
+     "tamat": 15.568
+    },
+    {
+     "w": "dowh,",
+     "mula": 15.568,
+     "tamat": 15.668
+    }
+   ]
+  },
+  {
+   "mula": 15.769,
+   "tamat": 16.689,
+   "teks": "jari kau CACAT……",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "jari",
+     "mula": 15.769,
+     "tamat": 15.989
+    },
+    {
+     "w": "kau",
+     "mula": 15.989,
+     "tamat": 16.129
+    },
+    {
+     "w": "CACAT……",
+     "mula": 16.129,
+     "tamat": 16.629
+    }
+   ]
+  },
+  {
+   "mula": 16.829,
+   "tamat": 18.35,
+   "teks": "macam mana aku nak salam petik kau……",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "macam",
+     "mula": 16.829,
+     "tamat": 17.049
+    },
+    {
+     "w": "mana",
+     "mula": 17.049,
+     "tamat": 17.309
+    },
+    {
+     "w": "aku",
+     "mula": 17.309,
+     "tamat": 17.449
+    },
+    {
+     "w": "nak",
+     "mula": 17.449,
+     "tamat": 17.57
+    },
+    {
+     "w": "salam",
+     "mula": 17.57,
+     "tamat": 17.79
+    },
+    {
+     "w": "petik",
+     "mula": 17.79,
+     "tamat": 18.09
+    },
+    {
+     "w": "kau……",
+     "mula": 18.09,
+     "tamat": 18.29
+    }
+   ]
+  },
+  {
+   "mula": 18.57,
+   "tamat": 19.531,
+   "teks": "tak KLIK la macam ni.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "tak",
+     "mula": 18.57,
+     "tamat": 18.79
+    },
+    {
+     "w": "KLIK",
+     "mula": 18.79,
+     "tamat": 19.07
+    },
+    {
+     "w": "la",
+     "mula": 19.07,
+     "tamat": 19.17
+    },
+    {
+     "w": "macam",
+     "mula": 19.17,
+     "tamat": 19.411
+    },
+    {
+     "w": "ni.",
+     "mula": 19.411,
+     "tamat": 19.471
+    }
+   ]
+  },
+  {
+   "mula": 20.091,
+   "tamat": 21.712,
+   "teks": "Sori man, aku tak perfect.",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Sori",
+     "mula": 20.091,
+     "tamat": 20.411
+    },
+    {
+     "w": "man,",
+     "mula": 20.411,
+     "tamat": 20.911
+    },
+    {
+     "w": "aku",
+     "mula": 20.911,
+     "tamat": 21.091
+    },
+    {
+     "w": "tak",
+     "mula": 21.091,
+     "tamat": 21.211
+    },
+    {
+     "w": "perfect.",
+     "mula": 21.211,
+     "tamat": 21.652
+    }
+   ]
+  },
+  {
+   "mula": 21.952,
+   "tamat": 24.713,
+   "teks": "Weeeeyh tak strong do ko Man, tak strong do,",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Weeeeyh",
+     "mula": 21.952,
+     "tamat": 22.552
+    },
+    {
+     "w": "tak",
+     "mula": 22.552,
+     "tamat": 22.732
+    },
+    {
+     "w": "strong",
+     "mula": 22.732,
+     "tamat": 23.153
+    },
+    {
+     "w": "do",
+     "mula": 23.153,
+     "tamat": 23.333
+    },
+    {
+     "w": "ko",
+     "mula": 23.333,
+     "tamat": 23.493
+    },
+    {
+     "w": "Man,",
+     "mula": 23.493,
+     "tamat": 23.993
+    },
+    {
+     "w": "tak",
+     "mula": 23.993,
+     "tamat": 24.173
+    },
+    {
+     "w": "strong",
+     "mula": 24.173,
+     "tamat": 24.573
+    },
+    {
+     "w": "do,",
+     "mula": 24.573,
+     "tamat": 24.653
+    }
+   ]
+  },
+  {
+   "mula": 24.913,
+   "tamat": 26.855,
+   "teks": "tak strong do, bapak kau orang susah.",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "tak",
+     "mula": 24.913,
+     "tamat": 25.114
+    },
+    {
+     "w": "strong",
+     "mula": 25.114,
+     "tamat": 25.474
+    },
+    {
+     "w": "do,",
+     "mula": 25.474,
+     "tamat": 25.634
+    },
+    {
+     "w": "bapak",
+     "mula": 25.634,
+     "tamat": 26.134
+    },
+    {
+     "w": "kau",
+     "mula": 26.134,
+     "tamat": 26.254
+    },
+    {
+     "w": "orang",
+     "mula": 26.254,
+     "tamat": 26.434
+    },
+    {
+     "w": "susah.",
+     "mula": 26.434,
+     "tamat": 26.795
+    }
+   ]
+  },
+  {
+   "mula": 27.135,
+   "tamat": 28.696,
+   "teks": "Sekarang ni zaman MAZLAN tau!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Sekarang",
+     "mula": 27.135,
+     "tamat": 27.475
+    },
+    {
+     "w": "ni",
+     "mula": 27.475,
+     "tamat": 27.595
+    },
+    {
+     "w": "zaman",
+     "mula": 27.595,
+     "tamat": 27.895
+    },
+    {
+     "w": "MAZLAN",
+     "mula": 27.895,
+     "tamat": 28.415
+    },
+    {
+     "w": "tau!",
+     "mula": 28.415,
+     "tamat": 28.636
+    }
+   ]
+  },
+  {
+   "mula": 29.076,
+   "tamat": 30.236,
+   "teks": "Kau pa hal, nak gaduh ke?",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Kau",
+     "mula": 29.076,
+     "tamat": 29.236
+    },
+    {
+     "w": "pa",
+     "mula": 29.236,
+     "tamat": 29.356
+    },
+    {
+     "w": "hal,",
+     "mula": 29.356,
+     "tamat": 29.536
+    },
+    {
+     "w": "nak",
+     "mula": 29.536,
+     "tamat": 29.676
+    },
+    {
+     "w": "gaduh",
+     "mula": 29.676,
+     "tamat": 30.096
+    },
+    {
+     "w": "ke?",
+     "mula": 30.096,
+     "tamat": 30.176
+    }
+   ]
+  },
+  {
+   "mula": 30.677,
+   "tamat": 32.017,
+   "teks": "Kau GOY tak? Kau GOY tak?!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Kau",
+     "mula": 30.677,
+     "tamat": 30.837
+    },
+    {
+     "w": "GOY",
+     "mula": 30.837,
+     "tamat": 31.077
+    },
+    {
+     "w": "tak?",
+     "mula": 31.077,
+     "tamat": 31.357
+    },
+    {
+     "w": "Kau",
+     "mula": 31.357,
+     "tamat": 31.557
+    },
+    {
+     "w": "GOY",
+     "mula": 31.557,
+     "tamat": 31.817
+    },
+    {
+     "w": "tak?!",
+     "mula": 31.817,
+     "tamat": 31.957
+    }
+   ]
+  },
+  {
+   "mula": 32.358,
+   "tamat": 34.118,
+   "teks": "Aku goy?! Kau ingat aku TAKUT?!",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Aku",
+     "mula": 32.358,
+     "tamat": 32.738
+    },
+    {
+     "w": "goy?!",
+     "mula": 32.738,
+     "tamat": 33.278
+    },
+    {
+     "w": "Kau",
+     "mula": 33.278,
+     "tamat": 33.398
+    },
+    {
+     "w": "ingat",
+     "mula": 33.398,
+     "tamat": 33.558
+    },
+    {
+     "w": "aku",
+     "mula": 33.558,
+     "tamat": 33.718
+    },
+    {
+     "w": "TAKUT?!",
+     "mula": 33.718,
+     "tamat": 34.058
+    }
+   ]
+  },
+  {
+   "mula": 34.379,
+   "tamat": 36.6,
+   "teks": "Begitulah kehidupan kalau kau orang Selangor.",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Begitulah",
+     "mula": 34.379,
+     "tamat": 35.019
+    },
+    {
+     "w": "kehidupan",
+     "mula": 35.019,
+     "tamat": 35.559
+    },
+    {
+     "w": "kalau",
+     "mula": 35.559,
+     "tamat": 35.839
+    },
+    {
+     "w": "kau",
+     "mula": 35.839,
+     "tamat": 36.02
+    },
+    {
+     "w": "orang",
+     "mula": 36.02,
+     "tamat": 36.22
+    },
+    {
+     "w": "Selangor.",
+     "mula": 36.22,
+     "tamat": 36.54
+    }
+   ]
+  },
+  {
+   "mula": 36.92,
+   "tamat": 39.501,
+   "teks": "Belum sempat gaduh, satu taman dah keluar tengok!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Belum",
+     "mula": 36.92,
+     "tamat": 37.18
+    },
+    {
+     "w": "sempat",
+     "mula": 37.18,
+     "tamat": 37.5
+    },
+    {
+     "w": "gaduh,",
+     "mula": 37.5,
+     "tamat": 38.081
+    },
+    {
+     "w": "satu",
+     "mula": 38.081,
+     "tamat": 38.381
+    },
+    {
+     "w": "taman",
+     "mula": 38.381,
+     "tamat": 38.841
+    },
+    {
+     "w": "dah",
+     "mula": 38.841,
+     "tamat": 38.961
+    },
+    {
+     "w": "keluar",
+     "mula": 38.961,
+     "tamat": 39.201
+    },
+    {
+     "w": "tengok!",
+     "mula": 39.201,
+     "tamat": 39.441
+    }
+   ]
+  },
+  {
+   "mula": 40.542,
+   "tamat": 42.703,
+   "teks": "ORANG SELANGOR, KORANG FAHAM TAK?!",
+   "watak": "A+B",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "ORANG",
+     "mula": 40.542,
+     "tamat": 40.802
+    },
+    {
+     "w": "SELANGOR,",
+     "mula": 40.802,
+     "tamat": 41.522
+    },
+    {
+     "w": "KORANG",
+     "mula": 41.522,
+     "tamat": 41.823
+    },
+    {
+     "w": "FAHAM",
+     "mula": 41.823,
+     "tamat": 42.283
+    },
+    {
+     "w": "TAK?!",
+     "mula": 42.283,
+     "tamat": 42.643
+    }
+   ]
+  }
+ ],
+ "cakap": [
+  {
+   "watak": "A",
+   "mula": 3.162,
+   "tamat": 4.562
+  },
+  {
+   "watak": "B",
+   "mula": 4.943,
+   "tamat": 5.683
+  },
+  {
+   "watak": "A",
+   "mula": 6.003,
+   "tamat": 13.847
+  },
+  {
+   "watak": "B",
+   "mula": 14.288,
+   "tamat": 19.531
+  },
+  {
+   "watak": "A",
+   "mula": 20.091,
+   "tamat": 28.696
+  },
+  {
+   "watak": "B",
+   "mula": 29.076,
+   "tamat": 30.236
+  },
+  {
+   "watak": "A",
+   "mula": 30.677,
+   "tamat": 32.017
+  },
+  {
+   "watak": "B",
+   "mula": 32.358,
+   "tamat": 34.118
+  },
+  {
+   "watak": "A",
+   "mula": 40.542,
+   "tamat": 42.703
+  },
+  {
+   "watak": "B",
+   "mula": 40.542,
+   "tamat": 42.703
+  }
+ ],
+ "overlay": [
+  {
+   "jenis": "tajuk",
+   "mula": 0.941,
+   "tamat": 3.112,
+   "baris": [
+    "POV:",
+    "KAU ORANG",
+    "SELANGOR 😂🔥"
+   ],
+   "masa": [
+    0.981,
+    1.921,
+    2.241
+   ]
+  },
+  {
+   "jenis": "pop",
+   "mula": 6.213,
+   "tamat": 7.463,
+   "teks": "BUDAK KL? 😏",
+   "x": 540,
+   "y": 430,
+   "warna": "#FFD23F",
+   "rot": -6
+  },
+  {
+   "jenis": "kilat",
+   "mula": 10.105,
+   "tamat": 10.705
+  },
+  {
+   "jenis": "pop",
+   "mula": 10.105,
+   "tamat": 11.055,
+   "teks": "TAKDE AIR 🚱",
+   "x": 540,
+   "y": 420,
+   "warna": "#7EC8F2",
+   "rot": 5
+  },
+  {
+   "jenis": "pop",
+   "mula": 11.866,
+   "tamat": 12.866,
+   "teks": "BUSUK DO! 🤢",
+   "x": 540,
+   "y": 420,
+   "warna": "#8BC34A",
+   "rot": -5
+  },
+  {
+   "jenis": "pop",
+   "mula": 18.74,
+   "tamat": 19.89,
+   "teks": "*TAK KLIK* ❌",
+   "x": 540,
+   "y": 420,
+   "warna": "#FF4D5E",
+   "rot": 4
+  },
+  {
+   "jenis": "pop",
+   "mula": 27.895,
+   "tamat": 28.945,
+   "teks": "ZAMAN MAZLAN 💪",
+   "x": 540,
+   "y": 420,
+   "warna": "#FFD23F",
+   "rot": -4
+  },
+  {
+   "jenis": "pop",
+   "mula": 30.837,
+   "tamat": 32.037,
+   "teks": "GOY?! 😤",
+   "x": 540,
+   "y": 420,
+   "warna": "#FF4D5E",
+   "rot": 6
+  },
+  {
+   "jenis": "letterbox",
+   "mula": 21.739,
+   "tamat": 34.228
+  },
+  {
+   "jenis": "akhir",
+   "mula": 43.073,
+   "tamat": 45.62,
+   "baris": [
+    "ORANG SELANGOR,",
+    "KORANG FAHAM TAK?! 😂🔥"
+   ],
+   "nota": "Gurauan mesra. Tiada niat menghina mana-mana pihak.",
+   "latar": true
+  },
+  {
+   "jenis": "besar",
+   "mula": 40.462,
+   "tamat": 43.073,
+   "baris": [
+    "ORANG SELANGOR,",
+    "KORANG FAHAM TAK?!"
+   ]
+  }
+ ],
+ "scene": [
+  {
+   "id": "SH01",
+   "tajuk": "POV + Weh!",
+   "mula": 0,
+   "tamat": 4.8,
+   "babak": "B1 · Identiti",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Pembukaan: narator baca tajuk \"POV: Kau orang Selangor\" di syot lebar meja mamak, kemudian A menjerit.",
+   "gerakan": "Weh!",
+   "ekspresi": "Keterlaluan",
+   "dialog": "N: POV: / N: Kau orang Selangor / A: WEH! Korang Selangor ke?!",
+   "sudut": "Lebar dua orang → sedang A",
+   "gerak_kamera": "Zum masuk pantas (punch-in)",
+   "teknik": "2D flat vektor, lip-sync, gegar kamera",
+   "sfx": "",
+   "sari_kata": "WEH! Korang Selangor ke?!",
+   "cap_suara": "1.04–4.56 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH02",
+   "tajuk": "Haah, kenapa?",
+   "mula": 4.8,
+   "tamat": 5.85,
+   "babak": "B1 · Identiti",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Haah, kenapa?",
+   "gerakan": "Haah, kenapa?",
+   "ekspresi": "Keterlaluan",
+   "dialog": "B: Haah, kenapa?",
+   "sudut": "Dekat B (bahu ke atas)",
+   "gerak_kamera": "Statik, tolak masuk perlahan",
+   "teknik": "2D flat, mata separuh tertutup, teh tarik",
+   "sfx": "",
+   "sari_kata": "Haah, kenapa?",
+   "cap_suara": "4.94–5.68 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH03",
+   "tajuk": "Budak KL?",
+   "mula": 5.85,
+   "tamat": 7.4,
+   "babak": "B1 · Identiti",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Budak KL?",
+   "gerakan": "Budak KL?",
+   "ekspresi": "Keterlaluan",
+   "dialog": "A: Perh, budak KL……",
+   "sudut": "Dekat A",
+   "gerak_kamera": "Tolak masuk perlahan",
+   "teknik": "2D flat, ibu jari ke dada, kilauan",
+   "sfx": "",
+   "sari_kata": "Perh, budak KL……",
+   "cap_suara": "6.00–7.24 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH04",
+   "tajuk": "Takde air",
+   "mula": 7.4,
+   "tamat": 10.92,
+   "babak": "B1 · Identiti",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Takde air",
+   "gerakan": "Takde air",
+   "ekspresi": "Keterlaluan",
+   "dialog": "A: selalu pergi KLCC ni…… / A: weh kat Selangor TAKDE AIR eh……",
+   "sudut": "Sedang lebar A + KLCC → dekat B",
+   "gerak_kamera": "Tolak masuk, potong ke B pada 'takde'",
+   "teknik": "2D flat, kilauan KLCC, awan hitam, latar digelapkan",
+   "sfx": "",
+   "sari_kata": "selalu pergi KLCC ni…… weh kat Selangor TAKDE AIR eh……",
+   "cap_suara": "7.50–10.75 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH05",
+   "tajuk": "Busuk do",
+   "mula": 10.92,
+   "tamat": 12.92,
+   "babak": "B1 · Identiti",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Busuk do",
+   "gerakan": "Busuk do",
+   "ekspresi": "Keterlaluan",
+   "dialog": "A: weh tak mandi, BUSUK do kau!",
+   "sudut": "Sedang dua orang",
+   "gerak_kamera": "Zum hentakan pada 'do'",
+   "teknik": "2D flat, garis bau + lalat, muka hijau",
+   "sfx": "",
+   "sari_kata": "weh tak mandi, BUSUK do kau!",
+   "cap_suara": "11.03–12.77 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH06",
+   "tajuk": "Apa kabar Man",
+   "mula": 12.92,
+   "tamat": 14.15,
+   "babak": "B2 · Salam",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Apa kabar Man",
+   "gerakan": "Apa kabar Man",
+   "ekspresi": "Keterlaluan",
+   "dialog": "A: Apa kabar Man?",
+   "sudut": "Lebar berdiri",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, IK lengan salam",
+   "sfx": "",
+   "sari_kata": "Apa kabar Man?",
+   "cap_suara": "13.17–13.85 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH07",
+   "tajuk": "Salam petik",
+   "mula": 14.15,
+   "tamat": 16.75,
+   "babak": "B2 · Salam",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Salam petik",
+   "gerakan": "Salam petik",
+   "ekspresi": "Keterlaluan",
+   "dialog": "B: F*aaak… tak strong dowh, / B: jari kau CACAT……",
+   "sudut": "Sisipan dekat tangan → sedang B",
+   "gerak_kamera": "Potong",
+   "teknik": "2D flat, tangan besar, jari bertampal, latar kabur",
+   "sfx": "",
+   "sari_kata": "F*aaak… tak strong dowh, jari kau CACAT……",
+   "cap_suara": "14.29–16.69 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH08",
+   "tajuk": "Jari cacat",
+   "mula": 16.75,
+   "tamat": 19.899,
+   "babak": "B2 · Salam",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Jari cacat",
+   "gerakan": "Jari cacat",
+   "ekspresi": "Keterlaluan",
+   "dialog": "B: macam mana aku nak salam petik kau…… / B: tak KLIK la macam ni.",
+   "sudut": "Sedang B",
+   "gerak_kamera": "Statik",
+   "teknik": "2D flat, petik jari + percikan",
+   "sfx": "",
+   "sari_kata": "macam mana aku nak salam petik kau…… tak KLIK la macam ni.",
+   "cap_suara": "16.83–19.53 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH09",
+   "tajuk": "Tak perfect",
+   "mula": 19.899,
+   "tamat": 21.739,
+   "babak": "B2 · Salam",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Tak perfect",
+   "gerakan": "Tak perfect",
+   "ekspresi": "Keterlaluan",
+   "dialog": "A: Sori man, aku tak perfect.",
+   "sudut": "Dekat A",
+   "gerak_kamera": "Tolak masuk perlahan",
+   "teknik": "2D flat, air mata air terjun, hujan, ton biru",
+   "sfx": "",
+   "sari_kata": "Sori man, aku tak perfect.",
+   "cap_suara": "20.09–21.71 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH10",
+   "tajuk": "Tunjuk otot",
+   "mula": 21.739,
+   "tamat": 27.011,
+   "babak": "B3 · Kekuatan",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Tunjuk otot",
+   "gerakan": "Tunjuk otot",
+   "ekspresi": "Keterlaluan",
+   "dialog": "A: Weeeeyh tak strong do ko Man, tak strong do, / A: tak strong do, bapak kau orang susah.",
+   "sudut": "Sedang A → dekat meja (lawan tangan)",
+   "gerak_kamera": "Zum hentakan pada setiap 'do'",
+   "teknik": "2D flat, otot bisep, debu, meja bergegar",
+   "sfx": "",
+   "sari_kata": "Weeeeyh tak strong do ko Man, tak strong do, tak strong do, bapak kau orang susah.",
+   "cap_suara": "21.95–26.86 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH11",
+   "tajuk": "Zaman Mazlan",
+   "mula": 27.011,
+   "tamat": 28.948,
+   "babak": "B3 · Kekuatan",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Zaman Mazlan",
+   "gerakan": "Zaman Mazlan",
+   "ekspresi": "Keterlaluan",
+   "dialog": "A: Sekarang ni zaman MAZLAN tau!",
+   "sudut": "Sedang A heroik",
+   "gerak_kamera": "Tolak masuk perlahan",
+   "teknik": "2D flat, latar sinaran emas berputar",
+   "sfx": "",
+   "sari_kata": "Sekarang ni zaman MAZLAN tau!",
+   "cap_suara": "27.14–28.70 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH12",
+   "tajuk": "Nak gaduh ke?",
+   "mula": 28.948,
+   "tamat": 30.534,
+   "babak": "B4 · Goy",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Nak gaduh ke?",
+   "gerakan": "Nak gaduh ke?",
+   "ekspresi": "Keterlaluan",
+   "dialog": "B: Kau pa hal, nak gaduh ke?",
+   "sudut": "Sedang B",
+   "gerak_kamera": "Statik, gegar bila kerusi jatuh",
+   "teknik": "2D flat, bangun dari kerusi, kerusi tumbang",
+   "sfx": "",
+   "sari_kata": "Kau pa hal, nak gaduh ke?",
+   "cap_suara": "29.08–30.24 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH13",
+   "tajuk": "Kau goy tak?!",
+   "mula": 30.534,
+   "tamat": 32.124,
+   "babak": "B4 · Goy",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Kau goy tak?!",
+   "gerakan": "Kau goy tak?!",
+   "ekspresi": "Keterlaluan",
+   "dialog": "A: Kau GOY tak? Kau GOY tak?!",
+   "sudut": "Dua muka dekat (dahi berlaga)",
+   "gerak_kamera": "Anjak ke A",
+   "teknik": "2D flat, garis laju merah, kilat antara mata",
+   "sfx": "",
+   "sari_kata": "Kau GOY tak? Kau GOY tak?!",
+   "cap_suara": "30.68–32.02 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH14",
+   "tajuk": "Aku takut?!",
+   "mula": 32.124,
+   "tamat": 34.228,
+   "babak": "B4 · Goy",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Aku takut?!",
+   "gerakan": "Aku takut?!",
+   "ekspresi": "Keterlaluan",
+   "dialog": "B: Aku goy?! Kau ingat aku TAKUT?!",
+   "sudut": "Dua muka dekat (dahi berlaga)",
+   "gerak_kamera": "Anjak ke B",
+   "teknik": "2D flat, garis laju merah, peluh",
+   "sfx": "",
+   "sari_kata": "Aku goy?! Kau ingat aku TAKUT?!",
+   "cap_suara": "32.36–34.12 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH15",
+   "tajuk": "Satu taman keluar",
+   "mula": 34.228,
+   "tamat": 39.558,
+   "babak": "B4 · Goy",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Satu taman keluar",
+   "gerakan": "Satu taman keluar",
+   "ekspresi": "Keterlaluan",
+   "dialog": "N: Begitulah kehidupan kalau kau orang Selangor. / N: Belum sempat gaduh, satu taman dah keluar tengok!",
+   "sudut": "Dekat → lebar taman",
+   "gerak_kamera": "Tarik keluar paralaks",
+   "teknik": "2D flat, tingkap terbuka + jiran, figuran masuk, salam KLIK",
+   "sfx": "",
+   "sari_kata": "Begitulah kehidupan kalau kau orang Selangor. Belum sempat gaduh, satu taman dah keluar tengok!",
+   "cap_suara": "34.38–39.50 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH16",
+   "tajuk": "Faham tak?!",
+   "mula": 39.558,
+   "tamat": 43.073,
+   "babak": "B4 · Goy",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Faham tak?!",
+   "gerakan": "Faham tak?!",
+   "ekspresi": "Keterlaluan",
+   "dialog": "A+B: ORANG SELANGOR, KORANG FAHAM TAK?!",
+   "sudut": "Sedang dua orang",
+   "gerak_kamera": "Tolak masuk perlahan",
+   "teknik": "2D flat, konfeti, jiran bersorak",
+   "sfx": "",
+   "sari_kata": "—",
+   "cap_suara": "40.54–42.70 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH17",
+   "tajuk": "Akhir",
+   "mula": 43.073,
+   "tamat": 45.62,
+   "babak": "B4 · Goy",
+   "lokasi": "LOK-TAMAN-KLCC",
+   "watak": [
+    "LELAKI-A",
+    "MAN"
+   ],
+   "visual": "Akhir",
+   "gerakan": "Akhir",
+   "ekspresi": "Keterlaluan",
+   "dialog": "—",
+   "sudut": "Sedang dua orang",
+   "gerak_kamera": "Tarik keluar perlahan",
+   "teknik": "2D flat, kad akhir",
+   "sfx": "",
+   "sari_kata": "—",
+   "cap_suara": "—",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  }
+ ],
+ "kata_kunci": {
+  "weh": 3.162,
+  "budak": 6.263,
+  "takde": 10.105,
+  "busuk": 11.866,
+  "do": 12.367,
+  "klik": 18.79,
+  "mazlan": 27.895,
+  "goy": 30.837
+ },
+ "do_times": [
+  12.367,
+  15.568,
+  23.153,
+  24.573,
+  25.474
+ ]
+}

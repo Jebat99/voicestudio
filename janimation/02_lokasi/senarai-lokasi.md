@@ -341,3 +341,9 @@ tingkap kaca tinggi berbingkai kayu menampakkan pokok hijau dan bangunan kampus,
 bercahaya hangat, sinar cahaya matahari menyerong, meja bulat putih dengan latte ais dan kek, kerusi kayu,
 lantai papan kayu; kekal sama sepanjang siri empat episod.
 ```
+
+### LOK-LALUAN-KAMPUS
+```
+LOK-LALUAN-KAMPUS: laluan berbumbung kampus universiti gaya anime cel-shade, bangunan fakulti krim bertingkap
+biru, tiang laluan, pokok rendang, langit cerah; dalam imbas kembali dipaparkan pudar, kabur dan bervinyet merah.
+```

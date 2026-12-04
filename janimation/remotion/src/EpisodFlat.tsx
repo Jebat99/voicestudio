@@ -7,10 +7,11 @@ import { EP010Flat } from "./flat/EP010";
 import { EP011Flat } from "./flat/EP011";
 import { EP012Flat } from "./flat/EP012";
 import { EP013Flat } from "./flat/EP013";
+import { EP014Flat } from "./flat/EP014";
 import { setGaya } from "./flat/kit";
 
 // Episod 2D "flat": watak & latar vektor SVG (src/flat/), sari kata gaya TikTok (Anton) seiring masa perkataan.
-const ADEGAN: Record<string, React.FC<any>> = { "EP009_kau-orang-selangor": EP009Flat, "EP010_loghat-perlis": EP010Flat, "EP011_loghat-penang": EP011Flat, "EP012_hensem-umt": EP012Flat, "EP013_kawan-tikam-belakang-1": EP013Flat };
+const ADEGAN: Record<string, React.FC<any>> = { "EP009_kau-orang-selangor": EP009Flat, "EP010_loghat-perlis": EP010Flat, "EP011_loghat-penang": EP011Flat, "EP012_hensem-umt": EP012Flat, "EP013_kawan-tikam-belakang-1": EP013Flat, "EP014_kawan-tikam-belakang-2": EP014Flat };
 
 export const EpisodFlat: React.FC<{ ep: string }> = ({ ep }) => {
   const frame = useCurrentFrame();

@@ -5,9 +5,9 @@ import { AbsoluteFill } from "remotion";
 import { Muka, Orang, Pose, Rupa, Zoom, clamp, eio, eo, headAt, mix, prog, toLocal } from "./kit";
 import { GarisLaju, KafeUni, Kerusi, MejaKafe, Percikan, TelefonMesej } from "./latar";
 
-export const BELLA: Rupa = { skin: "#F1C6A5", shirt: "#F8BBD0", lengan: "kembung", pants: "#7FA1D6", shoe: "#FFFFFF", hair: "#3B2219", style: "panjang", mata: "#8D5524", bulumata: true };
-export const MIRA: Rupa = { skin: "#EBC3A0", shirt: "#F5F0E6", jaket: "#9FA8DA", skirt: "#3F51B5", pants: "#3F51B5", shoe: "#5D4037", hair: "#2B1D16", style: "tudung", tudung: "#B39DDB", mata: "#5D4037", bulumata: true };
-export const HAZIQ: Rupa = { skin: "#D9A273", shirt: "#FFFFFF", jaket: "#4A78B0", pants: "#2E3440", shoe: "#FAFAFA", hair: "#1A1210", style: "anime", mata: "#4E342E" };
+export const BELLA: Rupa = { skin: "#F1C6A5", shirt: "#F8BBD0", lengan: "kembung", pants: "#7FA1D6", shoe: "#FFFFFF", hair: "#3B2219", style: "panjang", mata: "#8D5524", bulumata: true, badan: "p" };
+export const MIRA: Rupa = { skin: "#EBC3A0", shirt: "#F5F0E6", jaket: "#9FA8DA", skirt: "#3F51B5", pants: "#3F51B5", shoe: "#5D4037", hair: "#2B1D16", style: "tudung", tudung: "#B39DDB", mata: "#5D4037", bulumata: true, badan: "p" };
+export const HAZIQ: Rupa = { skin: "#D9A273", shirt: "#FFFFFF", jaket: "#4A78B0", pants: "#2E3440", shoe: "#FAFAFA", hair: "#1A1210", style: "anime", mata: "#4E342E", badan: "l" };
 const KAWAN1: Rupa = { skin: "#C98B5E", shirt: "#263238", pants: "#37474F", shoe: "#FAFAFA", hair: "#1C1714", style: "cap", cap: "#E53935", mata: "#3E2723" };
 const KAWAN2: Rupa = { skin: "#E0A37A", shirt: "#43A047", lengan: "panjang", pants: "#5D4037", shoe: "#FAFAFA", hair: "#5D4037", style: "anime", mata: "#3E2723" };
 const GADIS: Rupa = { skin: "#EDBE98", shirt: "#FFE082", lengan: "panjang", pants: "#795548", skirt: "#795548", shoe: "#5D4037", hair: "#1C1714", style: "tudung", tudung: "#F48FB1", mata: "#4E342E", bulumata: true };

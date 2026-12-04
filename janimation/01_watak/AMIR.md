@@ -1,35 +1,15 @@
-# AMIR — Muhammad Amir
+# AMIR — kawan Haziq yang memerhati (siri "Dia Bukan Macam Perempuan Lain", EP013–EP016, 2D anime cel-shade)
 
-> Status: **DRAF** (dibina daripada taklimat pengguna EP002) · Format C: Crush Dalam Diam
-> Narator orang pertama siri ini.
-
-## Profil
-
-| Perkara | Keterangan |
-|---|---|
-| ID | `AMIR` |
-| Umur / tingkatan | 16, Tingkatan 4 |
-| Peranan | Protagonis yang diam-diam suka AINA |
-| Personaliti (3 kata) | Pemalu, bersungguh, mudah gelabah |
-| Sumber lawak | Usaha "licik" untuk tarik perhatian yang selalu nampak terlalu jelas |
-| Prop tanda | **Pen merah kesayangan** di poket baju (diberi kepada AINA dalam EP002) |
+Muncul sebagai kawan berhud hijau di meja Bella (EP013); dalam EP014 dia memegang rakaman yang boleh membongkar Bella.
 
 ## Blok Kunci Rupa
 
 ```
-AMIR: remaja lelaki Melayu 16 tahun, badan kurus sederhana tinggi, rambut hitam lembut
-berjuntai ke dahi dengan rambut depan disikat ke kanan dan sehelai rambut tegak melengkung
-di atas kepala, mata besar coklat gelap berkilau, kening sederhana tebal, pipi mudah merah,
-kemeja sekolah putih lengan pendek dengan tali leher hijau tua berjalur kuning, pen merah di
-poket dada kiri, seluar panjang hijau gelap, kasut sekolah putih, beg galas biru,
-warna tanda biru.
+AMIR: pemuda universiti kartun 2D anime cel-shade pandangan 3/4, kulit sawo matang cerah, rambut coklat berjejeri
+anime, mata coklat gelap, baju berlengan panjang hijau, seluar coklat, kasut putih, telefon di tangan,
+garis luar coklat gelap nipis, bayang cel 2 tona.
 ```
 
-## Ekspresi tipikal
+## Panduan Suara
 
-| Emosi | Cara |
-|---|---|
-| Malu | Pipi merah berjalur, wap keluar dari kepala, senyum bergetar |
-| Jatuh cinta | Mata berkilau, jantung berdegup keluar dari dada |
-| Bangga | Mata tertutup, dagu ke atas, kilauan |
-| Terkaku | Badan jadi kelabu, retak seperti batu |
+Tenang, pemerhati; serius dan tegas bila mendedahkan.

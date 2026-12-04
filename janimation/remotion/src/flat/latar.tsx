@@ -527,3 +527,33 @@ export const TelefonMesej: React.FC<{ k: number; n: number; t: number; dari: str
       <path d="M -30 -90 C 10 -100 40 -80 46 -50" stroke="#D9A07E" strokeWidth={8} fill="none" strokeLinecap="round" /><path d="M -64 -118 L -40 -128" stroke="#F06292" strokeWidth={14} strokeLinecap="round" /></g>
   </svg>
 );
+
+/** Telefon besar (koordinat skrin) dengan isi skrin bebas (koordinat skrin telefon: x −276..276, y −576..576). */
+export const TelefonSkrin: React.FC<{ k: number; t: number; isi: React.ReactNode; tangan?: string; rot?: number; y?: number }> = ({ k, t, isi, tangan = "#F1C6A5", rot = -3, y = 900 }) => (
+  <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+    <defs><clipPath id="skrinT"><rect x={-276} y={-576} width={552} height={1152} rx={52} /></clipPath>
+      <radialGradient id="glowT"><stop offset="0" stopColor="#FFFFFF" stopOpacity={0.3} /><stop offset="1" stopColor="#FFFFFF" stopOpacity={0} /></radialGradient></defs>
+    <rect width={1080} height={1920} fill="#0E0A16" opacity={0.5 * k} />
+    <g transform={`translate(540,${y + (1 - k) * 1300}) rotate(${(1 - k) * 8 + rot})`}>
+      <circle cx={0} cy={0} r={700} fill="url(#glowT)" />
+      <rect x={-300} y={-600} width={600} height={1200} rx={70} fill="#15161C" stroke="#3B2626" strokeWidth={6} />
+      <g clipPath="url(#skrinT)"><rect x={-276} y={-576} width={552} height={1152} fill="#101014" />{isi}</g>
+      <rect x={-70} y={-566} width={140} height={34} rx={17} fill="#0B0B10" />
+    </g>
+    <g transform={`translate(${770},${y + 360 + (1 - k) * 1300})`}><path d="M -60 -120 C 20 -150 90 -100 100 -20 C 110 80 60 200 20 260 L -140 260 C -160 160 -150 40 -60 -120 Z" fill={tangan} stroke="#3B2626" strokeWidth={6} />
+      <path d="M -30 -90 C 10 -100 40 -80 46 -50" stroke={shade(tangan, -0.15)} strokeWidth={8} fill="none" strokeLinecap="round" /></g>
+  </svg>
+);
+/** Laluan kampus (imbas kembali): langit, bangunan fakulti, pokok, laluan bertiang. */
+export const LaluanKampus: React.FC<{ t: number }> = ({ t }) => (
+  <g>
+    <rect x={-1400} y={-600} width={4000} height={1900} fill="#CFE8F5" />
+    {[[-500, 520, "#E8D9C4"], [100, 460, "#F1E4D0"], [760, 540, "#E3D2BA"], [1400, 480, "#EFE2CE"]].map(([x, h, c], i) => <g key={i}>
+      <rect x={x as number} y={1200 - (h as number)} width={520} height={h as number} fill={c as string} />
+      {[...Array(4)].map((_, r) => [...Array(5)].map((_, q) => <rect key={`${r}${q}`} x={(x as number) + 30 + q * 98} y={1200 - (h as number) + 40 + r * 110} width={60} height={70} fill="#9EC3DA" />))}</g>)}
+    {[-600, -40, 520, 1100, 1650].map((x, i) => <g key={i}><rect x={x - 12} y={1020} width={24} height={200} fill="#7A5A44" /><circle cx={x} cy={980} r={110} fill="#5FB070" /><circle cx={x + 60} cy={1020} r={80} fill="#4E9E60" /></g>)}
+    <rect x={-1400} y={1200} width={4000} height={1200} fill="#D9CFC2" />
+    {[...Array(14)].map((_, i) => <rect key={i} x={-1400 + i * 300} y={1060} width={30} height={260} fill="#B7AA98" />)}
+    <rect x={-1400} y={1040} width={4000} height={30} fill="#9E8F7C" />
+  </g>
+);

@@ -14,7 +14,7 @@ const SH_N = [56, -200], SH_F = [-44, -206];
 export type Rupa = {
   skin: string; shirt: string; shirt2?: string; jersey?: boolean; chain?: boolean; pants: string; shoe: string;
   hair: string; style: "cap" | "messy" | "spiky" | "kopiah" | "tudung" | "kemas" | "jerami" | "anime" | "panjang"; cap?: string; tudung?: string; misai?: boolean;
-  mata?: string; bulumata?: boolean; skirt?: string; lengan?: "panjang" | "kembung"; kolar?: string; jaket?: string;
+  mata?: string; bulumata?: boolean; skirt?: string; lengan?: "panjang" | "kembung"; kolar?: string; jaket?: string; badan?: "l" | "p";
   corak?: "bunga" | "batik"; corakC?: string; kamera?: boolean; beg?: string; tuala?: boolean; jerami?: string;
 };
 export type Muka = {
@@ -337,7 +337,10 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
   const zoom = useContext(Zoom);
   const AN = GAYA === "anime";
   const lw = (AN ? 3.6 : 4.6) / (s * zoom);
-  const st = clamp(pose.sit || 0), hipH = 330 - 80 * st, lean = pose.lean || 0, bob = pose.bob || 0;
+  const st = clamp(pose.sit || 0), hipH = 330 - 80 * st, bob = pose.bob || 0;
+  const idle = AN ? Math.sin((t + phase) * 1.3) * 1.3 + Math.sin((t + phase) * 0.7) * 0.6 : 0; // goyang hidup perlahan (anime)
+  const lean = (pose.lean || 0) + idle * (1 - st * 0.5);
+  const P = AN && r.badan === "p", Lg = AN && r.badan === "l";
   const w = pose.walk || 0, sw = Math.sin(w) * (1 - st);
   const legs = (k: "n" | "f", sgn: number) => { const q = k === "n" ? Math.max(st, clamp(pose.lift || 0)) : st;
     return LEG.stand[k].map((p, i) => [mix(p[0], LEG.sit[k][i][0], q) + sgn * sw * [0, 26, 46][i], mix(p[1], LEG.sit[k][i][1], q) - (i === 2 ? Math.max(0, sgn * sw) * 20 : 0) - (k === "n" ? (q - st) * 60 * (i ? 1 : 0) : 0)]); };
@@ -368,15 +371,18 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
       <Tangan at={A.wr} dir={A.dir} kind={kind} skin={pose.handC ? (far ? shade(pose.handC, -0.12) : pose.handC) : skin} lw={lw} />
     </g>);
   };
-  const TORSO = "M -66 14 C -74 -60 -84 -140 -82 -186 C -80 -212 -60 -222 -36 -224 L 44 -224 C 74 -222 92 -206 92 -180 C 90 -120 80 -50 72 14 Z";
+  const TORSO = P ? "M -72 14 C -76 -24 -58 -72 -58 -112 C -60 -150 -76 -176 -74 -198 C -72 -218 -54 -226 -32 -228 L 42 -228 C 68 -226 86 -214 86 -196 C 86 -174 68 -150 66 -112 C 64 -72 84 -24 80 14 Z"
+    : Lg ? "M -64 14 C -70 -50 -88 -130 -90 -186 C -90 -214 -66 -228 -38 -230 L 50 -230 C 82 -228 102 -214 102 -186 C 100 -130 86 -50 76 14 Z"
+    : "M -66 14 C -74 -60 -84 -140 -82 -186 C -80 -212 -60 -222 -36 -224 L 44 -224 C 74 -222 92 -206 92 -180 C 90 -120 80 -50 72 14 Z";
   const tid = `t${uid++}`;
   return (
     <g transform={`translate(${x},${y - bob}) scale(${s * flip * sx},${s})`}>
       {shadow && <ellipse cx={st * 70} cy={0} rx={120 + st * 40} ry={18} fill="#000" opacity={0.13} />}
       <g transform={`translate(0,${-hipH})`}>
-        <Limb pts={fl} w={52} c={shade(r.pants, -0.18)} lw={lw} /><Kasut at={fl[2]} c={shade(r.shoe, -0.1)} lw={lw} />
-        <ellipse cx={st * 20} cy={4} rx={72} ry={34} fill={r.pants} stroke={OL} strokeWidth={lw} />
-        <Limb pts={nl} w={56} c={r.pants} lw={lw} /><Kasut at={nl[2]} c={r.shoe} lw={lw} />
+        <Limb pts={fl} w={P ? 44 : 52} c={shade(r.pants, -0.18)} lw={lw} /><Kasut at={fl[2]} c={shade(r.shoe, -0.1)} lw={lw} />
+        <ellipse cx={st * 20} cy={4} rx={P ? 76 : 72} ry={34} fill={r.pants} stroke={OL} strokeWidth={lw} />
+        <Limb pts={nl} w={P ? 48 : 56} c={r.pants} lw={lw} /><Kasut at={nl[2]} c={r.shoe} lw={lw} />
+        {AN && !r.skirt && st < 0.5 && <path d={`M ${nl[1][0] - 14} ${nl[1][1] - 6} q 12 8 26 0`} stroke={shade(r.pants, -0.3)} strokeWidth={lw} fill="none" />}
         {r.skirt && (st < 0.5 ? (() => { const sx2 = sw * 18; return (<g>
           <path d={`M -74 -16 L 80 -16 L ${130 + sx2} 300 Q ${30} 318 ${-120 + sx2} 300 Z`} fill={r.skirt} stroke={OL} strokeWidth={lw} strokeLinejoin="round" />
           <path d={`M -74 -16 L -20 -16 L ${-40 + sx2} 306 L ${-120 + sx2} 300 Z`} fill={shade(r.skirt, -0.18)} />
@@ -391,7 +397,8 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
           {belakang && r.style === "panjang" && <g transform={`translate(16,-246) translate(8,-112)`}><path d="M -116 -40 C -150 60 -140 200 -110 290 L 120 290 C 140 200 146 60 112 -40 Z" fill={r.hair} stroke={OL} strokeWidth={lw} /></g>}
           {drawArm(F, SH_F, pose.farHand || "fist", true)}
           {/* leher */}
-          <rect x={-14} y={-250} width={50} height={40} fill={shade(r.skin, -0.16)} stroke={OL} strokeWidth={lw} />
+          {AN ? <path d="M -6 -262 L 32 -262 L 34 -214 L -8 -214 Z" fill={shade(r.skin, -0.16)} stroke={OL} strokeWidth={lw} />
+            : <rect x={-14} y={-250} width={50} height={40} fill={shade(r.skin, -0.16)} stroke={OL} strokeWidth={lw} />}
           <clipPath id={tid}><path d={TORSO} /></clipPath>
           <path d={TORSO} fill={r.shirt} />
           <g clipPath={`url(#${tid})`}>
@@ -408,6 +415,10 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
             {r.kolar && <path d="M -20 -232 L 14 -186 L 50 -232 L 30 -238 L 14 -210 L -2 -238 Z" fill={r.kolar} stroke={OL} strokeWidth={lw * 0.8} />}
           </g>
           <path d={TORSO} fill="none" stroke={OL} strokeWidth={lw} />
+          {AN && <g stroke={shade(r.jaket || r.shirt, -0.32)} strokeWidth={lw} fill="none" strokeLinecap="round">
+            <path d={P ? "M 30 -128 q 14 8 22 -4" : "M 34 -160 q 16 22 8 50"} /><path d={P ? "M -20 -60 q 22 10 46 2" : "M -24 -70 q 24 12 52 4"} />
+            {!r.jaket && <path d="M 60 -40 q -6 24 6 46" />}</g>}
+          {AN && !r.skirt && <><rect x={-70} y={-6} width={150} height={16} fill={shade(r.pants, -0.15)} stroke={OL} strokeWidth={lw * 0.8} />{Lg && <rect x={2} y={-8} width={26} height={20} rx={3} fill="#B0BEC5" stroke={OL} strokeWidth={lw * 0.7} />}</>}
           {pose.perut ? (() => { const p = pose.perut, rx = 74 + 70 * p, ry = 64 + 56 * p, cx = 26 + 30 * p, cy = -74 + 10 * p; return (<g>
             <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill={r.shirt} stroke={OL} strokeWidth={lw} />
             <ellipse cx={cx - rx * 0.45} cy={cy} rx={rx * 0.5} ry={ry * 0.95} fill="#000" opacity={0.1} />
@@ -421,7 +432,7 @@ export const Orang: React.FC<{ r: Rupa; x: number; y: number; s?: number; flip?:
           {r.tuala && <path d="M 70 -226 C 96 -230 104 -200 96 -150 L 92 -100 L 62 -100 L 66 -170 C 66 -200 50 -222 70 -226 Z" fill="#FAFAFA" stroke={OL} strokeWidth={lw} />}
           {r.tuala && <path d="M 64 -118 L 94 -118" stroke="#E53935" strokeWidth={7} />}
           {r.chain && <><path d="M -12 -218 Q 14 -160 44 -218" stroke="#F2C230" strokeWidth={7} fill="none" /><circle cx={15} cy={-170} r={11} fill="#F2C230" stroke={OL} strokeWidth={lw * 0.8} /></>}
-          <g transform={`translate(16,-246) rotate(${pose.head || 0})`}><g transform="translate(8,-112)"><Kepala r={r} face={face} lw={lw} t={t} phase={phase} belakang={belakang} /></g></g>
+          <g transform={`translate(16,-246) rotate(${(pose.head || 0) + (AN ? Math.sin((t + phase) * 1.1 + 1) * 1.6 : 0)})`}><g transform="translate(8,-112)"><Kepala r={r} face={face} lw={lw} t={t} phase={phase} belakang={belakang} /></g></g>
           {drawArm(N, SH_N, pose.nearHand || "fist", false)}
         </g>
       </g>

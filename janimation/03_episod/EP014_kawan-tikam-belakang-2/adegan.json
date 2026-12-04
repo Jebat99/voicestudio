@@ -1,0 +1,2171 @@
+{
+ "episod": {
+  "kod": "EP014",
+  "tajuk": "Dia Bukan Macam Perempuan Lain — Episod 2: Jangan Percaya Dia!",
+  "format": "Siri drama sosial 4 episod (konflik & plot twist), anime cel-shade",
+  "siri": {
+   "nama": "DIA BUKAN MACAM PEREMPUAN LAIN",
+   "episod": 2,
+   "jumlah": 4,
+   "tajuk_episod": "Jangan Percaya Dia!"
+  },
+  "gaya": "anime",
+  "audio": "suara/narasi.wav",
+  "audio_campuran": "suara/campuran.wav",
+  "audio_asal": "suara/narasi_asal.mp3",
+  "durasi_audio": 74.34,
+  "enjin": "remotion-2d"
+ },
+ "label": {
+  "B": {
+   "bg": "#EC407A",
+   "fg": "#FFFFFF",
+   "label": "💅 BELLA"
+  },
+  "BH": {
+   "bg": "#6A1B4D",
+   "fg": "#FFD1E3",
+   "label": "💭 BELLA (DALAM HATI)"
+  },
+  "H": {
+   "bg": "#1E5AA8",
+   "fg": "#FFFFFF",
+   "label": "🧢 HAZIQ"
+  },
+  "M": {
+   "bg": "#7E57C2",
+   "fg": "#FFFFFF",
+   "label": "📚 MIRA"
+  },
+  "A": {
+   "bg": "#00897B",
+   "fg": "#FFFFFF",
+   "label": "📱 AMIR"
+  },
+  "AH": {
+   "bg": "#004D40",
+   "fg": "#B2DFDB",
+   "label": "💭 AMIR (DALAM HATI)"
+  }
+ },
+ "sari_kata": [
+  {
+   "mula": 0.12,
+   "tamat": 1.82,
+   "teks": "Bella mula bermain kotor",
+   "watak": "N",
+   "sembunyi": true,
+   "kata": [
+    {
+     "w": "Bella",
+     "mula": 0.12,
+     "tamat": 0.54
+    },
+    {
+     "w": "mula",
+     "mula": 0.54,
+     "tamat": 0.94
+    },
+    {
+     "w": "bermain",
+     "mula": 0.94,
+     "tamat": 1.4
+    },
+    {
+     "w": "kotor",
+     "mula": 1.4,
+     "tamat": 1.76
+    }
+   ]
+  },
+  {
+   "mula": 2.1,
+   "tamat": 3.96,
+   "teks": "Kalau aku nak Haziq jadi milik aku,",
+   "watak": "BH",
+   "kata": [
+    {
+     "w": "Kalau",
+     "mula": 2.1,
+     "tamat": 2.4
+    },
+    {
+     "w": "aku",
+     "mula": 2.4,
+     "tamat": 2.68
+    },
+    {
+     "w": "nak",
+     "mula": 2.68,
+     "tamat": 2.86
+    },
+    {
+     "w": "Haziq",
+     "mula": 2.86,
+     "tamat": 3.2
+    },
+    {
+     "w": "jadi",
+     "mula": 3.2,
+     "tamat": 3.44
+    },
+    {
+     "w": "milik",
+     "mula": 3.44,
+     "tamat": 3.68
+    },
+    {
+     "w": "aku,",
+     "mula": 3.68,
+     "tamat": 3.9
+    }
+   ]
+  },
+  {
+   "mula": 4.5,
+   "tamat": 7.26,
+   "teks": "aku kena pastikan Mira tak ada dalam hidup dia.",
+   "watak": "BH",
+   "kata": [
+    {
+     "w": "aku",
+     "mula": 4.5,
+     "tamat": 4.72
+    },
+    {
+     "w": "kena",
+     "mula": 4.72,
+     "tamat": 4.94
+    },
+    {
+     "w": "pastikan",
+     "mula": 4.94,
+     "tamat": 5.64
+    },
+    {
+     "w": "Mira",
+     "mula": 5.64,
+     "tamat": 6.02
+    },
+    {
+     "w": "tak",
+     "mula": 6.02,
+     "tamat": 6.28
+    },
+    {
+     "w": "ada",
+     "mula": 6.28,
+     "tamat": 6.62
+    },
+    {
+     "w": "dalam",
+     "mula": 6.62,
+     "tamat": 6.86
+    },
+    {
+     "w": "hidup",
+     "mula": 6.86,
+     "tamat": 7.1
+    },
+    {
+     "w": "dia.",
+     "mula": 7.1,
+     "tamat": 7.2
+    }
+   ]
+  },
+  {
+   "mula": 7.58,
+   "tamat": 10.96,
+   "teks": "Eh Haziq! Aku rasa kau patut tahu sesuatu tentang Mira.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Eh",
+     "mula": 7.58,
+     "tamat": 7.8
+    },
+    {
+     "w": "Haziq!",
+     "mula": 7.8,
+     "tamat": 8.36
+    },
+    {
+     "w": "Aku",
+     "mula": 8.36,
+     "tamat": 8.56
+    },
+    {
+     "w": "rasa",
+     "mula": 8.56,
+     "tamat": 9.16
+    },
+    {
+     "w": "kau",
+     "mula": 9.16,
+     "tamat": 9.32
+    },
+    {
+     "w": "patut",
+     "mula": 9.32,
+     "tamat": 9.6
+    },
+    {
+     "w": "tahu",
+     "mula": 9.6,
+     "tamat": 9.88
+    },
+    {
+     "w": "sesuatu",
+     "mula": 9.88,
+     "tamat": 10.44
+    },
+    {
+     "w": "tentang",
+     "mula": 10.44,
+     "tamat": 10.7
+    },
+    {
+     "w": "Mira.",
+     "mula": 10.7,
+     "tamat": 10.9
+    }
+   ]
+  },
+  {
+   "mula": 11.28,
+   "tamat": 11.64,
+   "teks": "Apa dia?",
+   "watak": "H",
+   "kata": [
+    {
+     "w": "Apa",
+     "mula": 11.28,
+     "tamat": 11.46
+    },
+    {
+     "w": "dia?",
+     "mula": 11.46,
+     "tamat": 11.58
+    }
+   ]
+  },
+  {
+   "mula": 12.52,
+   "tamat": 15.08,
+   "teks": "Sebenarnya aku tak sampai hati nak cerita…",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Sebenarnya",
+     "mula": 12.52,
+     "tamat": 12.98
+    },
+    {
+     "w": "aku",
+     "mula": 13.56,
+     "tamat": 13.76
+    },
+    {
+     "w": "tak",
+     "mula": 13.76,
+     "tamat": 13.9
+    },
+    {
+     "w": "sampai",
+     "mula": 13.9,
+     "tamat": 14.18
+    },
+    {
+     "w": "hati",
+     "mula": 14.18,
+     "tamat": 14.54
+    },
+    {
+     "w": "nak",
+     "mula": 14.54,
+     "tamat": 14.68
+    },
+    {
+     "w": "cerita…",
+     "mula": 14.68,
+     "tamat": 15.02
+    }
+   ]
+  },
+  {
+   "mula": 15.5,
+   "tamat": 17.66,
+   "teks": "tapi aku rasa kau berhak tahu.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "tapi",
+     "mula": 15.5,
+     "tamat": 15.74
+    },
+    {
+     "w": "aku",
+     "mula": 16.3,
+     "tamat": 16.48
+    },
+    {
+     "w": "rasa",
+     "mula": 16.48,
+     "tamat": 16.9
+    },
+    {
+     "w": "kau",
+     "mula": 16.9,
+     "tamat": 17.08
+    },
+    {
+     "w": "berhak",
+     "mula": 17.08,
+     "tamat": 17.44
+    },
+    {
+     "w": "tahu.",
+     "mula": 17.44,
+     "tamat": 17.6
+    }
+   ]
+  },
+  {
+   "mula": 18.04,
+   "tamat": 20.54,
+   "teks": "Aku nampak Mira keluar dengan lelaki lain semalam.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Aku",
+     "mula": 18.04,
+     "tamat": 18.24
+    },
+    {
+     "w": "nampak",
+     "mula": 18.24,
+     "tamat": 18.56
+    },
+    {
+     "w": "Mira",
+     "mula": 18.56,
+     "tamat": 18.88
+    },
+    {
+     "w": "keluar",
+     "mula": 18.88,
+     "tamat": 19.26
+    },
+    {
+     "w": "dengan",
+     "mula": 19.26,
+     "tamat": 19.46
+    },
+    {
+     "w": "lelaki",
+     "mula": 19.46,
+     "tamat": 19.82
+    },
+    {
+     "w": "lain",
+     "mula": 19.82,
+     "tamat": 20.14
+    },
+    {
+     "w": "semalam.",
+     "mula": 20.14,
+     "tamat": 20.48
+    }
+   ]
+  },
+  {
+   "mula": 20.86,
+   "tamat": 24.9,
+   "teks": "Aku tak nak masuk campur, tapi aku rasa kau kena berhati-hati.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Aku",
+     "mula": 20.86,
+     "tamat": 21.04
+    },
+    {
+     "w": "tak",
+     "mula": 21.04,
+     "tamat": 21.14
+    },
+    {
+     "w": "nak",
+     "mula": 21.14,
+     "tamat": 21.24
+    },
+    {
+     "w": "masuk",
+     "mula": 21.24,
+     "tamat": 21.46
+    },
+    {
+     "w": "campur,",
+     "mula": 21.46,
+     "tamat": 21.82
+    },
+    {
+     "w": "tapi",
+     "mula": 22.28,
+     "tamat": 22.52
+    },
+    {
+     "w": "aku",
+     "mula": 23.0,
+     "tamat": 23.2
+    },
+    {
+     "w": "rasa",
+     "mula": 23.2,
+     "tamat": 23.44
+    },
+    {
+     "w": "kau",
+     "mula": 23.88,
+     "tamat": 24.06
+    },
+    {
+     "w": "kena",
+     "mula": 24.06,
+     "tamat": 24.3
+    },
+    {
+     "w": "berhati-hati.",
+     "mula": 24.3,
+     "tamat": 24.84
+    }
+   ]
+  },
+  {
+   "mula": 25.26,
+   "tamat": 26.64,
+   "teks": "Seriuslah? Kau pasti?",
+   "watak": "H",
+   "kata": [
+    {
+     "w": "Seriuslah?",
+     "mula": 25.26,
+     "tamat": 26.18
+    },
+    {
+     "w": "Kau",
+     "mula": 26.18,
+     "tamat": 26.32
+    },
+    {
+     "w": "pasti?",
+     "mula": 26.32,
+     "tamat": 26.58
+    }
+   ]
+  },
+  {
+   "mula": 27.04,
+   "tamat": 28.58,
+   "teks": "Aku tak nak kau terluka, Haziq.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Aku",
+     "mula": 27.04,
+     "tamat": 27.26
+    },
+    {
+     "w": "tak",
+     "mula": 27.26,
+     "tamat": 27.4
+    },
+    {
+     "w": "nak",
+     "mula": 27.4,
+     "tamat": 27.56
+    },
+    {
+     "w": "kau",
+     "mula": 27.56,
+     "tamat": 27.7
+    },
+    {
+     "w": "terluka,",
+     "mula": 27.7,
+     "tamat": 28.22
+    },
+    {
+     "w": "Haziq.",
+     "mula": 28.22,
+     "tamat": 28.52
+    }
+   ]
+  },
+  {
+   "mula": 28.82,
+   "tamat": 31.66,
+   "teks": "Aku cakap ni sebab aku sayangkan kau sebagai kawan.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Aku",
+     "mula": 28.82,
+     "tamat": 29.02
+    },
+    {
+     "w": "cakap",
+     "mula": 29.02,
+     "tamat": 29.36
+    },
+    {
+     "w": "ni",
+     "mula": 29.36,
+     "tamat": 29.6
+    },
+    {
+     "w": "sebab",
+     "mula": 29.6,
+     "tamat": 29.9
+    },
+    {
+     "w": "aku",
+     "mula": 29.9,
+     "tamat": 30.14
+    },
+    {
+     "w": "sayangkan",
+     "mula": 30.14,
+     "tamat": 30.74
+    },
+    {
+     "w": "kau",
+     "mula": 30.74,
+     "tamat": 30.98
+    },
+    {
+     "w": "sebagai",
+     "mula": 30.98,
+     "tamat": 31.3
+    },
+    {
+     "w": "kawan.",
+     "mula": 31.3,
+     "tamat": 31.6
+    }
+   ]
+  },
+  {
+   "mula": 31.94,
+   "tamat": 34.32,
+   "teks": "Haziq, kenapa awak tiba-tiba tak balas mesej saya?",
+   "watak": "M",
+   "kata": [
+    {
+     "w": "Haziq,",
+     "mula": 31.94,
+     "tamat": 32.48
+    },
+    {
+     "w": "kenapa",
+     "mula": 32.48,
+     "tamat": 32.82
+    },
+    {
+     "w": "awak",
+     "mula": 32.82,
+     "tamat": 32.98
+    },
+    {
+     "w": "tiba-tiba",
+     "mula": 32.98,
+     "tamat": 33.4
+    },
+    {
+     "w": "tak",
+     "mula": 33.4,
+     "tamat": 33.52
+    },
+    {
+     "w": "balas",
+     "mula": 33.52,
+     "tamat": 33.8
+    },
+    {
+     "w": "mesej",
+     "mula": 33.8,
+     "tamat": 34.04
+    },
+    {
+     "w": "saya?",
+     "mula": 34.04,
+     "tamat": 34.26
+    }
+   ]
+  },
+  {
+   "mula": 34.7,
+   "tamat": 37.2,
+   "teks": "Kau ingat aku tak tahu kau keluar dengan lelaki lain semalam?",
+   "watak": "H",
+   "kata": [
+    {
+     "w": "Kau",
+     "mula": 34.7,
+     "tamat": 34.84
+    },
+    {
+     "w": "ingat",
+     "mula": 34.84,
+     "tamat": 35.1
+    },
+    {
+     "w": "aku",
+     "mula": 35.1,
+     "tamat": 35.26
+    },
+    {
+     "w": "tak",
+     "mula": 35.26,
+     "tamat": 35.4
+    },
+    {
+     "w": "tahu",
+     "mula": 35.4,
+     "tamat": 35.7
+    },
+    {
+     "w": "kau",
+     "mula": 35.7,
+     "tamat": 35.86
+    },
+    {
+     "w": "keluar",
+     "mula": 35.86,
+     "tamat": 36.08
+    },
+    {
+     "w": "dengan",
+     "mula": 36.08,
+     "tamat": 36.26
+    },
+    {
+     "w": "lelaki",
+     "mula": 36.26,
+     "tamat": 36.58
+    },
+    {
+     "w": "lain",
+     "mula": 36.58,
+     "tamat": 36.82
+    },
+    {
+     "w": "semalam?",
+     "mula": 36.82,
+     "tamat": 37.14
+    }
+   ]
+  },
+  {
+   "mula": 37.48,
+   "tamat": 39.32,
+   "teks": "Apa?! Dia kawan kumpulan saya!",
+   "watak": "M",
+   "kata": [
+    {
+     "w": "Apa?!",
+     "mula": 37.48,
+     "tamat": 37.74
+    },
+    {
+     "w": "Dia",
+     "mula": 38.26,
+     "tamat": 38.44
+    },
+    {
+     "w": "kawan",
+     "mula": 38.44,
+     "tamat": 38.66
+    },
+    {
+     "w": "kumpulan",
+     "mula": 38.66,
+     "tamat": 39.02
+    },
+    {
+     "w": "saya!",
+     "mula": 39.02,
+     "tamat": 39.26
+    }
+   ]
+  },
+  {
+   "mula": 39.78,
+   "tamat": 41.46,
+   "teks": "Mira, tak payahlah nak menipu.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Mira,",
+     "mula": 39.78,
+     "tamat": 40.38
+    },
+    {
+     "w": "tak",
+     "mula": 40.38,
+     "tamat": 40.56
+    },
+    {
+     "w": "payahlah",
+     "mula": 40.56,
+     "tamat": 41.02
+    },
+    {
+     "w": "nak",
+     "mula": 41.02,
+     "tamat": 41.14
+    },
+    {
+     "w": "menipu.",
+     "mula": 41.14,
+     "tamat": 41.4
+    }
+   ]
+  },
+  {
+   "mula": 41.86,
+   "tamat": 45.52,
+   "teks": "Aku sendiri dah cuba lindungi kau, tapi kau masih nak salahkan orang lain.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Aku",
+     "mula": 41.86,
+     "tamat": 42.12
+    },
+    {
+     "w": "sendiri",
+     "mula": 42.12,
+     "tamat": 42.52
+    },
+    {
+     "w": "dah",
+     "mula": 42.52,
+     "tamat": 42.66
+    },
+    {
+     "w": "cuba",
+     "mula": 42.66,
+     "tamat": 42.88
+    },
+    {
+     "w": "lindungi",
+     "mula": 42.88,
+     "tamat": 43.28
+    },
+    {
+     "w": "kau,",
+     "mula": 43.28,
+     "tamat": 43.8
+    },
+    {
+     "w": "tapi",
+     "mula": 43.8,
+     "tamat": 44.02
+    },
+    {
+     "w": "kau",
+     "mula": 44.02,
+     "tamat": 44.2
+    },
+    {
+     "w": "masih",
+     "mula": 44.2,
+     "tamat": 44.6
+    },
+    {
+     "w": "nak",
+     "mula": 44.6,
+     "tamat": 44.72
+    },
+    {
+     "w": "salahkan",
+     "mula": 44.72,
+     "tamat": 45.1
+    },
+    {
+     "w": "orang",
+     "mula": 45.1,
+     "tamat": 45.28
+    },
+    {
+     "w": "lain.",
+     "mula": 45.28,
+     "tamat": 45.46
+    }
+   ]
+  },
+  {
+   "mula": 45.84,
+   "tamat": 48.1,
+   "teks": "Bella! Kenapa kau buat macam ni dekat aku?!",
+   "watak": "M",
+   "kata": [
+    {
+     "w": "Bella!",
+     "mula": 45.84,
+     "tamat": 46.12
+    },
+    {
+     "w": "Kenapa",
+     "mula": 46.6,
+     "tamat": 46.98
+    },
+    {
+     "w": "kau",
+     "mula": 46.98,
+     "tamat": 47.12
+    },
+    {
+     "w": "buat",
+     "mula": 47.12,
+     "tamat": 47.28
+    },
+    {
+     "w": "macam",
+     "mula": 47.28,
+     "tamat": 47.54
+    },
+    {
+     "w": "ni",
+     "mula": 47.54,
+     "tamat": 47.66
+    },
+    {
+     "w": "dekat",
+     "mula": 47.66,
+     "tamat": 47.88
+    },
+    {
+     "w": "aku?!",
+     "mula": 47.88,
+     "tamat": 48.04
+    }
+   ]
+  },
+  {
+   "mula": 48.98,
+   "tamat": 52.44,
+   "teks": "Sudahlah Haziq. Jangan buang masa dengan orang yang tak hargai kau.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Sudahlah",
+     "mula": 48.98,
+     "tamat": 49.5
+    },
+    {
+     "w": "Haziq.",
+     "mula": 49.5,
+     "tamat": 50.14
+    },
+    {
+     "w": "Jangan",
+     "mula": 50.14,
+     "tamat": 50.4
+    },
+    {
+     "w": "buang",
+     "mula": 50.4,
+     "tamat": 50.62
+    },
+    {
+     "w": "masa",
+     "mula": 50.62,
+     "tamat": 50.98
+    },
+    {
+     "w": "dengan",
+     "mula": 50.98,
+     "tamat": 51.24
+    },
+    {
+     "w": "orang",
+     "mula": 51.24,
+     "tamat": 51.5
+    },
+    {
+     "w": "yang",
+     "mula": 51.5,
+     "tamat": 51.62
+    },
+    {
+     "w": "tak",
+     "mula": 51.62,
+     "tamat": 51.74
+    },
+    {
+     "w": "hargai",
+     "mula": 51.74,
+     "tamat": 52.14
+    },
+    {
+     "w": "kau.",
+     "mula": 52.14,
+     "tamat": 52.38
+    }
+   ]
+  },
+  {
+   "mula": 52.8,
+   "tamat": 54.4,
+   "teks": "Aku sentiasa ada untuk kau.",
+   "watak": "B",
+   "kata": [
+    {
+     "w": "Aku",
+     "mula": 52.8,
+     "tamat": 53.06
+    },
+    {
+     "w": "sentiasa",
+     "mula": 53.06,
+     "tamat": 53.72
+    },
+    {
+     "w": "ada",
+     "mula": 53.72,
+     "tamat": 53.94
+    },
+    {
+     "w": "untuk",
+     "mula": 53.94,
+     "tamat": 54.18
+    },
+    {
+     "w": "kau.",
+     "mula": 54.18,
+     "tamat": 54.34
+    }
+   ]
+  },
+  {
+   "mula": 54.62,
+   "tamat": 56.94,
+   "teks": "Terima kasih Bella. Nasib baik ada kau.",
+   "watak": "H",
+   "kata": [
+    {
+     "w": "Terima",
+     "mula": 54.62,
+     "tamat": 54.88
+    },
+    {
+     "w": "kasih",
+     "mula": 54.88,
+     "tamat": 55.24
+    },
+    {
+     "w": "Bella.",
+     "mula": 55.24,
+     "tamat": 55.42
+    },
+    {
+     "w": "Nasib",
+     "mula": 55.84,
+     "tamat": 56.18
+    },
+    {
+     "w": "baik",
+     "mula": 56.18,
+     "tamat": 56.52
+    },
+    {
+     "w": "ada",
+     "mula": 56.52,
+     "tamat": 56.72
+    },
+    {
+     "w": "kau.",
+     "mula": 56.72,
+     "tamat": 56.88
+    }
+   ]
+  },
+  {
+   "mula": 57.22,
+   "tamat": 60.64,
+   "teks": "Dari jauh, Amir melihat mereka sambil memegang telefon.",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Dari",
+     "mula": 57.22,
+     "tamat": 57.48
+    },
+    {
+     "w": "jauh,",
+     "mula": 57.48,
+     "tamat": 58.08
+    },
+    {
+     "w": "Amir",
+     "mula": 58.08,
+     "tamat": 58.44
+    },
+    {
+     "w": "melihat",
+     "mula": 58.44,
+     "tamat": 58.8
+    },
+    {
+     "w": "mereka",
+     "mula": 58.8,
+     "tamat": 59.3
+    },
+    {
+     "w": "sambil",
+     "mula": 59.3,
+     "tamat": 59.7
+    },
+    {
+     "w": "memegang",
+     "mula": 59.7,
+     "tamat": 60.16
+    },
+    {
+     "w": "telefon.",
+     "mula": 60.16,
+     "tamat": 60.58
+    }
+   ]
+  },
+  {
+   "mula": 60.94,
+   "tamat": 63.74,
+   "teks": "Eh, kejap… aku rasa aku tahu apa yang Bella buat.",
+   "watak": "AH",
+   "kata": [
+    {
+     "w": "Eh,",
+     "mula": 60.94,
+     "tamat": 61.22
+    },
+    {
+     "w": "kejap…",
+     "mula": 61.22,
+     "tamat": 61.78
+    },
+    {
+     "w": "aku",
+     "mula": 61.78,
+     "tamat": 61.98
+    },
+    {
+     "w": "rasa",
+     "mula": 61.98,
+     "tamat": 62.3
+    },
+    {
+     "w": "aku",
+     "mula": 62.3,
+     "tamat": 62.54
+    },
+    {
+     "w": "tahu",
+     "mula": 62.54,
+     "tamat": 62.92
+    },
+    {
+     "w": "apa",
+     "mula": 62.92,
+     "tamat": 63.12
+    },
+    {
+     "w": "yang",
+     "mula": 63.12,
+     "tamat": 63.24
+    },
+    {
+     "w": "Bella",
+     "mula": 63.24,
+     "tamat": 63.48
+    },
+    {
+     "w": "buat.",
+     "mula": 63.48,
+     "tamat": 63.68
+    }
+   ]
+  },
+  {
+   "mula": 63.98,
+   "tamat": 66.74,
+   "teks": "Amir membuka telefon dan melihat satu rakaman.",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Amir",
+     "mula": 63.98,
+     "tamat": 64.32
+    },
+    {
+     "w": "membuka",
+     "mula": 64.32,
+     "tamat": 64.76
+    },
+    {
+     "w": "telefon",
+     "mula": 64.76,
+     "tamat": 65.3
+    },
+    {
+     "w": "dan",
+     "mula": 65.3,
+     "tamat": 65.46
+    },
+    {
+     "w": "melihat",
+     "mula": 65.46,
+     "tamat": 65.94
+    },
+    {
+     "w": "satu",
+     "mula": 65.94,
+     "tamat": 66.26
+    },
+    {
+     "w": "rakaman.",
+     "mula": 66.26,
+     "tamat": 66.68
+    }
+   ]
+  },
+  {
+   "mula": 66.96,
+   "tamat": 69.8,
+   "teks": "Kalau Haziq tengok video ni, habislah kau Bella!",
+   "watak": "A",
+   "kata": [
+    {
+     "w": "Kalau",
+     "mula": 66.96,
+     "tamat": 67.3
+    },
+    {
+     "w": "Haziq",
+     "mula": 67.3,
+     "tamat": 67.74
+    },
+    {
+     "w": "tengok",
+     "mula": 67.74,
+     "tamat": 68.0
+    },
+    {
+     "w": "video",
+     "mula": 68.0,
+     "tamat": 68.32
+    },
+    {
+     "w": "ni,",
+     "mula": 68.32,
+     "tamat": 68.4
+    },
+    {
+     "w": "habislah",
+     "mula": 68.8,
+     "tamat": 69.4
+    },
+    {
+     "w": "kau",
+     "mula": 69.4,
+     "tamat": 69.56
+    },
+    {
+     "w": "Bella!",
+     "mula": 69.56,
+     "tamat": 69.74
+    }
+   ]
+  },
+  {
+   "mula": 70.16,
+   "tamat": 72.2,
+   "teks": "Apakah yang Amir nampak sebenarnya?",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Apakah",
+     "mula": 70.16,
+     "tamat": 70.7
+    },
+    {
+     "w": "yang",
+     "mula": 70.7,
+     "tamat": 70.9
+    },
+    {
+     "w": "Amir",
+     "mula": 70.9,
+     "tamat": 71.22
+    },
+    {
+     "w": "nampak",
+     "mula": 71.22,
+     "tamat": 71.72
+    },
+    {
+     "w": "sebenarnya?",
+     "mula": 71.72,
+     "tamat": 72.14
+    }
+   ]
+  },
+  {
+   "mula": 72.5,
+   "tamat": 74.28,
+   "teks": "Jangan lupa follow Janimation!",
+   "watak": "N",
+   "kata": [
+    {
+     "w": "Jangan",
+     "mula": 72.5,
+     "tamat": 72.78
+    },
+    {
+     "w": "lupa",
+     "mula": 72.78,
+     "tamat": 73.16
+    },
+    {
+     "w": "follow",
+     "mula": 73.16,
+     "tamat": 73.58
+    },
+    {
+     "w": "Janimation!",
+     "mula": 73.58,
+     "tamat": 74.22
+    }
+   ],
+   "sembunyi": true
+  }
+ ],
+ "cakap": [
+  {
+   "watak": "BH",
+   "mula": 2.1,
+   "tamat": 3.96
+  },
+  {
+   "watak": "BH",
+   "mula": 4.5,
+   "tamat": 7.26
+  },
+  {
+   "watak": "B",
+   "mula": 7.58,
+   "tamat": 10.96
+  },
+  {
+   "watak": "H",
+   "mula": 11.28,
+   "tamat": 11.64
+  },
+  {
+   "watak": "B",
+   "mula": 12.52,
+   "tamat": 24.9
+  },
+  {
+   "watak": "H",
+   "mula": 25.26,
+   "tamat": 26.64
+  },
+  {
+   "watak": "B",
+   "mula": 27.04,
+   "tamat": 31.66
+  },
+  {
+   "watak": "M",
+   "mula": 31.94,
+   "tamat": 34.32
+  },
+  {
+   "watak": "H",
+   "mula": 34.7,
+   "tamat": 37.2
+  },
+  {
+   "watak": "M",
+   "mula": 37.48,
+   "tamat": 39.32
+  },
+  {
+   "watak": "B",
+   "mula": 39.78,
+   "tamat": 45.52
+  },
+  {
+   "watak": "M",
+   "mula": 45.84,
+   "tamat": 48.1
+  },
+  {
+   "watak": "B",
+   "mula": 48.98,
+   "tamat": 54.4
+  },
+  {
+   "watak": "H",
+   "mula": 54.62,
+   "tamat": 56.94
+  },
+  {
+   "watak": "AH",
+   "mula": 60.94,
+   "tamat": 63.74
+  },
+  {
+   "watak": "A",
+   "mula": 66.96,
+   "tamat": 69.8
+  }
+ ],
+ "overlay": [
+  {
+   "jenis": "tajuk",
+   "mula": 0.0,
+   "tamat": 1.95,
+   "baris": [
+    "EPISOD 2",
+    "JANGAN PERCAYA",
+    "DIA! 🐍"
+   ],
+   "masa": [
+    0.0,
+    0.35,
+    0.7
+   ],
+   "saiz": [
+    80,
+    108,
+    132
+   ],
+   "warna": [
+    "#FFD23F",
+    "#FFFFFF",
+    "#FF4D6D"
+   ]
+  },
+  {
+   "jenis": "nota",
+   "teks": "🎬 DIA BUKAN MACAM PEREMPUAN LAIN · EP 2/4",
+   "mula": 1.95,
+   "tamat": 69.95
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 1",
+   "sub": "BELLA MULA BERMAIN KOTOR",
+   "mula": 0.07,
+   "tamat": 1.67,
+   "y": 1180
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 2",
+   "sub": "FITNAH YANG DIRANCANG",
+   "mula": 17.9,
+   "tamat": 19.5,
+   "y": 1500
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 3",
+   "sub": "MIRA DIPERSALAHKAN",
+   "mula": 31.78,
+   "tamat": 33.38,
+   "y": 330
+  },
+  {
+   "jenis": "babak",
+   "teks": "BABAK 4",
+   "sub": "TOPENG BELLA HAMPIR TERBUKA",
+   "mula": 48.8,
+   "tamat": 50.4,
+   "y": 330
+  },
+  {
+   "jenis": "pop",
+   "mula": 37.43,
+   "tamat": 38.38,
+   "teks": "APA?! 😱",
+   "x": 540,
+   "y": 380,
+   "warna": "#FF80AB",
+   "rot": -6
+  },
+  {
+   "jenis": "teks-hitam",
+   "mula": 71.12,
+   "tamat": 72.36,
+   "baris": [
+    {
+     "teks": "ADAKAH BELLA",
+     "masa": 71.17,
+     "saiz": 100
+    },
+    {
+     "teks": "AKAN TERBONGKAR?",
+     "masa": 71.67,
+     "saiz": 88,
+     "warna": "#FF1744"
+    },
+    {
+     "teks": "EPISOD 3: TOPENG DIA DAH TERBUKA",
+     "masa": 72.07,
+     "saiz": 50,
+     "warna": "#FFD23F"
+    }
+   ]
+  },
+  {
+   "jenis": "logo-follow",
+   "mula": 72.36,
+   "tamat": 74.68,
+   "teks": "EPISOD 3 AKAN DATANG 🔥"
+  }
+ ],
+ "scene": [
+  {
+   "id": "SH01",
+   "tajuk": "Senyum sinis",
+   "mula": 0.0,
+   "tamat": 1.95,
+   "babak": "B1 · Bella Mula Bermain Kotor",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA"
+   ],
+   "visual": "Extreme close-up Bella tersenyum sinis",
+   "gerakan": "-",
+   "ekspresi": "Sinis",
+   "dialog": "N: Bella mula bermain kotor",
+   "sudut": "Sangat dekat",
+   "gerak_kamera": "Tarik keluar perlahan",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "—",
+   "cap_suara": "0.12–1.82 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": false
+  },
+  {
+   "id": "SH02",
+   "tajuk": "Gambar Haziq & Mira",
+   "mula": 1.95,
+   "tamat": 4.35,
+   "babak": "B1 · Bella Mula Bermain Kotor",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA"
+   ],
+   "visual": "Telefon Bella: gambar Haziq & Mira bersama (Bella dalam hati)",
+   "gerakan": "-",
+   "ekspresi": "-",
+   "dialog": "BH: Kalau aku nak Haziq jadi milik aku,",
+   "sudut": "Sangat dekat telefon",
+   "gerak_kamera": "Telefon naik",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Kalau aku nak Haziq jadi milik aku,",
+   "cap_suara": "2.10–3.96 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": false
+  },
+  {
+   "id": "SH03",
+   "tajuk": "Mira dari jauh",
+   "mula": 4.35,
+   "tamat": 7.45,
+   "babak": "B1 · Bella Mula Bermain Kotor",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA",
+    "MIRA"
+   ],
+   "visual": "Bella melihat Mira berjalan menghampiri; senyum → kononnya risau",
+   "gerakan": "-",
+   "ekspresi": "Sinis → risau palsu",
+   "dialog": "BH: aku kena pastikan Mira tak ada dalam hidup dia.",
+   "sudut": "Sedang",
+   "gerak_kamera": "Pan",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "aku kena pastikan Mira tak ada dalam hidup dia.",
+   "cap_suara": "4.50–7.26 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": false
+  },
+  {
+   "id": "SH04",
+   "tajuk": "Bisikan (OTS)",
+   "mula": 7.45,
+   "tamat": 11.15,
+   "babak": "B1 · Bella Mula Bermain Kotor",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA",
+    "HAZIQ"
+   ],
+   "visual": "Over-the-shoulder Haziq: Bella condong berbisik",
+   "gerakan": "Condong",
+   "ekspresi": "Risau palsu",
+   "dialog": "B: Eh Haziq! Aku rasa kau patut tahu sesuatu tentang Mira.",
+   "sudut": "Atas bahu",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Eh Haziq! Aku rasa kau patut tahu sesuatu tentang Mira.",
+   "cap_suara": "7.58–10.96 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": true
+  },
+  {
+   "id": "SH05",
+   "tajuk": "Apa dia?",
+   "mula": 11.15,
+   "tamat": 12.4,
+   "babak": "B1 · Bella Mula Bermain Kotor",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "HAZIQ"
+   ],
+   "visual": "Haziq terkejut, mula curiga",
+   "gerakan": "-",
+   "ekspresi": "Terkejut",
+   "dialog": "H: Apa dia?",
+   "sudut": "Dekat Haziq",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Apa dia?",
+   "cap_suara": "11.28–11.64 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": true
+  },
+  {
+   "id": "SH06",
+   "tajuk": "Tak sampai hati",
+   "mula": 12.4,
+   "tamat": 15.4,
+   "babak": "B1 · Bella Mula Bermain Kotor",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA"
+   ],
+   "visual": "Bella tangan di dada, mata ke bawah",
+   "gerakan": "Tangan di dada",
+   "ekspresi": "Sedih palsu",
+   "dialog": "B: Sebenarnya aku tak sampai hati nak cerita…",
+   "sudut": "Dekat",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Sebenarnya aku tak sampai hati nak cerita…",
+   "cap_suara": "12.52–15.08 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": true
+  },
+  {
+   "id": "SH07",
+   "tajuk": "Kau berhak tahu",
+   "mula": 15.4,
+   "tamat": 17.9,
+   "babak": "B1 · Bella Mula Bermain Kotor",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA",
+    "HAZIQ"
+   ],
+   "visual": "Bella sentuh lengan Haziq; Haziq curiga",
+   "gerakan": "Sentuh lengan",
+   "ekspresi": "Pura-pura prihatin",
+   "dialog": "B: tapi aku rasa kau berhak tahu.",
+   "sudut": "Dua orang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "tapi aku rasa kau berhak tahu.",
+   "cap_suara": "15.50–17.66 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": true
+  },
+  {
+   "id": "SH08",
+   "tajuk": "Imbas kembali versi Bella",
+   "mula": 17.9,
+   "tamat": 20.74,
+   "babak": "B2 · Fitnah Yang Dirancang",
+   "lokasi": "LOK-LALUAN-KAMPUS",
+   "watak": [
+    "MIRA",
+    "RAKAN-KUMPULAN"
+   ],
+   "visual": "Imbas kembali kabur & pudar: Mira berjalan ketawa bersama rakan sekumpulan",
+   "gerakan": "Berjalan",
+   "ekspresi": "Gembira",
+   "dialog": "B: Aku nampak Mira keluar dengan lelaki lain semalam.",
+   "sudut": "Sedang",
+   "gerak_kamera": "Ikut",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Aku nampak Mira keluar dengan lelaki lain semalam.",
+   "cap_suara": "18.04–20.54 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH09",
+   "tajuk": "Tak nak masuk campur",
+   "mula": 20.74,
+   "tamat": 22.16,
+   "babak": "B2 · Fitnah Yang Dirancang",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA"
+   ],
+   "visual": "Bella bercakap perlahan",
+   "gerakan": "-",
+   "ekspresi": "Prihatin palsu",
+   "dialog": "B: Aku tak nak masuk campur, tapi aku rasa kau kena berhati-hati.",
+   "sudut": "Dekat",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Aku tak nak masuk campur, tapi aku rasa kau kena berhati-hati.",
+   "cap_suara": "20.86–24.90 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH10",
+   "tajuk": "Haziq genggam telefon",
+   "mula": 22.16,
+   "tamat": 25.12,
+   "babak": "B2 · Fitnah Yang Dirancang",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "HAZIQ"
+   ],
+   "visual": "Haziq genggam telefon, dahi berkerut",
+   "gerakan": "Angkat telefon",
+   "ekspresi": "Curiga",
+   "dialog": "(tiada dialog)",
+   "sudut": "Dekat",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "—",
+   "cap_suara": "—",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH11",
+   "tajuk": "Seriuslah?",
+   "mula": 25.12,
+   "tamat": 26.9,
+   "babak": "B2 · Fitnah Yang Dirancang",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "HAZIQ"
+   ],
+   "visual": "Haziq ragu-ragu",
+   "gerakan": "-",
+   "ekspresi": "Ragu",
+   "dialog": "H: Seriuslah? Kau pasti?",
+   "sudut": "Dekat",
+   "gerak_kamera": "Statik",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Seriuslah? Kau pasti?",
+   "cap_suara": "25.26–26.64 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH12",
+   "tajuk": "Tak nak kau terluka",
+   "mula": 26.9,
+   "tamat": 28.68,
+   "babak": "B2 · Fitnah Yang Dirancang",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA"
+   ],
+   "visual": "Bella innocent berkilauan",
+   "gerakan": "-",
+   "ekspresi": "Manis, innocent",
+   "dialog": "B: Aku tak nak kau terluka, Haziq.",
+   "sudut": "Dekat",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Aku tak nak kau terluka, Haziq.",
+   "cap_suara": "27.04–28.58 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH13",
+   "tajuk": "Sayang sebagai kawan",
+   "mula": 28.68,
+   "tamat": 31.78,
+   "babak": "B2 · Fitnah Yang Dirancang",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA",
+    "HAZIQ"
+   ],
+   "visual": "Bella tunduk sedih; bila Haziq pandang telefon, dia senyum puas",
+   "gerakan": "Tunduk",
+   "ekspresi": "Sedih → puas",
+   "dialog": "B: Aku cakap ni sebab aku sayangkan kau sebagai kawan.",
+   "sudut": "Dua orang",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Aku cakap ni sebab aku sayangkan kau sebagai kawan.",
+   "cap_suara": "28.82–31.66 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH14",
+   "tajuk": "Kenapa tak balas mesej?",
+   "mula": 31.78,
+   "tamat": 34.54,
+   "babak": "B3 · Mira Dipersalahkan",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA",
+    "HAZIQ",
+    "MIRA"
+   ],
+   "visual": "Mira datang gembira → keliru melihat Haziq masam",
+   "gerakan": "Berjalan",
+   "ekspresi": "Gembira → risau",
+   "dialog": "M: Haziq, kenapa awak tiba-tiba tak balas mesej saya?",
+   "sudut": "Sedang",
+   "gerak_kamera": "Pan",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Haziq, kenapa awak tiba-tiba tak balas mesej saya?",
+   "cap_suara": "31.94–34.32 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH15",
+   "tajuk": "Kau ingat aku tak tahu?",
+   "mula": 34.54,
+   "tamat": 37.34,
+   "babak": "B3 · Mira Dipersalahkan",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "HAZIQ"
+   ],
+   "visual": "Haziq menuduh",
+   "gerakan": "-",
+   "ekspresi": "Marah",
+   "dialog": "H: Kau ingat aku tak tahu kau keluar dengan lelaki lain semalam?",
+   "sudut": "Dekat",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Kau ingat aku tak tahu kau keluar dengan lelaki lain semalam?",
+   "cap_suara": "34.70–37.20 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH16",
+   "tajuk": "Apa?!",
+   "mula": 37.34,
+   "tamat": 39.64,
+   "babak": "B3 · Mira Dipersalahkan",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "MIRA"
+   ],
+   "visual": "Zoom pantas wajah Mira terkejut",
+   "gerakan": "Tangan ke dada",
+   "ekspresi": "Terkejut → sedih",
+   "dialog": "M: Apa?! Dia kawan kumpulan saya!",
+   "sudut": "Sangat dekat",
+   "gerak_kamera": "Zoom pantas",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Apa?! Dia kawan kumpulan saya!",
+   "cap_suara": "37.48–39.32 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH17",
+   "tajuk": "Tak payah menipu",
+   "mula": 39.64,
+   "tamat": 41.72,
+   "babak": "B3 · Mira Dipersalahkan",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA",
+    "HAZIQ",
+    "MIRA"
+   ],
+   "visual": "Bella bangun, masuk di antara mereka",
+   "gerakan": "Bangun, tangan menenangkan",
+   "ekspresi": "Pura-pura menenangkan",
+   "dialog": "B: Mira, tak payahlah nak menipu.",
+   "sudut": "Sedang",
+   "gerak_kamera": "Statik",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Mira, tak payahlah nak menipu.",
+   "cap_suara": "39.78–41.46 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH18",
+   "tajuk": "Salahkan orang lain",
+   "mula": 41.72,
+   "tamat": 45.7,
+   "babak": "B3 · Mira Dipersalahkan",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA",
+    "HAZIQ",
+    "MIRA"
+   ],
+   "visual": "Bella di antara Mira & Haziq; Mira menangis",
+   "gerakan": "Gerak tangan",
+   "ekspresi": "Prihatin palsu",
+   "dialog": "B: Aku sendiri dah cuba lindungi kau, tapi kau masih nak salahkan orang lain.",
+   "sudut": "Sedang",
+   "gerak_kamera": "Pan",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Aku sendiri dah cuba lindungi kau, tapi kau masih nak salahkan orang lain.",
+   "cap_suara": "41.86–45.52 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH19",
+   "tajuk": "Bella! Kenapa?!",
+   "mula": 45.7,
+   "tamat": 47.16,
+   "babak": "B3 · Mira Dipersalahkan",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "MIRA"
+   ],
+   "visual": "Mira menjerit, marah & menangis",
+   "gerakan": "Genggam tangan",
+   "ekspresi": "Marah, air mata",
+   "dialog": "M: Bella! Kenapa kau buat macam ni dekat aku?!",
+   "sudut": "Dekat",
+   "gerak_kamera": "Gegar",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Bella! Kenapa kau buat macam ni dekat aku?!",
+   "cap_suara": "45.84–48.10 s",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": true
+  },
+  {
+   "id": "SH20",
+   "tajuk": "Senyum sinis seketika",
+   "mula": 47.16,
+   "tamat": 48.8,
+   "babak": "B3 · Mira Dipersalahkan",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA"
+   ],
+   "visual": "Close-up Bella: sedih → senyum sinis seketika → sedih",
+   "gerakan": "-",
+   "ekspresi": "Sedih ↔ sinis",
+   "dialog": "(tiada dialog)",
+   "sudut": "Sangat dekat",
+   "gerak_kamera": "Zoom",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "—",
+   "cap_suara": "—",
+   "nota_sunting": "",
+   "mod": "komedi",
+   "bercakap": false
+  },
+  {
+   "id": "SH21",
+   "tajuk": "Sudahlah Haziq",
+   "mula": 48.8,
+   "tamat": 52.66,
+   "babak": "B4 · Topeng Bella Hampir Terbuka",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA",
+    "HAZIQ"
+   ],
+   "visual": "Bella memujuk Haziq",
+   "gerakan": "Condong",
+   "ekspresi": "Manis",
+   "dialog": "B: Sudahlah Haziq. Jangan buang masa dengan orang yang tak hargai kau.",
+   "sudut": "Dua orang",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Sudahlah Haziq. Jangan buang masa dengan orang yang tak hargai kau.",
+   "cap_suara": "48.98–52.44 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": true
+  },
+  {
+   "id": "SH22",
+   "tajuk": "Pegang tangan",
+   "mula": 52.66,
+   "tamat": 54.5,
+   "babak": "B4 · Topeng Bella Hampir Terbuka",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA",
+    "HAZIQ"
+   ],
+   "visual": "Bella perlahan memegang tangan Haziq",
+   "gerakan": "Pegang tangan",
+   "ekspresi": "Manis",
+   "dialog": "B: Aku sentiasa ada untuk kau.",
+   "sudut": "Dekat tangan → dua orang",
+   "gerak_kamera": "Tarik keluar",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Aku sentiasa ada untuk kau.",
+   "cap_suara": "52.80–54.40 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": true
+  },
+  {
+   "id": "SH23",
+   "tajuk": "Terima kasih Bella",
+   "mula": 54.5,
+   "tamat": 57.08,
+   "babak": "B4 · Topeng Bella Hampir Terbuka",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "HAZIQ"
+   ],
+   "visual": "Haziq senyum lemah, masih ragu",
+   "gerakan": "-",
+   "ekspresi": "Lega tapi ragu",
+   "dialog": "H: Terima kasih Bella. Nasib baik ada kau.",
+   "sudut": "Dekat",
+   "gerak_kamera": "Statik",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Terima kasih Bella. Nasib baik ada kau.",
+   "cap_suara": "54.62–56.94 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": true
+  },
+  {
+   "id": "SH24",
+   "tajuk": "Amir dari jauh",
+   "mula": 57.08,
+   "tamat": 60.8,
+   "babak": "B4 · Topeng Bella Hampir Terbuka",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "AMIR",
+    "BELLA",
+    "HAZIQ"
+   ],
+   "visual": "Kamera tarik ke belakang: Amir memerhati sambil pegang telefon",
+   "gerakan": "Pegang telefon",
+   "ekspresi": "Curiga",
+   "dialog": "N: Dari jauh, Amir melihat mereka sambil memegang telefon.",
+   "sudut": "Lebar",
+   "gerak_kamera": "Tarik keluar",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Dari jauh, Amir melihat mereka sambil memegang telefon.",
+   "cap_suara": "57.22–60.64 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": false
+  },
+  {
+   "id": "SH25",
+   "tajuk": "Aku tahu apa Bella buat",
+   "mula": 60.8,
+   "tamat": 63.84,
+   "babak": "B4 · Topeng Bella Hampir Terbuka",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "AMIR"
+   ],
+   "visual": "Amir sedar sesuatu (dalam hati)",
+   "gerakan": "-",
+   "ekspresi": "Curiga → tersedar",
+   "dialog": "AH: Eh, kejap… aku rasa aku tahu apa yang Bella buat.",
+   "sudut": "Dekat Amir",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Eh, kejap… aku rasa aku tahu apa yang Bella buat.",
+   "cap_suara": "60.94–63.74 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": false
+  },
+  {
+   "id": "SH26",
+   "tajuk": "Rakaman di telefon Amir",
+   "mula": 63.84,
+   "tamat": 66.85,
+   "babak": "B4 · Topeng Bella Hampir Terbuka",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "AMIR"
+   ],
+   "visual": "Extreme close-up rakaman separa kabur (rahsia tidak didedahkan)",
+   "gerakan": "-",
+   "ekspresi": "-",
+   "dialog": "N: Amir membuka telefon dan melihat satu rakaman.",
+   "sudut": "Sangat dekat telefon",
+   "gerak_kamera": "Telefon naik",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Amir membuka telefon dan melihat satu rakaman.",
+   "cap_suara": "63.98–66.74 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": false
+  },
+  {
+   "id": "SH27",
+   "tajuk": "Habislah kau Bella",
+   "mula": 66.85,
+   "tamat": 69.95,
+   "babak": "B4 · Topeng Bella Hampir Terbuka",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "AMIR"
+   ],
+   "visual": "Amir angkat muka, serius",
+   "gerakan": "Angkat muka",
+   "ekspresi": "Serius",
+   "dialog": "A: Kalau Haziq tengok video ni, habislah kau Bella!",
+   "sudut": "Dekat",
+   "gerak_kamera": "Tolak masuk",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Kalau Haziq tengok video ni, habislah kau Bella!",
+   "cap_suara": "66.96–69.80 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": true
+  },
+  {
+   "id": "SH28",
+   "tajuk": "Freeze frame Bella",
+   "mula": 69.95,
+   "tamat": 72.36,
+   "babak": "B4 · Topeng Bella Hampir Terbuka",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA"
+   ],
+   "visual": "Freeze frame wajah Bella → skrin hitam",
+   "gerakan": "-",
+   "ekspresi": "-",
+   "dialog": "N: Apakah yang Amir nampak sebenarnya?",
+   "sudut": "Sangat dekat",
+   "gerak_kamera": "Freeze",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Apakah yang Amir nampak sebenarnya?",
+   "cap_suara": "70.16–72.20 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": false
+  },
+  {
+   "id": "SH29",
+   "tajuk": "Follow Janimation",
+   "mula": 72.36,
+   "tamat": 74.68,
+   "babak": "B4 · Topeng Bella Hampir Terbuka",
+   "lokasi": "LOK-KAFE-UNIVERSITI",
+   "watak": [
+    "BELLA"
+   ],
+   "visual": "Kad FOLLOW berlogo (pendek)",
+   "gerakan": "-",
+   "ekspresi": "-",
+   "dialog": "N: Jangan lupa follow Janimation!",
+   "sudut": "-",
+   "gerak_kamera": "-",
+   "teknik": "2D anime cel-shade, peralihan pose licin",
+   "sfx": "",
+   "sari_kata": "Jangan lupa follow Janimation!",
+   "cap_suara": "72.50–74.28 s",
+   "nota_sunting": "",
+   "mod": "misteri",
+   "bercakap": false
+  }
+ ],
+ "kata_kunci": {
+  "apa": 37.48,
+  "smirk": 47.709999999999994,
+  "b2": 17.9,
+  "b3": 31.78,
+  "b4": 48.8,
+  "amir": 57.08,
+  "video": 63.84,
+  "habis": 68.8,
+  "freeze": 70.7,
+  "hitam": 71.12,
+  "logo": 72.36,
+  "fb": 17.9,
+  "fb_tamat": 20.74
+ }
+}
